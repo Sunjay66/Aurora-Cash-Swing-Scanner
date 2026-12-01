@@ -1,7 +1,7 @@
 {
   "symbol": "VBL",
   "company": "Varun Beverages Ltd.",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-01",
   "setups": [
     {
       "symbol": "VBL",
@@ -19,16 +19,16 @@
       "weighted_entry": 438.0,
       "risk_per_share": 18.92,
       "target_2r": 475.84,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 0.48,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -1.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 422.65,
       "status": "CLOSED",
-      "sessions_held": 14
+      "sessions_held": 15
     },
     {
       "symbol": "VBL",
@@ -46,16 +46,16 @@
       "weighted_entry": 431.64,
       "risk_per_share": 10.96,
       "target_2r": 453.56,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 1.96,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 0.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-01",
       "exit_price": 420.68,
       "status": "CLOSED",
-      "sessions_held": 44
+      "sessions_held": 45
     },
     {
       "symbol": "VBL",
@@ -73,16 +73,16 @@
       "weighted_entry": 474.1,
       "risk_per_share": 17.74,
       "target_2r": 509.59,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -7.17,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -8.86,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 497.85,
       "status": "CLOSED",
-      "sessions_held": 156
+      "sessions_held": 157
     },
     {
       "symbol": "VBL",
@@ -100,16 +100,16 @@
       "weighted_entry": 474.66,
       "risk_per_share": 12.08,
       "target_2r": 498.82,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -7.28,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -8.97,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-08",
       "exit_price": 467.76,
       "status": "CLOSED",
-      "sessions_held": 246
+      "sessions_held": 247
     },
     {
       "symbol": "VBL",
@@ -127,16 +127,16 @@
       "weighted_entry": 470.52,
       "risk_per_share": 11.17,
       "target_2r": 492.85,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -6.46,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -8.16,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-28",
       "exit_price": 452.09,
       "status": "CLOSED",
-      "sessions_held": 271
+      "sessions_held": 272
     },
     {
       "symbol": "VBL",
@@ -154,16 +154,16 @@
       "weighted_entry": 501.35,
       "risk_per_share": 12.63,
       "target_2r": 526.61,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -12.22,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -13.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-25",
       "exit_date": "2025-07-28",
       "exit_price": 471.42,
       "status": "CLOSED",
-      "sessions_held": 338
+      "sessions_held": 339
     },
     {
       "symbol": "VBL",
@@ -181,16 +181,16 @@
       "weighted_entry": 545.4,
       "risk_per_share": 27.39,
       "target_2r": 600.18,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -19.31,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -20.77,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 514.81,
       "status": "CLOSED",
-      "sessions_held": 418
+      "sessions_held": 419
     },
     {
       "symbol": "VBL",
@@ -208,16 +208,16 @@
       "weighted_entry": 623.15,
       "risk_per_share": 27.57,
       "target_2r": 678.29,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -29.37,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -30.66,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-25",
       "exit_price": 597.81,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "VBL",
@@ -235,16 +235,16 @@
       "weighted_entry": 618.36,
       "risk_per_share": 28.17,
       "target_2r": 674.71,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -28.83,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -30.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-04",
       "exit_date": "2024-11-05",
       "exit_price": 583.69,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "VBL",
@@ -262,16 +262,16 @@
       "weighted_entry": 617.75,
       "risk_per_share": 31.15,
       "target_2r": 680.04,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -28.76,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -30.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-31",
       "exit_date": "2024-11-01",
       "exit_price": 595.61,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 518
     },
     {
       "symbol": "VBL",
@@ -289,16 +289,16 @@
       "weighted_entry": 643.75,
       "risk_per_share": 28.89,
       "target_2r": 701.52,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -31.63,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -32.88,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-16",
       "exit_price": 616.35,
       "status": "CLOSED",
-      "sessions_held": 547
+      "sessions_held": 548
     },
     {
       "symbol": "VBL",
@@ -316,16 +316,16 @@
       "weighted_entry": 639.23,
       "risk_per_share": 25.95,
       "target_2r": 691.14,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -31.15,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -32.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-28",
       "exit_date": "2024-08-29",
       "exit_price": 609.52,
       "status": "CLOSED",
-      "sessions_held": 560
+      "sessions_held": 561
     },
     {
       "symbol": "VBL",
@@ -343,16 +343,16 @@
       "weighted_entry": 647.58,
       "risk_per_share": 22.99,
       "target_2r": 693.55,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -32.04,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -33.27,
       "target_2r_touched": false,
       "hard_stop_date": "2024-07-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-07-30",
       "exit_price": 638.02,
       "status": "CLOSED",
-      "sessions_held": 581
+      "sessions_held": 582
     },
     {
       "symbol": "VBL",
@@ -370,16 +370,16 @@
       "weighted_entry": 633.3,
       "risk_per_share": 23.1,
       "target_2r": 679.51,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -30.51,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -31.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 626.84,
       "status": "CLOSED",
-      "sessions_held": 613
+      "sessions_held": 614
     },
     {
       "symbol": "VBL",
@@ -397,16 +397,16 @@
       "weighted_entry": 624.93,
       "risk_per_share": 22.42,
       "target_2r": 669.76,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -29.58,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -30.86,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 572.09,
       "status": "CLOSED",
-      "sessions_held": 643
+      "sessions_held": 644
     },
     {
       "symbol": "VBL",
@@ -424,16 +424,16 @@
       "weighted_entry": 630.07,
       "risk_per_share": 19.54,
       "target_2r": 669.15,
-      "latest_close": 440.1,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -30.15,
+      "latest_close": 432.1,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -31.42,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-08",
       "exit_price": 573.98,
       "status": "CLOSED",
-      "sessions_held": 656
+      "sessions_held": 657
     }
   ]
 }

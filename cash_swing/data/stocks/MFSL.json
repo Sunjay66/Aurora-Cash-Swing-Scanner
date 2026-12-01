@@ -1,7 +1,7 @@
 {
   "symbol": "MFSL",
   "company": "Max Financial Services Ltd.",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-01",
   "setups": [
     {
       "symbol": "MFSL",
@@ -19,16 +19,16 @@
       "weighted_entry": 1362.6,
       "risk_per_share": 59.32,
       "target_2r": 1481.24,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 4.89,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 6.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "TWO_R",
-      "sessions_held": 11
+      "sessions_held": 12
     },
     {
       "symbol": "MFSL",
@@ -46,16 +46,16 @@
       "weighted_entry": 1562.4,
       "risk_per_share": 56.18,
       "target_2r": 1674.76,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -8.53,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -7.47,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-24",
       "exit_price": 1406.7,
       "status": "CLOSED",
-      "sessions_held": 45
+      "sessions_held": 46
     },
     {
       "symbol": "MFSL",
@@ -73,16 +73,16 @@
       "weighted_entry": 1576.6,
       "risk_per_share": 49.5,
       "target_2r": 1675.6,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -9.35,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -8.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-27",
       "exit_date": "2026-08-28",
       "exit_price": 1571.9,
       "status": "CLOSED",
-      "sessions_held": 69
+      "sessions_held": 70
     },
     {
       "symbol": "MFSL",
@@ -100,16 +100,16 @@
       "weighted_entry": 1660.72,
       "risk_per_share": 59.96,
       "target_2r": 1780.63,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -13.94,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -12.95,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-25",
       "exit_price": 1630.94,
       "status": "CLOSED",
-      "sessions_held": 111
+      "sessions_held": 112
     },
     {
       "symbol": "MFSL",
@@ -127,16 +127,16 @@
       "weighted_entry": 1715.75,
       "risk_per_share": 62.62,
       "target_2r": 1840.98,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -16.7,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -15.74,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-01",
       "exit_price": 1637.38,
       "status": "CLOSED",
-      "sessions_held": 129
+      "sessions_held": 130
     },
     {
       "symbol": "MFSL",
@@ -154,16 +154,16 @@
       "weighted_entry": 1720.45,
       "risk_per_share": 50.49,
       "target_2r": 1821.43,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -16.93,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -15.97,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-12",
       "exit_price": 1668.31,
       "status": "CLOSED",
-      "sessions_held": 140
+      "sessions_held": 141
     },
     {
       "symbol": "MFSL",
@@ -181,16 +181,16 @@
       "weighted_entry": 1718.23,
       "risk_per_share": 75.88,
       "target_2r": 1869.99,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -16.82,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -15.86,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-22",
       "exit_price": 1634.02,
       "status": "CLOSED",
-      "sessions_held": 154
+      "sessions_held": 155
     },
     {
       "symbol": "MFSL",
@@ -208,16 +208,16 @@
       "weighted_entry": 1711.23,
       "risk_per_share": 51.22,
       "target_2r": 1813.67,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -16.48,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -15.52,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 1765.5,
       "status": "CLOSED",
-      "sessions_held": 200
+      "sessions_held": 201
     },
     {
       "symbol": "MFSL",
@@ -235,16 +235,16 @@
       "weighted_entry": 1719.47,
       "risk_per_share": 49.63,
       "target_2r": 1818.74,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -16.88,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -15.92,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 1693.07,
       "status": "CLOSED",
-      "sessions_held": 220
+      "sessions_held": 221
     },
     {
       "symbol": "MFSL",
@@ -262,16 +262,16 @@
       "weighted_entry": 1612.78,
       "risk_per_share": 41.87,
       "target_2r": 1696.51,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -11.38,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -10.36,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-21",
       "exit_date": "2025-11-24",
       "exit_price": 1669.8,
       "status": "CLOSED",
-      "sessions_held": 262
+      "sessions_held": 263
     },
     {
       "symbol": "MFSL",
@@ -289,16 +289,16 @@
       "weighted_entry": 1617.84,
       "risk_per_share": 41.55,
       "target_2r": 1700.95,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -11.66,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -10.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-07",
       "exit_date": "2025-10-08",
       "exit_price": 1591.9,
       "status": "CLOSED",
-      "sessions_held": 284
+      "sessions_held": 285
     },
     {
       "symbol": "MFSL",
@@ -316,16 +316,16 @@
       "weighted_entry": 1611.99,
       "risk_per_share": 44.06,
       "target_2r": 1700.12,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": -11.34,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": -10.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 1612.8,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "MFSL",
@@ -343,16 +343,16 @@
       "weighted_entry": 1133.52,
       "risk_per_share": 44.94,
       "target_2r": 1223.4,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 26.09,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 27.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 1129.4,
       "status": "CLOSED",
-      "sessions_held": 418
+      "sessions_held": 419
     },
     {
       "symbol": "MFSL",
@@ -370,16 +370,16 @@
       "weighted_entry": 1136.9,
       "risk_per_share": 55.94,
       "target_2r": 1248.77,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 25.71,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 27.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-10",
       "exit_date": "2025-02-11",
       "exit_price": 1082.15,
       "status": "CLOSED",
-      "sessions_held": 449
+      "sessions_held": 450
     },
     {
       "symbol": "MFSL",
@@ -397,16 +397,16 @@
       "weighted_entry": 1165.1,
       "risk_per_share": 42.7,
       "target_2r": 1250.5,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 22.67,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 24.08,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-19",
       "exit_price": 1191.5,
       "status": "CLOSED",
-      "sessions_held": 503
+      "sessions_held": 504
     },
     {
       "symbol": "MFSL",
@@ -424,16 +424,16 @@
       "weighted_entry": 1128.78,
       "risk_per_share": 46.67,
       "target_2r": 1222.11,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 26.61,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 28.08,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-29",
       "exit_price": 1038.78,
       "status": "CLOSED",
-      "sessions_held": 559
+      "sessions_held": 560
     },
     {
       "symbol": "MFSL",
@@ -451,16 +451,16 @@
       "weighted_entry": 1002.11,
       "risk_per_share": 41.7,
       "target_2r": 1085.5,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 42.62,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 44.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-25",
       "exit_date": "2024-06-26",
       "exit_price": 979.65,
       "status": "CLOSED",
-      "sessions_held": 608
+      "sessions_held": 609
     },
     {
       "symbol": "MFSL",
@@ -478,16 +478,16 @@
       "weighted_entry": 999.21,
       "risk_per_share": 41.51,
       "target_2r": 1082.24,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 43.03,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 44.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 1015.0,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     },
     {
       "symbol": "MFSL",
@@ -505,16 +505,16 @@
       "weighted_entry": 1001.0,
       "risk_per_share": 45.04,
       "target_2r": 1091.09,
-      "latest_close": 1429.2,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 42.78,
+      "latest_close": 1445.7,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 44.43,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-14",
       "exit_price": 947.01,
       "status": "CLOSED",
-      "sessions_held": 692
+      "sessions_held": 693
     }
   ]
 }

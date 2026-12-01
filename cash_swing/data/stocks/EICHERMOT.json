@@ -1,7 +1,7 @@
 {
   "symbol": "EICHERMOT",
   "company": "Eicher Motors Ltd.",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-01",
   "setups": [
     {
       "symbol": "EICHERMOT",
@@ -19,16 +19,16 @@
       "weighted_entry": 7698.48,
       "risk_per_share": 219.51,
       "target_2r": 8137.5,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 4.83,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 6.41,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-27",
       "exit_date": "2026-11-30",
       "exit_price": 8130.0,
       "status": "CLOSED",
-      "sessions_held": 17
+      "sessions_held": 18
     },
     {
       "symbol": "EICHERMOT",
@@ -46,16 +46,16 @@
       "weighted_entry": 7683.79,
       "risk_per_share": 215.2,
       "target_2r": 8114.19,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 5.03,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 6.61,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 8047.0,
       "status": "CLOSED",
-      "sessions_held": 92
+      "sessions_held": 93
     },
     {
       "symbol": "EICHERMOT",
@@ -73,16 +73,16 @@
       "weighted_entry": 7695.43,
       "risk_per_share": 214.85,
       "target_2r": 8125.13,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 4.87,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 6.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-09",
       "exit_date": "2026-07-10",
       "exit_price": 7322.82,
       "status": "CLOSED",
-      "sessions_held": 100
+      "sessions_held": 101
     },
     {
       "symbol": "EICHERMOT",
@@ -100,16 +100,16 @@
       "weighted_entry": 7237.43,
       "risk_per_share": 221.74,
       "target_2r": 7680.91,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 11.5,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 13.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-29",
       "exit_date": "2026-06-30",
       "exit_price": 7315.39,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "EICHERMOT",
@@ -127,16 +127,16 @@
       "weighted_entry": 7289.44,
       "risk_per_share": 226.25,
       "target_2r": 7741.93,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 10.71,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 12.38,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-29",
       "exit_price": 7072.32,
       "status": "CLOSED",
-      "sessions_held": 127
+      "sessions_held": 128
     },
     {
       "symbol": "EICHERMOT",
@@ -154,16 +154,16 @@
       "weighted_entry": 7227.04,
       "risk_per_share": 314.47,
       "target_2r": 7855.99,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 11.66,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 13.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 6981.39,
       "status": "CLOSED",
-      "sessions_held": 154
+      "sessions_held": 155
     },
     {
       "symbol": "EICHERMOT",
@@ -181,16 +181,16 @@
       "weighted_entry": 7381.81,
       "risk_per_share": 279.66,
       "target_2r": 7941.14,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 9.32,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 10.98,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-02",
       "exit_date": "2026-03-04",
       "exit_price": 7620.2,
       "status": "CLOSED",
-      "sessions_held": 195
+      "sessions_held": 196
     },
     {
       "symbol": "EICHERMOT",
@@ -208,16 +208,16 @@
       "weighted_entry": 7225.76,
       "risk_per_share": 189.31,
       "target_2r": 7604.38,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 11.68,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 13.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-27",
       "exit_date": "2025-11-28",
       "exit_price": 6926.47,
       "status": "CLOSED",
-      "sessions_held": 252
+      "sessions_held": 253
     },
     {
       "symbol": "EICHERMOT",
@@ -235,16 +235,16 @@
       "weighted_entry": 6795.27,
       "risk_per_share": 134.68,
       "target_2r": 7064.63,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 18.76,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 20.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-03",
       "exit_date": "2025-10-06",
       "exit_price": 6869.07,
       "status": "CLOSED",
-      "sessions_held": 325
+      "sessions_held": 326
     },
     {
       "symbol": "EICHERMOT",
@@ -262,16 +262,16 @@
       "weighted_entry": 6701.99,
       "risk_per_share": 113.35,
       "target_2r": 6928.7,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 20.41,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 22.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-04",
       "exit_date": "2025-07-07",
       "exit_price": 5500.33,
       "status": "CLOSED",
-      "sessions_held": 357
+      "sessions_held": 358
     },
     {
       "symbol": "EICHERMOT",
@@ -289,16 +289,16 @@
       "weighted_entry": 6708.05,
       "risk_per_share": 174.55,
       "target_2r": 7057.14,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 20.3,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 22.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-20",
       "exit_date": "2025-05-21",
       "exit_price": 5285.4,
       "status": "CLOSED",
-      "sessions_held": 380
+      "sessions_held": 381
     },
     {
       "symbol": "EICHERMOT",
@@ -316,16 +316,16 @@
       "weighted_entry": 4987.65,
       "risk_per_share": 155.4,
       "target_2r": 5298.46,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 61.8,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 64.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 4884.84,
       "status": "CLOSED",
-      "sessions_held": 422
+      "sessions_held": 423
     },
     {
       "symbol": "EICHERMOT",
@@ -343,16 +343,16 @@
       "weighted_entry": 4759.15,
       "risk_per_share": 100.88,
       "target_2r": 4960.91,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 69.57,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 72.13,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-10",
       "exit_date": "2025-01-13",
       "exit_price": 4894.61,
       "status": "CLOSED",
-      "sessions_held": 473
+      "sessions_held": 474
     },
     {
       "symbol": "EICHERMOT",
@@ -370,16 +370,16 @@
       "weighted_entry": 4772.87,
       "risk_per_share": 126.06,
       "target_2r": 5024.98,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 69.08,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 71.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-09",
       "exit_date": "2024-12-10",
       "exit_price": 4728.53,
       "status": "CLOSED",
-      "sessions_held": 489
+      "sessions_held": 490
     },
     {
       "symbol": "EICHERMOT",
@@ -397,16 +397,16 @@
       "weighted_entry": 4771.3,
       "risk_per_share": 170.48,
       "target_2r": 5112.25,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 69.14,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 71.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-28",
       "exit_date": "2024-11-29",
       "exit_price": 4726.57,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "EICHERMOT",
@@ -424,16 +424,16 @@
       "weighted_entry": 4854.64,
       "risk_per_share": 160.94,
       "target_2r": 5176.52,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 66.23,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 68.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-08",
       "exit_date": "2024-11-11",
-      "exit_price": 4652.33,
+      "exit_price": 4652.32,
       "status": "CLOSED",
-      "sessions_held": 514
+      "sessions_held": 515
     },
     {
       "symbol": "EICHERMOT",
@@ -451,16 +451,16 @@
       "weighted_entry": 4861.85,
       "risk_per_share": 112.84,
       "target_2r": 5087.52,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 65.99,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 68.5,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-03",
       "exit_price": 4672.85,
       "status": "CLOSED",
-      "sessions_held": 545
+      "sessions_held": 546
     },
     {
       "symbol": "EICHERMOT",
@@ -478,16 +478,16 @@
       "weighted_entry": 4849.73,
       "risk_per_share": 143.82,
       "target_2r": 5137.38,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 66.4,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 68.92,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-03",
       "exit_date": "2024-09-04",
       "exit_price": 4718.76,
       "status": "CLOSED",
-      "sessions_held": 565
+      "sessions_held": 566
     },
     {
       "symbol": "EICHERMOT",
@@ -505,16 +505,16 @@
       "weighted_entry": 4844.01,
       "risk_per_share": 112.94,
       "target_2r": 5069.9,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 66.6,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 69.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 4606.17,
       "status": "CLOSED",
-      "sessions_held": 591
+      "sessions_held": 592
     },
     {
       "symbol": "EICHERMOT",
@@ -532,16 +532,16 @@
       "weighted_entry": 3910.04,
       "risk_per_share": 116.58,
       "target_2r": 4143.19,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 106.39,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 109.51,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-09",
       "exit_date": "2024-05-10",
       "exit_price": 4435.15,
       "status": "CLOSED",
-      "sessions_held": 662
+      "sessions_held": 663
     },
     {
       "symbol": "EICHERMOT",
@@ -559,16 +559,16 @@
       "weighted_entry": 3860.87,
       "risk_per_share": 121.25,
       "target_2r": 4103.37,
-      "latest_close": 8070.0,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 109.02,
+      "latest_close": 8192.0,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 112.18,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-08",
       "exit_price": 3719.65,
       "status": "CLOSED",
-      "sessions_held": 694
+      "sessions_held": 695
     }
   ]
 }

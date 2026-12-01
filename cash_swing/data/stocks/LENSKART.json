@@ -1,7 +1,7 @@
 {
   "symbol": "LENSKART",
   "company": "Lenskart Solutions Ltd.",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-01",
   "setups": [
     {
       "symbol": "LENSKART",
@@ -19,16 +19,16 @@
       "weighted_entry": 683.7,
       "risk_per_share": 28.13,
       "target_2r": 739.95,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 7.38,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 6.74,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-02",
       "exit_price": 655.58,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "LENSKART",
@@ -46,16 +46,16 @@
       "weighted_entry": 511.0,
       "risk_per_share": 15.51,
       "target_2r": 542.02,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 43.67,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 42.81,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-24",
       "exit_price": 495.49,
       "status": "CLOSED",
-      "sessions_held": 110
+      "sessions_held": 111
     },
     {
       "symbol": "LENSKART",
@@ -73,16 +73,16 @@
       "weighted_entry": 519.5,
       "risk_per_share": 22.42,
       "target_2r": 564.34,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 41.32,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 40.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-04",
       "exit_date": "2026-06-05",
       "exit_price": 503.6,
       "status": "CLOSED",
-      "sessions_held": 126
+      "sessions_held": 127
     },
     {
       "symbol": "LENSKART",
@@ -100,16 +100,16 @@
       "weighted_entry": 518.88,
       "risk_per_share": 28.51,
       "target_2r": 575.91,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 41.49,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 40.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 533.3,
       "status": "CLOSED",
-      "sessions_held": 158
+      "sessions_held": 159
     },
     {
       "symbol": "LENSKART",
@@ -127,16 +127,16 @@
       "weighted_entry": 497.1,
       "risk_per_share": 20.79,
       "target_2r": 538.69,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 47.69,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 46.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-05",
       "exit_date": "2026-02-06",
       "exit_price": 446.6,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "LENSKART",
@@ -154,16 +154,16 @@
       "weighted_entry": 505.56,
       "risk_per_share": 18.17,
       "target_2r": 541.91,
-      "latest_close": 734.15,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 45.21,
+      "latest_close": 729.75,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 44.34,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-24",
       "exit_price": 449.53,
       "status": "CLOSED",
-      "sessions_held": 231
+      "sessions_held": 232
     }
   ]
 }

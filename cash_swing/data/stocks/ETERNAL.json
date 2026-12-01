@@ -1,7 +1,7 @@
 {
   "symbol": "ETERNAL",
   "company": "Eternal Ltd.",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-01",
   "setups": [
     {
       "symbol": "ETERNAL",
@@ -19,16 +19,16 @@
       "weighted_entry": 337.0,
       "risk_per_share": 13.43,
       "target_2r": 363.86,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 13.29,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 11.68,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 368.55,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "ETERNAL",
@@ -46,16 +46,16 @@
       "weighted_entry": 328.0,
       "risk_per_share": 11.58,
       "target_2r": 351.17,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 16.4,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 14.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-08",
       "exit_date": "2026-10-09",
       "exit_price": 322.1,
       "status": "CLOSED",
-      "sessions_held": 35
+      "sessions_held": 36
     },
     {
       "symbol": "ETERNAL",
@@ -73,16 +73,16 @@
       "weighted_entry": 328.5,
       "risk_per_share": 9.88,
       "target_2r": 348.26,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 16.23,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 14.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-28",
       "exit_date": "2026-09-29",
       "exit_price": 333.0,
       "status": "CLOSED",
-      "sessions_held": 48
+      "sessions_held": 49
     },
     {
       "symbol": "ETERNAL",
@@ -100,16 +100,16 @@
       "weighted_entry": 261.8,
       "risk_per_share": 10.36,
       "target_2r": 282.53,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 45.83,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 43.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 254.0,
       "status": "CLOSED",
-      "sessions_held": 113
+      "sessions_held": 114
     },
     {
       "symbol": "ETERNAL",
@@ -127,16 +127,16 @@
       "weighted_entry": 262.52,
       "risk_per_share": 9.19,
       "target_2r": 280.91,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 45.43,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 43.36,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-01",
       "exit_price": 247.56,
       "status": "CLOSED",
-      "sessions_held": 126
+      "sessions_held": 127
     },
     {
       "symbol": "ETERNAL",
@@ -154,16 +154,16 @@
       "weighted_entry": 260.52,
       "risk_per_share": 11.9,
       "target_2r": 284.32,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 46.55,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 44.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-28",
       "exit_date": "2026-04-29",
       "exit_price": 263.3,
       "status": "CLOSED",
-      "sessions_held": 155
+      "sessions_held": 156
     },
     {
       "symbol": "ETERNAL",
@@ -181,16 +181,16 @@
       "weighted_entry": 270.09,
       "risk_per_share": 20.08,
       "target_2r": 310.25,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 41.36,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 39.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 285.2,
       "status": "CLOSED",
-      "sessions_held": 199
+      "sessions_held": 200
     },
     {
       "symbol": "ETERNAL",
@@ -208,16 +208,16 @@
       "weighted_entry": 272.41,
       "risk_per_share": 9.39,
       "target_2r": 291.18,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 40.16,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 38.16,
       "target_2r_touched": true,
       "hard_stop_date": "2026-01-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-16",
       "exit_price": 289.86,
       "status": "CLOSED",
-      "sessions_held": 214
+      "sessions_held": 215
     },
     {
       "symbol": "ETERNAL",
@@ -235,16 +235,16 @@
       "weighted_entry": 259.34,
       "risk_per_share": 10.27,
       "target_2r": 279.87,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 47.22,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 45.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-13",
       "exit_date": "2025-06-16",
       "exit_price": 249.0,
       "status": "CLOSED",
-      "sessions_held": 370
+      "sessions_held": 371
     },
     {
       "symbol": "ETERNAL",
@@ -262,16 +262,16 @@
       "weighted_entry": 230.87,
       "risk_per_share": 10.41,
       "target_2r": 251.69,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 65.38,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 63.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-28",
       "exit_date": "2025-04-29",
       "exit_price": 228.37,
       "status": "CLOSED",
-      "sessions_held": 401
+      "sessions_held": 402
     },
     {
       "symbol": "ETERNAL",
@@ -289,16 +289,16 @@
       "weighted_entry": 242.96,
       "risk_per_share": 11.94,
       "target_2r": 266.85,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 57.15,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 54.9,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 279.0,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "ETERNAL",
@@ -316,16 +316,16 @@
       "weighted_entry": 267.5,
       "risk_per_share": 11.77,
       "target_2r": 291.04,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 42.73,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 40.69,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-27",
       "exit_date": "2024-09-30",
       "exit_price": 277.9,
       "status": "CLOSED",
-      "sessions_held": 552
+      "sessions_held": 553
     },
     {
       "symbol": "ETERNAL",
@@ -343,16 +343,16 @@
       "weighted_entry": 251.61,
       "risk_per_share": 11.48,
       "target_2r": 274.56,
-      "latest_close": 381.8,
-      "latest_date": "2026-11-30",
-      "unrealised_return_pct": 51.74,
+      "latest_close": 376.35,
+      "latest_date": "2026-12-01",
+      "unrealised_return_pct": 49.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-23",
       "exit_date": "2024-07-24",
       "exit_price": 217.85,
       "status": "CLOSED",
-      "sessions_held": 606
+      "sessions_held": 607
     }
   ]
 }
