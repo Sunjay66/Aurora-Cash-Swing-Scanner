@@ -1,7 +1,7 @@
 {
   "symbol": "POWERGRID",
   "company": "Power Grid Corporation of India Ltd.",
-  "market_date": "2026-12-02",
+  "market_date": "2026-12-03",
   "setups": [
     {
       "symbol": "POWERGRID",
@@ -19,16 +19,16 @@
       "weighted_entry": 267.29,
       "risk_per_share": 7.61,
       "target_2r": 282.51,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -0.48,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -0.86,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-03",
       "exit_price": 255.83,
       "status": "CLOSED",
-      "sessions_held": 21
+      "sessions_held": 22
     },
     {
       "symbol": "POWERGRID",
@@ -46,16 +46,16 @@
       "weighted_entry": 271.8,
       "risk_per_share": 5.98,
       "target_2r": 283.76,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -2.13,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -2.5,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-28",
       "exit_date": "2026-07-29",
       "exit_price": 279.44,
       "status": "CLOSED",
-      "sessions_held": 89
+      "sessions_held": 90
     },
     {
       "symbol": "POWERGRID",
@@ -73,16 +73,16 @@
       "weighted_entry": 274.77,
       "risk_per_share": 10.6,
       "target_2r": 295.97,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -3.19,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -3.55,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-06",
       "exit_date": "2026-05-07",
       "exit_price": 310.67,
       "status": "CLOSED",
-      "sessions_held": 159
+      "sessions_held": 160
     },
     {
       "symbol": "POWERGRID",
@@ -100,16 +100,16 @@
       "weighted_entry": 283.48,
       "risk_per_share": 8.21,
       "target_2r": 299.89,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -6.17,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -6.52,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 285.34,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "POWERGRID",
@@ -127,16 +127,16 @@
       "weighted_entry": 277.48,
       "risk_per_share": 5.72,
       "target_2r": 288.92,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -4.14,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -4.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-07",
       "exit_date": "2026-01-08",
       "exit_price": 256.87,
       "status": "CLOSED",
-      "sessions_held": 223
+      "sessions_held": 224
     },
     {
       "symbol": "POWERGRID",
@@ -154,16 +154,16 @@
       "weighted_entry": 277.69,
       "risk_per_share": 6.68,
       "target_2r": 291.06,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -4.21,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -4.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-08",
       "exit_date": "2025-10-09",
       "exit_price": 272.72,
       "status": "CLOSED",
-      "sessions_held": 284
+      "sessions_held": 285
     },
     {
       "symbol": "POWERGRID",
@@ -181,16 +181,16 @@
       "weighted_entry": 277.2,
       "risk_per_share": 6.04,
       "target_2r": 289.27,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -4.04,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -4.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-19",
       "exit_date": "2025-09-22",
       "exit_price": 274.63,
       "status": "CLOSED",
-      "sessions_held": 300
+      "sessions_held": 301
     },
     {
       "symbol": "POWERGRID",
@@ -208,16 +208,16 @@
       "weighted_entry": 284.82,
       "risk_per_share": 6.92,
       "target_2r": 298.65,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -6.61,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -6.96,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-02",
       "exit_price": 279.87,
       "status": "CLOSED",
-      "sessions_held": 352
+      "sessions_held": 353
     },
     {
       "symbol": "POWERGRID",
@@ -235,16 +235,16 @@
       "weighted_entry": 281.73,
       "risk_per_share": 8.79,
       "target_2r": 299.32,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -5.58,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -5.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 278.17,
       "status": "CLOSED",
-      "sessions_held": 420
+      "sessions_held": 421
     },
     {
       "symbol": "POWERGRID",
@@ -262,16 +262,16 @@
       "weighted_entry": 314.47,
       "risk_per_share": 10.75,
       "target_2r": 335.98,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -15.41,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -15.73,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-29",
       "exit_price": 311.19,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "POWERGRID",
@@ -289,16 +289,16 @@
       "weighted_entry": 313.4,
       "risk_per_share": 6.66,
       "target_2r": 326.73,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -15.13,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -15.44,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 318.46,
       "status": "CLOSED",
-      "sessions_held": 543
+      "sessions_held": 544
     },
     {
       "symbol": "POWERGRID",
@@ -316,16 +316,16 @@
       "weighted_entry": 312.61,
       "risk_per_share": 6.76,
       "target_2r": 326.12,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -14.91,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -15.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 312.14,
       "status": "CLOSED",
-      "sessions_held": 546
+      "sessions_held": 547
     },
     {
       "symbol": "POWERGRID",
@@ -343,16 +343,16 @@
       "weighted_entry": 306.84,
       "risk_per_share": 19.18,
       "target_2r": 345.2,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -13.31,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -13.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 303.86,
       "status": "CLOSED",
-      "sessions_held": 614
+      "sessions_held": 615
     },
     {
       "symbol": "POWERGRID",
@@ -370,16 +370,16 @@
       "weighted_entry": 296.54,
       "risk_per_share": 9.87,
       "target_2r": 316.27,
-      "latest_close": 266.0,
-      "latest_date": "2026-12-02",
-      "unrealised_return_pct": -10.3,
+      "latest_close": 265.0,
+      "latest_date": "2026-12-03",
+      "unrealised_return_pct": -10.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 248.84,
       "status": "CLOSED",
-      "sessions_held": 659
+      "sessions_held": 660
     }
   ]
 }
