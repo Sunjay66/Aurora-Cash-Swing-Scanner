@@ -161,7 +161,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
-      "exit_price": 4445.27,
+      "exit_price": 4445.26,
       "status": "CLOSED",
       "sessions_held": 321
     },
@@ -396,7 +396,7 @@
       "quantity_stage2": 36,
       "weighted_entry": 4077.8,
       "risk_per_share": 204.68,
-      "target_2r": 4487.16,
+      "target_2r": 4487.17,
       "latest_close": 3227.9,
       "latest_date": "2026-12-03",
       "unrealised_return_pct": -20.84,
@@ -404,7 +404,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-04",
       "exit_date": "2024-03-05",
-      "exit_price": 3940.58,
+      "exit_price": 3940.57,
       "status": "CLOSED",
       "sessions_held": 680
     }
