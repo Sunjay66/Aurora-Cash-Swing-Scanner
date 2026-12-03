@@ -313,7 +313,7 @@
       "stage2_entry_price": 21691.91,
       "quantity_stage1": 2,
       "quantity_stage2": 6,
-      "weighted_entry": 21643.47,
+      "weighted_entry": 21643.48,
       "risk_per_share": 492.26,
       "target_2r": 22627.99,
       "latest_close": 53415.0,
@@ -323,7 +323,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-18",
       "exit_date": "2024-01-19",
-      "exit_price": 22263.26,
+      "exit_price": 22263.25,
       "status": "CLOSED",
       "sessions_held": 723
     }
