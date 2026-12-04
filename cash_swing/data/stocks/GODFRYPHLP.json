@@ -253,7 +253,7 @@
       "entry_date": "2024-11-07",
       "entry_price": 2290.27,
       "atr14": 108.96,
-      "initial_stop": 2154.07,
+      "initial_stop": 2154.06,
       "stage2_signal_date": "2025-02-17",
       "stage2_entry_date": "2025-02-18",
       "stage2_entry_price": 2210.73,
@@ -269,7 +269,7 @@
       "hard_stop_date": "2024-11-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-08",
-      "exit_price": 2154.07,
+      "exit_price": 2154.06,
       "status": "CLOSED",
       "sessions_held": 513
     },
@@ -323,7 +323,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-23",
       "exit_date": "2024-09-24",
-      "exit_price": 2385.1,
+      "exit_price": 2385.11,
       "status": "CLOSED",
       "sessions_held": 574
     },
