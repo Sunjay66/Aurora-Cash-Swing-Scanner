@@ -1,7 +1,7 @@
 {
   "symbol": "RVNL",
   "company": "Rail Vikas Nigam Ltd.",
-  "market_date": "2026-12-03",
+  "market_date": "2026-12-04",
   "setups": [
     {
       "symbol": "RVNL",
@@ -19,16 +19,16 @@
       "weighted_entry": 203.1,
       "risk_per_share": 8.93,
       "target_2r": 220.96,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -7.98,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -8.47,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-16",
       "exit_price": 194.17,
       "status": "CLOSED",
-      "sessions_held": 16
+      "sessions_held": 17
     },
     {
       "symbol": "RVNL",
@@ -46,16 +46,16 @@
       "weighted_entry": 234.27,
       "risk_per_share": 6.63,
       "target_2r": 247.53,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -20.22,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -20.65,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-11",
       "exit_price": 227.64,
       "status": "CLOSED",
-      "sessions_held": 80
+      "sessions_held": 81
     },
     {
       "symbol": "RVNL",
@@ -73,16 +73,16 @@
       "weighted_entry": 303.92,
       "risk_per_share": 15.06,
       "target_2r": 334.04,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -38.5,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -38.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 298.47,
       "status": "CLOSED",
-      "sessions_held": 157
+      "sessions_held": 158
     },
     {
       "symbol": "RVNL",
@@ -100,16 +100,16 @@
       "weighted_entry": 375.47,
       "risk_per_share": 9.64,
       "target_2r": 394.76,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -50.22,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -50.49,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 341.86,
       "status": "CLOSED",
-      "sessions_held": 233
+      "sessions_held": 234
     },
     {
       "symbol": "RVNL",
@@ -127,16 +127,16 @@
       "weighted_entry": 377.32,
       "risk_per_share": 11.81,
       "target_2r": 400.94,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -50.47,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -50.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 343.45,
       "status": "CLOSED",
-      "sessions_held": 301
+      "sessions_held": 302
     },
     {
       "symbol": "RVNL",
@@ -154,16 +154,16 @@
       "weighted_entry": 418.76,
       "risk_per_share": 18.98,
       "target_2r": 456.72,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -55.37,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -55.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-30",
       "exit_date": "2025-06-02",
       "exit_price": 402.36,
       "status": "CLOSED",
-      "sessions_held": 385
+      "sessions_held": 386
     },
     {
       "symbol": "RVNL",
@@ -181,16 +181,16 @@
       "weighted_entry": 414.88,
       "risk_per_share": 19.42,
       "target_2r": 453.73,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -54.95,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -55.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 352.44,
       "status": "CLOSED",
-      "sessions_held": 404
+      "sessions_held": 405
     },
     {
       "symbol": "RVNL",
@@ -208,16 +208,16 @@
       "weighted_entry": 416.68,
       "risk_per_share": 19.45,
       "target_2r": 455.58,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -55.14,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -55.38,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-27",
       "exit_date": "2025-03-28",
       "exit_price": 352.88,
       "status": "CLOSED",
-      "sessions_held": 417
+      "sessions_held": 418
     },
     {
       "symbol": "RVNL",
@@ -235,16 +235,16 @@
       "weighted_entry": 435.2,
       "risk_per_share": 29.9,
       "target_2r": 494.99,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -57.05,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -57.28,
       "target_2r_touched": true,
       "hard_stop_date": "2025-02-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-03",
       "exit_price": 405.93,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "RVNL",
@@ -262,16 +262,16 @@
       "weighted_entry": 441.06,
       "risk_per_share": 19.08,
       "target_2r": 479.22,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -57.62,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -57.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 433.5,
       "status": "CLOSED",
-      "sessions_held": 492
+      "sessions_held": 493
     },
     {
       "symbol": "RVNL",
@@ -289,16 +289,16 @@
       "weighted_entry": 469.31,
       "risk_per_share": 39.37,
       "target_2r": 548.05,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -60.18,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -60.39,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-14",
       "exit_date": "2024-08-16",
       "exit_price": 552.56,
       "status": "CLOSED",
-      "sessions_held": 572
+      "sessions_held": 573
     },
     {
       "symbol": "RVNL",
@@ -316,16 +316,16 @@
       "weighted_entry": 379.74,
       "risk_per_share": 14.02,
       "target_2r": 407.78,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -50.78,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -51.05,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-04",
       "exit_date": "2024-06-05",
       "exit_price": 350.53,
       "status": "CLOSED",
-      "sessions_held": 632
+      "sessions_held": 633
     },
     {
       "symbol": "RVNL",
@@ -343,16 +343,16 @@
       "weighted_entry": 383.37,
       "risk_per_share": 18.07,
       "target_2r": 419.52,
-      "latest_close": 186.9,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -51.25,
+      "latest_close": 185.9,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -51.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-10",
       "exit_date": "2024-04-12",
       "exit_price": 255.06,
       "status": "CLOSED",
-      "sessions_held": 663
+      "sessions_held": 664
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "DMART",
   "company": "Avenue Supermarts Ltd.",
-  "market_date": "2026-12-03",
+  "market_date": "2026-12-04",
   "setups": [
     {
       "symbol": "DMART",
@@ -19,16 +19,16 @@
       "weighted_entry": 3470.0,
       "risk_per_share": 87.37,
       "target_2r": 3644.73,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": 2.97,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": 3.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 3500.0,
       "status": "CLOSED",
-      "sessions_held": 15
+      "sessions_held": 16
     },
     {
       "symbol": "DMART",
@@ -46,16 +46,16 @@
       "weighted_entry": 4074.8,
       "risk_per_share": 122.72,
       "target_2r": 4320.25,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -12.31,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -12.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-17",
       "exit_date": "2026-08-18",
       "exit_price": 3989.6,
       "status": "CLOSED",
-      "sessions_held": 75
+      "sessions_held": 76
     },
     {
       "symbol": "DMART",
@@ -73,16 +73,16 @@
       "weighted_entry": 4307.06,
       "risk_per_share": 138.82,
       "target_2r": 4584.71,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -17.04,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -16.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-02",
       "exit_date": "2026-07-03",
       "exit_price": 4090.0,
       "status": "CLOSED",
-      "sessions_held": 114
+      "sessions_held": 115
     },
     {
       "symbol": "DMART",
@@ -100,16 +100,16 @@
       "weighted_entry": 4189.23,
       "risk_per_share": 153.48,
       "target_2r": 4496.2,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -14.71,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -14.55,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 4489.8,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "DMART",
@@ -127,16 +127,16 @@
       "weighted_entry": 3943.75,
       "risk_per_share": 115.61,
       "target_2r": 4174.97,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -9.4,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -9.23,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-12",
       "exit_price": 3877.39,
       "status": "CLOSED",
-      "sessions_held": 181
+      "sessions_held": 182
     },
     {
       "symbol": "DMART",
@@ -154,16 +154,16 @@
       "weighted_entry": 3929.78,
       "risk_per_share": 121.9,
       "target_2r": 4173.59,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -9.08,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -8.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-16",
       "exit_date": "2026-02-17",
       "exit_price": 3869.9,
       "status": "CLOSED",
-      "sessions_held": 202
+      "sessions_held": 203
     },
     {
       "symbol": "DMART",
@@ -181,16 +181,16 @@
       "weighted_entry": 4199.04,
       "risk_per_share": 117.29,
       "target_2r": 4433.63,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -14.91,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -14.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-08",
       "exit_date": "2025-08-11",
       "exit_price": 4150.1,
       "status": "CLOSED",
-      "sessions_held": 329
+      "sessions_held": 330
     },
     {
       "symbol": "DMART",
@@ -208,16 +208,16 @@
       "weighted_entry": 4206.93,
       "risk_per_share": 132.26,
       "target_2r": 4471.45,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -15.07,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -14.91,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-04",
       "exit_date": "2025-07-07",
       "exit_price": 4279.0,
       "status": "CLOSED",
-      "sessions_held": 361
+      "sessions_held": 362
     },
     {
       "symbol": "DMART",
@@ -235,16 +235,16 @@
       "weighted_entry": 4200.38,
       "risk_per_share": 104.85,
       "target_2r": 4410.08,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -14.94,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -14.77,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-10",
       "exit_price": 4096.75,
       "status": "CLOSED",
-      "sessions_held": 369
+      "sessions_held": 370
     },
     {
       "symbol": "DMART",
@@ -262,16 +262,16 @@
       "weighted_entry": 4184.63,
       "risk_per_share": 117.9,
       "target_2r": 4420.43,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -14.62,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -14.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-27",
       "exit_date": "2025-05-28",
       "exit_price": 4094.0,
       "status": "CLOSED",
-      "sessions_held": 378
+      "sessions_held": 379
     },
     {
       "symbol": "DMART",
@@ -289,16 +289,16 @@
       "weighted_entry": 3873.77,
       "risk_per_share": 118.29,
       "target_2r": 4110.34,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -7.76,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -7.59,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 4079.0,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "DMART",
@@ -316,16 +316,16 @@
       "weighted_entry": 3899.99,
       "risk_per_share": 129.77,
       "target_2r": 4159.53,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -8.38,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -8.21,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-06",
       "exit_price": 3770.18,
       "status": "CLOSED",
-      "sessions_held": 452
+      "sessions_held": 453
     },
     {
       "symbol": "DMART",
@@ -343,16 +343,16 @@
       "weighted_entry": 3930.05,
       "risk_per_share": 149.96,
       "target_2r": 4229.96,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -9.09,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -8.91,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-07",
       "exit_price": 3875.24,
       "status": "CLOSED",
-      "sessions_held": 473
+      "sessions_held": 474
     },
     {
       "symbol": "DMART",
@@ -370,16 +370,16 @@
       "weighted_entry": 4126.74,
       "risk_per_share": 147.09,
       "target_2r": 4420.93,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -13.42,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -13.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-13",
       "exit_date": "2024-09-16",
       "exit_price": 5188.05,
       "status": "CLOSED",
-      "sessions_held": 556
+      "sessions_held": 557
     },
     {
       "symbol": "DMART",
@@ -397,16 +397,16 @@
       "weighted_entry": 4114.47,
       "risk_per_share": 142.11,
       "target_2r": 4398.68,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -13.16,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -12.99,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-30",
       "exit_date": "2024-09-02",
       "exit_price": 4977.0,
       "status": "CLOSED",
-      "sessions_held": 560
+      "sessions_held": 561
     },
     {
       "symbol": "DMART",
@@ -424,16 +424,16 @@
       "weighted_entry": 4120.2,
       "risk_per_share": 189.73,
       "target_2r": 4499.66,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -13.28,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -13.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-13",
       "exit_date": "2024-08-14",
       "exit_price": 4950.0,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "DMART",
@@ -451,16 +451,16 @@
       "weighted_entry": 4088.92,
       "risk_per_share": 206.5,
       "target_2r": 4501.92,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -12.62,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -12.45,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-13",
       "exit_date": "2024-06-14",
       "exit_price": 4692.0,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "DMART",
@@ -478,16 +478,16 @@
       "weighted_entry": 4006.25,
       "risk_per_share": 88.43,
       "target_2r": 4183.11,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -10.81,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -10.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-05",
       "exit_date": "2024-03-06",
       "exit_price": 3834.5,
       "status": "CLOSED",
-      "sessions_held": 685
+      "sessions_held": 686
     },
     {
       "symbol": "DMART",
@@ -505,16 +505,16 @@
       "weighted_entry": 4053.47,
       "risk_per_share": 106.95,
       "target_2r": 4267.37,
-      "latest_close": 3573.0,
-      "latest_date": "2026-12-03",
-      "unrealised_return_pct": -11.85,
+      "latest_close": 3579.8,
+      "latest_date": "2026-12-04",
+      "unrealised_return_pct": -11.69,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-03",
       "exit_price": 3941.95,
       "status": "CLOSED",
-      "sessions_held": 724
+      "sessions_held": 725
     }
   ]
 }
