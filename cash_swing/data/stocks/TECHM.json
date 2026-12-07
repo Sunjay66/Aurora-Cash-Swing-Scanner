@@ -1,7 +1,7 @@
 {
   "symbol": "TECHM",
   "company": "Tech Mahindra Ltd.",
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-07",
   "setups": [
     {
       "symbol": "TECHM",
@@ -19,16 +19,16 @@
       "weighted_entry": 866.75,
       "risk_per_share": 29.17,
       "target_2r": 925.09,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 5.44,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 11.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-11",
       "exit_date": "2026-11-12",
       "exit_price": 888.9,
       "status": "CLOSED",
-      "sessions_held": 33
+      "sessions_held": 34
     },
     {
       "symbol": "TECHM",
@@ -46,16 +46,16 @@
       "weighted_entry": 857.14,
       "risk_per_share": 20.59,
       "target_2r": 898.31,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 6.62,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 12.36,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-03",
       "exit_price": 792.69,
       "status": "CLOSED",
-      "sessions_held": 65
+      "sessions_held": 66
     },
     {
       "symbol": "TECHM",
@@ -73,16 +73,16 @@
       "weighted_entry": 737.64,
       "risk_per_share": 28.5,
       "target_2r": 794.63,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 23.89,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 30.56,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 810.65,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "TECHM",
@@ -100,16 +100,16 @@
       "weighted_entry": 737.59,
       "risk_per_share": 24.82,
       "target_2r": 787.23,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 23.9,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 30.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-03",
       "exit_date": "2026-06-04",
       "exit_price": 705.67,
       "status": "CLOSED",
-      "sessions_held": 131
+      "sessions_held": 132
     },
     {
       "symbol": "TECHM",
@@ -127,16 +127,16 @@
       "weighted_entry": 740.67,
       "risk_per_share": 28.24,
       "target_2r": 797.15,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 23.39,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 30.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-07",
       "exit_date": "2026-05-08",
       "exit_price": 702.53,
       "status": "CLOSED",
-      "sessions_held": 148
+      "sessions_held": 149
     },
     {
       "symbol": "TECHM",
@@ -154,16 +154,16 @@
       "weighted_entry": 734.14,
       "risk_per_share": 27.56,
       "target_2r": 789.26,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 24.49,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 31.18,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-13",
       "exit_date": "2026-04-15",
       "exit_price": 703.26,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "TECHM",
@@ -181,16 +181,16 @@
       "weighted_entry": 725.06,
       "risk_per_share": 14.64,
       "target_2r": 754.34,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 26.05,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 32.82,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-30",
       "exit_date": "2025-12-31",
       "exit_price": 780.5,
       "status": "CLOSED",
-      "sessions_held": 256
+      "sessions_held": 257
     },
     {
       "symbol": "TECHM",
@@ -208,16 +208,16 @@
       "weighted_entry": 723.69,
       "risk_per_share": 14.02,
       "target_2r": 751.72,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 26.28,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 33.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-18",
       "exit_date": "2025-11-19",
       "exit_price": 689.97,
       "status": "CLOSED",
-      "sessions_held": 259
+      "sessions_held": 260
     },
     {
       "symbol": "TECHM",
@@ -235,16 +235,16 @@
       "weighted_entry": 725.5,
       "risk_per_share": 16.43,
       "target_2r": 758.36,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 25.97,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 32.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-28",
       "exit_date": "2025-10-29",
       "exit_price": 702.29,
       "status": "CLOSED",
-      "sessions_held": 274
+      "sessions_held": 275
     },
     {
       "symbol": "TECHM",
@@ -262,16 +262,16 @@
       "weighted_entry": 732.33,
       "risk_per_share": 17.4,
       "target_2r": 767.12,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 24.79,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 31.51,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 713.97,
       "status": "CLOSED",
-      "sessions_held": 303
+      "sessions_held": 304
     },
     {
       "symbol": "TECHM",
@@ -289,16 +289,16 @@
       "weighted_entry": 731.37,
       "risk_per_share": 20.34,
       "target_2r": 772.04,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 24.96,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 31.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 717.5,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "TECHM",
@@ -316,16 +316,16 @@
       "weighted_entry": 747.05,
       "risk_per_share": 33.15,
       "target_2r": 813.35,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 22.33,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 28.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-22",
       "exit_date": "2025-05-23",
       "exit_price": 739.85,
       "status": "CLOSED",
-      "sessions_held": 399
+      "sessions_held": 400
     },
     {
       "symbol": "TECHM",
@@ -343,16 +343,16 @@
       "weighted_entry": 774.73,
       "risk_per_share": 22.61,
       "target_2r": 819.94,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 17.96,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 24.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-20",
       "exit_date": "2025-02-21",
       "exit_price": 778.72,
       "status": "CLOSED",
-      "sessions_held": 441
+      "sessions_held": 442
     },
     {
       "symbol": "TECHM",
@@ -370,16 +370,16 @@
       "weighted_entry": 774.84,
       "risk_per_share": 25.71,
       "target_2r": 826.26,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 17.95,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 24.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-07",
       "exit_date": "2024-11-08",
       "exit_price": 779.78,
       "status": "CLOSED",
-      "sessions_held": 513
+      "sessions_held": 514
     },
     {
       "symbol": "TECHM",
@@ -397,16 +397,16 @@
       "weighted_entry": 765.13,
       "risk_per_share": 26.56,
       "target_2r": 818.26,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 19.44,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 25.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-10",
       "exit_date": "2024-10-11",
       "exit_price": 746.3,
       "status": "CLOSED",
-      "sessions_held": 535
+      "sessions_held": 536
     },
     {
       "symbol": "TECHM",
@@ -424,16 +424,16 @@
       "weighted_entry": 728.15,
       "risk_per_share": 20.94,
       "target_2r": 770.04,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 25.51,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 32.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-02",
       "exit_date": "2024-08-05",
       "exit_price": 684.38,
       "status": "CLOSED",
-      "sessions_held": 617
+      "sessions_held": 618
     },
     {
       "symbol": "TECHM",
@@ -451,16 +451,16 @@
       "weighted_entry": 593.02,
       "risk_per_share": 21.8,
       "target_2r": 636.61,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 54.11,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 62.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-10",
       "exit_date": "2024-05-13",
       "exit_price": 577.95,
       "status": "CLOSED",
-      "sessions_held": 643
+      "sessions_held": 644
     },
     {
       "symbol": "TECHM",
@@ -478,16 +478,16 @@
       "weighted_entry": 599.87,
       "risk_per_share": 16.14,
       "target_2r": 632.15,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 52.35,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 60.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-26",
       "exit_date": "2024-02-27",
       "exit_price": 591.94,
       "status": "CLOSED",
-      "sessions_held": 685
+      "sessions_held": 686
     },
     {
       "symbol": "TECHM",
@@ -505,16 +505,16 @@
       "weighted_entry": 601.28,
       "risk_per_share": 16.47,
       "target_2r": 634.21,
-      "latest_close": 913.9,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 51.99,
+      "latest_close": 963.05,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 60.17,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-25",
       "exit_date": "2024-01-29",
       "exit_price": 611.6,
       "status": "CLOSED",
-      "sessions_held": 713
+      "sessions_held": 714
     }
   ]
 }

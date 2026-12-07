@@ -1,7 +1,7 @@
 {
   "symbol": "GVT&D",
   "company": "GE Vernova T&D India Ltd.",
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-07",
   "setups": [
     {
       "symbol": "GVT&D",
@@ -19,16 +19,16 @@
       "weighted_entry": 4343.9,
       "risk_per_share": 238.22,
       "target_2r": 4820.35,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -1.75,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -4.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-20",
       "exit_date": "2026-11-23",
       "exit_price": 4235.0,
       "status": "CLOSED",
-      "sessions_held": 17
+      "sessions_held": 18
     },
     {
       "symbol": "GVT&D",
@@ -46,16 +46,16 @@
       "weighted_entry": 4346.67,
       "risk_per_share": 228.08,
       "target_2r": 4802.83,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -1.81,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -4.64,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 3947.92,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "GVT&D",
@@ -73,16 +73,16 @@
       "weighted_entry": 4388.27,
       "risk_per_share": 180.3,
       "target_2r": 4748.87,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -2.74,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -5.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-04",
       "exit_date": "2026-09-07",
       "exit_price": 4334.5,
       "status": "CLOSED",
-      "sessions_held": 61
+      "sessions_held": 62
     },
     {
       "symbol": "GVT&D",
@@ -100,16 +100,16 @@
       "weighted_entry": 4400.0,
       "risk_per_share": 177.75,
       "target_2r": 4755.51,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -3.0,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -5.8,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-02",
       "exit_price": 4222.25,
       "status": "CLOSED",
-      "sessions_held": 64
+      "sessions_held": 65
     },
     {
       "symbol": "GVT&D",
@@ -127,16 +127,16 @@
       "weighted_entry": 4216.09,
       "risk_per_share": 237.39,
       "target_2r": 4690.88,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 1.23,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -1.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-30",
       "exit_date": "2026-04-01",
       "exit_price": 3751.61,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "GVT&D",
@@ -154,16 +154,16 @@
       "weighted_entry": 3390.08,
       "risk_per_share": 169.3,
       "target_2r": 3728.69,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 25.9,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 22.27,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 3550.71,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "GVT&D",
@@ -181,16 +181,16 @@
       "weighted_entry": 3332.71,
       "risk_per_share": 157.39,
       "target_2r": 3647.49,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 28.06,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 24.37,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-18",
       "exit_price": 2835.21,
       "status": "CLOSED",
-      "sessions_held": 239
+      "sessions_held": 240
     },
     {
       "symbol": "GVT&D",
@@ -208,16 +208,16 @@
       "weighted_entry": 3343.45,
       "risk_per_share": 132.04,
       "target_2r": 3607.53,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 27.65,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 23.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-06",
       "exit_date": "2025-11-07",
       "exit_price": 3002.57,
       "status": "CLOSED",
-      "sessions_held": 270
+      "sessions_held": 271
     },
     {
       "symbol": "GVT&D",
@@ -235,16 +235,16 @@
       "weighted_entry": 1652.49,
       "risk_per_share": 93.04,
       "target_2r": 1838.58,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 158.28,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 150.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-16",
       "exit_date": "2025-06-17",
       "exit_price": 2307.25,
       "status": "CLOSED",
-      "sessions_held": 401
+      "sessions_held": 402
     },
     {
       "symbol": "GVT&D",
@@ -262,16 +262,16 @@
       "weighted_entry": 1663.56,
       "risk_per_share": 88.67,
       "target_2r": 1840.9,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 156.56,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 149.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 1474.49,
       "status": "CLOSED",
-      "sessions_held": 421
+      "sessions_held": 422
     },
     {
       "symbol": "GVT&D",
@@ -289,16 +289,16 @@
       "weighted_entry": 1740.54,
       "risk_per_share": 119.84,
       "target_2r": 1980.23,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 145.21,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 138.14,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-14",
       "exit_price": 1718.59,
       "status": "CLOSED",
-      "sessions_held": 510
+      "sessions_held": 511
     },
     {
       "symbol": "GVT&D",
@@ -316,16 +316,16 @@
       "weighted_entry": 1725.7,
       "risk_per_share": 126.57,
       "target_2r": 1978.84,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 147.32,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 140.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-05",
       "exit_date": "2024-11-06",
       "exit_price": 1740.5,
       "status": "CLOSED",
-      "sessions_held": 516
+      "sessions_held": 517
     },
     {
       "symbol": "GVT&D",
@@ -343,16 +343,16 @@
       "weighted_entry": 1698.92,
       "risk_per_share": 108.44,
       "target_2r": 1915.81,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 151.22,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 143.98,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-21",
       "exit_date": "2024-10-22",
       "exit_price": 1752.44,
       "status": "CLOSED",
-      "sessions_held": 534
+      "sessions_held": 535
     },
     {
       "symbol": "GVT&D",
@@ -370,16 +370,16 @@
       "weighted_entry": 1716.8,
       "risk_per_share": 100.31,
       "target_2r": 1917.42,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 148.6,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 141.44,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-16",
       "exit_price": 1660.1,
       "status": "CLOSED",
-      "sessions_held": 551
+      "sessions_held": 552
     },
     {
       "symbol": "GVT&D",
@@ -397,16 +397,16 @@
       "weighted_entry": 1691.05,
       "risk_per_share": 109.51,
       "target_2r": 1910.07,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 152.39,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 145.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-12",
       "exit_date": "2024-08-13",
       "exit_price": 1740.36,
       "status": "CLOSED",
-      "sessions_held": 581
+      "sessions_held": 582
     },
     {
       "symbol": "GVT&D",
@@ -424,16 +424,16 @@
       "weighted_entry": 1454.6,
       "risk_per_share": 63.86,
       "target_2r": 1582.32,
-      "latest_close": 4268.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 193.41,
+      "latest_close": 4145.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 184.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-10",
       "exit_date": "2024-04-12",
       "exit_price": 919.93,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     }
   ]
 }

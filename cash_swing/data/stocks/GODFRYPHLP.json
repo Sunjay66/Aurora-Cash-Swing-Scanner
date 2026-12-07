@@ -1,7 +1,7 @@
 {
   "symbol": "GODFRYPHLP",
   "company": "Godfrey Phillips India Ltd.",
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-07",
   "setups": [
     {
       "symbol": "GODFRYPHLP",
@@ -19,16 +19,16 @@
       "weighted_entry": 1917.0,
       "risk_per_share": 74.41,
       "target_2r": 2065.81,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -7.15,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -7.56,
       "target_2r_touched": false,
       "hard_stop_date": "2026-12-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-12-02",
       "exit_price": 1842.59,
       "status": "CLOSED",
-      "sessions_held": 4
+      "sessions_held": 5
     },
     {
       "symbol": "GODFRYPHLP",
@@ -46,16 +46,16 @@
       "weighted_entry": 1812.0,
       "risk_per_share": 81.24,
       "target_2r": 1974.48,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -1.77,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -2.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 1764.9,
       "status": "CLOSED",
-      "sessions_held": 14
+      "sessions_held": 15
     },
     {
       "symbol": "GODFRYPHLP",
@@ -73,16 +73,16 @@
       "weighted_entry": 2242.02,
       "risk_per_share": 101.41,
       "target_2r": 2444.84,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -20.61,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -20.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 2183.94,
       "status": "CLOSED",
-      "sessions_held": 84
+      "sessions_held": 85
     },
     {
       "symbol": "GODFRYPHLP",
@@ -100,16 +100,16 @@
       "weighted_entry": 2246.92,
       "risk_per_share": 72.76,
       "target_2r": 2392.44,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -20.78,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -21.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-23",
       "exit_date": "2026-06-24",
       "exit_price": 2194.21,
       "status": "CLOSED",
-      "sessions_held": 113
+      "sessions_held": 114
     },
     {
       "symbol": "GODFRYPHLP",
@@ -127,16 +127,16 @@
       "weighted_entry": 2219.47,
       "risk_per_share": 130.44,
       "target_2r": 2480.35,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -19.8,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -20.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 2077.96,
       "status": "CLOSED",
-      "sessions_held": 160
+      "sessions_held": 161
     },
     {
       "symbol": "GODFRYPHLP",
@@ -154,16 +154,16 @@
       "weighted_entry": 2322.88,
       "risk_per_share": 149.49,
       "target_2r": 2621.87,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -23.37,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -23.72,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-23",
       "exit_price": 2327.69,
       "status": "CLOSED",
-      "sessions_held": 194
+      "sessions_held": 195
     },
     {
       "symbol": "GODFRYPHLP",
@@ -181,16 +181,16 @@
       "weighted_entry": 2424.14,
       "risk_per_share": 124.5,
       "target_2r": 2673.14,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -26.57,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -26.9,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-30",
       "exit_price": 2864.56,
       "status": "CLOSED",
-      "sessions_held": 355
+      "sessions_held": 356
     },
     {
       "symbol": "GODFRYPHLP",
@@ -208,16 +208,16 @@
       "weighted_entry": 2166.95,
       "risk_per_share": 132.26,
       "target_2r": 2431.47,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -17.86,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -18.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 2084.37,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "GODFRYPHLP",
@@ -235,16 +235,16 @@
       "weighted_entry": 2098.85,
       "risk_per_share": 125.78,
       "target_2r": 2350.41,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -15.19,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -15.57,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-11",
       "exit_price": 1625.64,
       "status": "CLOSED",
-      "sessions_held": 448
+      "sessions_held": 449
     },
     {
       "symbol": "GODFRYPHLP",
@@ -253,7 +253,7 @@
       "entry_date": "2024-11-07",
       "entry_price": 2290.27,
       "atr14": 108.96,
-      "initial_stop": 2154.06,
+      "initial_stop": 2154.07,
       "stage2_signal_date": "2025-02-17",
       "stage2_entry_date": "2025-02-18",
       "stage2_entry_price": 2210.73,
@@ -262,16 +262,16 @@
       "weighted_entry": 2230.34,
       "risk_per_share": 136.2,
       "target_2r": 2502.75,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -20.19,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -20.55,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-08",
-      "exit_price": 2154.06,
+      "exit_price": 2154.07,
       "status": "CLOSED",
-      "sessions_held": 513
+      "sessions_held": 514
     },
     {
       "symbol": "GODFRYPHLP",
@@ -289,16 +289,16 @@
       "weighted_entry": 2228.02,
       "risk_per_share": 140.87,
       "target_2r": 2509.76,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -20.11,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -20.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 2209.96,
       "status": "CLOSED",
-      "sessions_held": 533
+      "sessions_held": 534
     },
     {
       "symbol": "GODFRYPHLP",
@@ -316,16 +316,16 @@
       "weighted_entry": 1940.79,
       "risk_per_share": 72.87,
       "target_2r": 2086.52,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -8.28,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -8.7,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-23",
       "exit_date": "2024-09-24",
-      "exit_price": 2385.11,
+      "exit_price": 2385.1,
       "status": "CLOSED",
-      "sessions_held": 574
+      "sessions_held": 575
     },
     {
       "symbol": "GODFRYPHLP",
@@ -343,16 +343,16 @@
       "weighted_entry": 1693.29,
       "risk_per_share": 44.1,
       "target_2r": 1781.48,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 5.12,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 4.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 1004.95,
       "status": "CLOSED",
-      "sessions_held": 647
+      "sessions_held": 648
     },
     {
       "symbol": "GODFRYPHLP",
@@ -370,16 +370,16 @@
       "weighted_entry": 690.28,
       "risk_per_share": 18.81,
       "target_2r": 727.9,
-      "latest_close": 1780.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 157.87,
+      "latest_close": 1772.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 156.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2023-12-28",
       "exit_date": "2023-12-29",
       "exit_price": 667.19,
       "status": "CLOSED",
-      "sessions_held": 725
+      "sessions_held": 726
     }
   ]
 }

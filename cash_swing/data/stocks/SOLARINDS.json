@@ -1,7 +1,7 @@
 {
   "symbol": "SOLARINDS",
   "company": "Solar Industries India Ltd.",
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-07",
   "setups": [
     {
       "symbol": "SOLARINDS",
@@ -19,16 +19,16 @@
       "weighted_entry": 20457.78,
       "risk_per_share": 632.14,
       "target_2r": 21722.06,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -2.04,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -2.9,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "OPEN",
-      "sessions_held": 3
+      "sessions_held": 4
     },
     {
       "symbol": "SOLARINDS",
@@ -46,16 +46,16 @@
       "weighted_entry": 20484.22,
       "risk_per_share": 806.43,
       "target_2r": 22097.08,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": -2.17,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -3.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-15",
       "exit_date": "2026-10-16",
       "exit_price": 19959.0,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 37
     },
     {
       "symbol": "SOLARINDS",
@@ -73,16 +73,16 @@
       "weighted_entry": 19980.95,
       "risk_per_share": 705.92,
       "target_2r": 21392.8,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 0.3,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": -0.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 17853.45,
       "status": "CLOSED",
-      "sessions_held": 114
+      "sessions_held": 115
     },
     {
       "symbol": "SOLARINDS",
@@ -100,16 +100,16 @@
       "weighted_entry": 18524.24,
       "risk_per_share": 718.06,
       "target_2r": 19960.35,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 8.18,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 7.24,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 15540.82,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     },
     {
       "symbol": "SOLARINDS",
@@ -127,16 +127,16 @@
       "weighted_entry": 13822.37,
       "risk_per_share": 484.98,
       "target_2r": 14792.33,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 44.98,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 43.72,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-13",
       "exit_price": 12896.11,
       "status": "CLOSED",
-      "sessions_held": 222
+      "sessions_held": 223
     },
     {
       "symbol": "SOLARINDS",
@@ -154,16 +154,16 @@
       "weighted_entry": 14136.26,
       "risk_per_share": 438.04,
       "target_2r": 15012.35,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 41.76,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 40.53,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-22",
       "exit_date": "2025-09-23",
       "exit_price": 14455.46,
       "status": "CLOSED",
-      "sessions_held": 298
+      "sessions_held": 299
     },
     {
       "symbol": "SOLARINDS",
@@ -172,7 +172,7 @@
       "entry_date": "2025-03-10",
       "entry_price": 9468.83,
       "atr14": 250.26,
-      "initial_stop": 9156.0,
+      "initial_stop": 9156.01,
       "stage2_signal_date": "2025-03-19",
       "stage2_entry_date": "2025-03-20",
       "stage2_entry_price": 10312.73,
@@ -181,16 +181,16 @@
       "weighted_entry": 10090.65,
       "risk_per_share": 312.83,
       "target_2r": 10716.31,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 98.6,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 96.87,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 10866.97,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "SOLARINDS",
@@ -208,16 +208,16 @@
       "weighted_entry": 10295.98,
       "risk_per_share": 462.7,
       "target_2r": 11221.38,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 94.64,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 92.94,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-03",
       "exit_price": 9774.67,
       "status": "CLOSED",
-      "sessions_held": 453
+      "sessions_held": 454
     },
     {
       "symbol": "SOLARINDS",
@@ -235,16 +235,16 @@
       "weighted_entry": 10391.79,
       "risk_per_share": 467.42,
       "target_2r": 11326.63,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 92.84,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 91.16,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 10715.2,
       "status": "CLOSED",
-      "sessions_held": 497
+      "sessions_held": 498
     },
     {
       "symbol": "SOLARINDS",
@@ -262,23 +262,23 @@
       "weighted_entry": 10501.39,
       "risk_per_share": 412.27,
       "target_2r": 11325.94,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 90.83,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 89.17,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-04",
       "exit_price": 10749.45,
       "status": "CLOSED",
-      "sessions_held": 558
+      "sessions_held": 559
     },
     {
       "symbol": "SOLARINDS",
       "company": "Solar Industries India Ltd.",
       "signal_date": "2024-05-21",
       "entry_date": "2024-05-22",
-      "entry_price": 9501.7,
+      "entry_price": 9501.69,
       "atr14": 326.64,
       "initial_stop": 9093.4,
       "stage2_signal_date": "2025-03-19",
@@ -289,16 +289,16 @@
       "weighted_entry": 10099.3,
       "risk_per_share": 408.3,
       "target_2r": 10915.89,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 98.43,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 96.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-28",
       "exit_date": "2024-05-29",
       "exit_price": 9401.64,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 630
     },
     {
       "symbol": "SOLARINDS",
@@ -316,16 +316,16 @@
       "weighted_entry": 9165.9,
       "risk_per_share": 264.51,
       "target_2r": 9694.92,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 118.64,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 116.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 6811.79,
       "status": "CLOSED",
-      "sessions_held": 685
+      "sessions_held": 686
     },
     {
       "symbol": "SOLARINDS",
@@ -343,16 +343,16 @@
       "weighted_entry": 9173.53,
       "risk_per_share": 252.04,
       "target_2r": 9677.61,
-      "latest_close": 20040.0,
-      "latest_date": "2026-12-04",
-      "unrealised_return_pct": 118.45,
+      "latest_close": 19865.0,
+      "latest_date": "2026-12-07",
+      "unrealised_return_pct": 116.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-15",
       "exit_date": "2024-02-16",
       "exit_price": 6819.73,
       "status": "CLOSED",
-      "sessions_held": 695
+      "sessions_held": 696
     }
   ]
 }
