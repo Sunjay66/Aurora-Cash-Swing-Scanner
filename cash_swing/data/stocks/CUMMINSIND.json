@@ -359,7 +359,7 @@
       "company": "Cummins India Ltd.",
       "signal_date": "2024-09-11",
       "entry_date": "2024-09-12",
-      "entry_price": 3717.03,
+      "entry_price": 3717.04,
       "atr14": 80.78,
       "initial_stop": 3616.06,
       "stage2_signal_date": "2025-05-22",
@@ -404,7 +404,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-27",
       "exit_date": "2024-08-28",
-      "exit_price": 3673.31,
+      "exit_price": 3673.3,
       "status": "CLOSED",
       "sessions_held": 569
     },
