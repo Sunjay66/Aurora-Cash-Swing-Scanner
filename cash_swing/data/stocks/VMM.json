@@ -1,7 +1,7 @@
 {
   "symbol": "VMM",
   "company": "Vishal Mega Mart Ltd.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "setups": [
     {
       "symbol": "VMM",
@@ -19,16 +19,16 @@
       "weighted_entry": 94.59,
       "risk_per_share": 3.47,
       "target_2r": 101.53,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -7.05,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -6.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-02",
       "exit_date": "2026-12-03",
       "exit_price": 93.5,
       "status": "CLOSED",
-      "sessions_held": 8
+      "sessions_held": 9
     },
     {
       "symbol": "VMM",
@@ -46,16 +46,16 @@
       "weighted_entry": 95.5,
       "risk_per_share": 3.56,
       "target_2r": 102.62,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -7.94,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -7.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-17",
       "exit_date": "2026-11-18",
       "exit_price": 92.09,
       "status": "CLOSED",
-      "sessions_held": 16
+      "sessions_held": 17
     },
     {
       "symbol": "VMM",
@@ -73,16 +73,16 @@
       "weighted_entry": 120.98,
       "risk_per_share": 4.55,
       "target_2r": 130.09,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -27.33,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -27.26,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-07",
       "exit_price": 116.43,
       "status": "CLOSED",
-      "sessions_held": 106
+      "sessions_held": 107
     },
     {
       "symbol": "VMM",
@@ -100,16 +100,16 @@
       "weighted_entry": 123.78,
       "risk_per_share": 6.25,
       "target_2r": 136.28,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -28.97,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -28.91,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-09",
       "exit_price": 110.19,
       "status": "CLOSED",
-      "sessions_held": 164
+      "sessions_held": 165
     },
     {
       "symbol": "VMM",
@@ -127,16 +127,16 @@
       "weighted_entry": 128.75,
       "risk_per_share": 4.42,
       "target_2r": 137.59,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -31.71,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -31.65,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-30",
       "exit_date": "2025-12-31",
       "exit_price": 135.13,
       "status": "CLOSED",
-      "sessions_held": 234
+      "sessions_held": 235
     },
     {
       "symbol": "VMM",
@@ -154,16 +154,16 @@
       "weighted_entry": 131.51,
       "risk_per_share": 4.82,
       "target_2r": 141.16,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -33.15,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -33.09,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-09",
       "exit_date": "2025-10-10",
       "exit_price": 148.8,
       "status": "CLOSED",
-      "sessions_held": 288
+      "sessions_held": 289
     },
     {
       "symbol": "VMM",
@@ -181,16 +181,16 @@
       "weighted_entry": 110.9,
       "risk_per_share": 3.62,
       "target_2r": 118.14,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -20.72,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -20.65,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 96.35,
       "status": "CLOSED",
-      "sessions_held": 415
+      "sessions_held": 416
     },
     {
       "symbol": "VMM",
@@ -208,16 +208,16 @@
       "weighted_entry": 121.0,
       "risk_per_share": 6.42,
       "target_2r": 133.85,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -27.34,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -27.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-07",
       "exit_date": "2025-02-10",
       "exit_price": 112.81,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "VMM",
@@ -235,16 +235,16 @@
       "weighted_entry": 120.87,
       "risk_per_share": 7.13,
       "target_2r": 135.13,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -27.26,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -27.2,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-21",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-21",
       "exit_price": 105.37,
       "status": "CLOSED",
-      "sessions_held": 464
+      "sessions_held": 465
     },
     {
       "symbol": "VMM",
@@ -262,16 +262,16 @@
       "weighted_entry": 120.61,
       "risk_per_share": 8.9,
       "target_2r": 138.41,
-      "latest_close": 87.92,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -27.11,
+      "latest_close": 88.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -27.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-10",
       "exit_date": "2025-01-13",
       "exit_price": 105.9,
       "status": "CLOSED",
-      "sessions_held": 472
+      "sessions_held": 473
     }
   ]
 }

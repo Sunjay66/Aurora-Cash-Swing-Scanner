@@ -1,7 +1,7 @@
 {
   "symbol": "PAGEIND",
   "company": "Page Industries Ltd.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "setups": [
     {
       "symbol": "PAGEIND",
@@ -20,7 +20,7 @@
       "risk_per_share": 1219.54,
       "target_2r": 38763.06,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -12.19,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-12",
@@ -28,7 +28,7 @@
       "exit_date": "2026-11-12",
       "exit_price": 35104.45,
       "status": "CLOSED",
-      "sessions_held": 18
+      "sessions_held": 19
     },
     {
       "symbol": "PAGEIND",
@@ -47,7 +47,7 @@
       "risk_per_share": 1147.12,
       "target_2r": 39130.74,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -13.41,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -55,7 +55,7 @@
       "exit_date": "2026-09-30",
       "exit_price": 36518.04,
       "status": "CLOSED",
-      "sessions_held": 49
+      "sessions_held": 50
     },
     {
       "symbol": "PAGEIND",
@@ -74,7 +74,7 @@
       "risk_per_share": 1044.94,
       "target_2r": 42668.14,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -21.4,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-31",
@@ -82,7 +82,7 @@
       "exit_date": "2026-07-31",
       "exit_price": 39533.31,
       "status": "CLOSED",
-      "sessions_held": 87
+      "sessions_held": 88
     },
     {
       "symbol": "PAGEIND",
@@ -101,7 +101,7 @@
       "risk_per_share": 1088.38,
       "target_2r": 38297.86,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -11.7,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -109,7 +109,7 @@
       "exit_date": "2026-06-02",
       "exit_price": 36644.14,
       "status": "CLOSED",
-      "sessions_held": 139
+      "sessions_held": 140
     },
     {
       "symbol": "PAGEIND",
@@ -128,7 +128,7 @@
       "risk_per_share": 1148.24,
       "target_2r": 37191.19,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -8.6,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -136,7 +136,7 @@
       "exit_date": "2026-04-30",
       "exit_price": 36451.35,
       "status": "CLOSED",
-      "sessions_held": 168
+      "sessions_held": 169
     },
     {
       "symbol": "PAGEIND",
@@ -155,7 +155,7 @@
       "risk_per_share": 1393.17,
       "target_2r": 38266.85,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -10.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-11",
@@ -163,7 +163,7 @@
       "exit_date": "2026-02-11",
       "exit_price": 33654.45,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "PAGEIND",
@@ -182,7 +182,7 @@
       "risk_per_share": 1373.55,
       "target_2r": 40612.27,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -15.77,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-01",
@@ -190,14 +190,14 @@
       "exit_date": "2025-08-01",
       "exit_price": 45597.37,
       "status": "CLOSED",
-      "sessions_held": 331
+      "sessions_held": 332
     },
     {
       "symbol": "PAGEIND",
       "company": "Page Industries Ltd.",
       "signal_date": "2025-06-25",
       "entry_date": "2025-06-26",
-      "entry_price": 46941.65,
+      "entry_price": 46941.64,
       "atr14": 1070.26,
       "initial_stop": 45603.82,
       "stage2_signal_date": "2026-04-13",
@@ -209,7 +209,7 @@
       "risk_per_share": 1337.83,
       "target_2r": 40534.98,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -15.75,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -217,7 +217,7 @@
       "exit_date": "2025-07-03",
       "exit_price": 46634.26,
       "status": "CLOSED",
-      "sessions_held": 357
+      "sessions_held": 358
     },
     {
       "symbol": "PAGEIND",
@@ -236,7 +236,7 @@
       "risk_per_share": 1061.2,
       "target_2r": 39658.73,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -15.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -244,16 +244,16 @@
       "exit_date": "2025-06-13",
       "exit_price": 44887.55,
       "status": "CLOSED",
-      "sessions_held": 369
+      "sessions_held": 370
     },
     {
       "symbol": "PAGEIND",
       "company": "Page Industries Ltd.",
       "signal_date": "2025-03-24",
       "entry_date": "2025-03-25",
-      "entry_price": 41906.29,
-      "atr14": 855.33,
-      "initial_stop": 40837.12,
+      "entry_price": 41906.28,
+      "atr14": 855.34,
+      "initial_stop": 40837.11,
       "stage2_signal_date": "2025-04-17",
       "stage2_entry_date": "2025-04-21",
       "stage2_entry_price": 43721.46,
@@ -263,15 +263,15 @@
       "risk_per_share": 1069.17,
       "target_2r": 45406.0,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -26.28,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
-      "exit_price": 40837.12,
+      "exit_price": 40837.11,
       "status": "CLOSED",
-      "sessions_held": 419
+      "sessions_held": 420
     },
     {
       "symbol": "PAGEIND",
@@ -290,15 +290,15 @@
       "risk_per_share": 1387.31,
       "target_2r": 46363.4,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -26.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-14",
       "exit_date": "2024-11-18",
-      "exit_price": 44008.47,
+      "exit_price": 44008.46,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "PAGEIND",
@@ -317,7 +317,7 @@
       "risk_per_share": 1335.33,
       "target_2r": 46039.25,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -26.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -325,16 +325,16 @@
       "exit_date": "2024-10-22",
       "exit_price": 42950.95,
       "status": "CLOSED",
-      "sessions_held": 533
+      "sessions_held": 534
     },
     {
       "symbol": "PAGEIND",
       "company": "Page Industries Ltd.",
       "signal_date": "2024-09-12",
       "entry_date": "2024-09-13",
-      "entry_price": 41601.79,
+      "entry_price": 41601.78,
       "atr14": 909.46,
-      "initial_stop": 40464.96,
+      "initial_stop": 40464.95,
       "stage2_signal_date": "2025-04-17",
       "stage2_entry_date": "2025-04-21",
       "stage2_entry_price": 43721.46,
@@ -344,15 +344,15 @@
       "risk_per_share": 1136.83,
       "target_2r": 45465.19,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -26.15,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-24",
-      "exit_price": 40464.96,
+      "exit_price": 40464.95,
       "status": "CLOSED",
-      "sessions_held": 551
+      "sessions_held": 552
     },
     {
       "symbol": "PAGEIND",
@@ -371,7 +371,7 @@
       "risk_per_share": 789.51,
       "target_2r": 35840.73,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -6.91,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-24",
@@ -379,7 +379,7 @@
       "exit_date": "2024-05-24",
       "exit_price": 33090.38,
       "status": "CLOSED",
-      "sessions_held": 631
+      "sessions_held": 632
     },
     {
       "symbol": "PAGEIND",
@@ -398,7 +398,7 @@
       "risk_per_share": 904.4,
       "target_2r": 36218.11,
       "latest_close": 31895.0,
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "unrealised_return_pct": -7.31,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-15",
@@ -406,7 +406,7 @@
       "exit_date": "2024-04-15",
       "exit_price": 33713.44,
       "status": "CLOSED",
-      "sessions_held": 656
+      "sessions_held": 657
     }
   ]
 }

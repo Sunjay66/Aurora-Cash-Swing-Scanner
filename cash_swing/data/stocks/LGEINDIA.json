@@ -1,7 +1,7 @@
 {
   "symbol": "LGEINDIA",
   "company": "LG Electronics India Ltd.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "setups": [
     {
       "symbol": "LGEINDIA",
@@ -19,16 +19,16 @@
       "weighted_entry": 1774.6,
       "risk_per_share": 63.16,
       "target_2r": 1900.92,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -2.33,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -1.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-12",
       "exit_date": "2026-11-13",
       "exit_price": 1725.4,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "LGEINDIA",
@@ -46,16 +46,16 @@
       "weighted_entry": 1579.65,
       "risk_per_share": 40.83,
       "target_2r": 1661.31,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 9.72,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 10.28,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-21",
       "exit_date": "2026-08-24",
       "exit_price": 1623.0,
       "status": "CLOSED",
-      "sessions_held": 82
+      "sessions_held": 83
     },
     {
       "symbol": "LGEINDIA",
@@ -73,16 +73,16 @@
       "weighted_entry": 1580.57,
       "risk_per_share": 42.96,
       "target_2r": 1666.5,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 9.66,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 10.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-21",
       "exit_date": "2026-07-22",
       "exit_price": 1561.1,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "LGEINDIA",
@@ -100,16 +100,16 @@
       "weighted_entry": 1580.17,
       "risk_per_share": 45.55,
       "target_2r": 1671.28,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 9.68,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 10.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 1583.9,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "LGEINDIA",
@@ -127,16 +127,16 @@
       "weighted_entry": 1573.7,
       "risk_per_share": 59.08,
       "target_2r": 1691.86,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 10.14,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 10.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-18",
       "exit_date": "2026-05-19",
       "exit_price": 1525.4,
       "status": "CLOSED",
-      "sessions_held": 139
+      "sessions_held": 140
     },
     {
       "symbol": "LGEINDIA",
@@ -154,16 +154,16 @@
       "weighted_entry": 1600.74,
       "risk_per_share": 90.61,
       "target_2r": 1781.96,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 8.27,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 8.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 1559.6,
       "status": "CLOSED",
-      "sessions_held": 158
+      "sessions_held": 159
     },
     {
       "symbol": "LGEINDIA",
@@ -181,16 +181,16 @@
       "weighted_entry": 1555.22,
       "risk_per_share": 47.54,
       "target_2r": 1650.31,
-      "latest_close": 1733.2,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 11.44,
+      "latest_close": 1742.0,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 12.01,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-12",
       "exit_price": 1410.0,
       "status": "CLOSED",
-      "sessions_held": 205
+      "sessions_held": 206
     }
   ]
 }

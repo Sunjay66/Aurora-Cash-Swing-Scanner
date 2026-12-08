@@ -1,7 +1,7 @@
 {
   "symbol": "KALYANKJIL",
   "company": "Kalyan Jewellers India Ltd.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "setups": [
     {
       "symbol": "KALYANKJIL",
@@ -19,16 +19,16 @@
       "weighted_entry": 663.19,
       "risk_per_share": 29.52,
       "target_2r": 722.23,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 3.89,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 6.44,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-20",
       "exit_date": "2026-11-23",
       "exit_price": 640.1,
       "status": "CLOSED",
-      "sessions_held": 18
+      "sessions_held": 19
     },
     {
       "symbol": "KALYANKJIL",
@@ -46,16 +46,16 @@
       "weighted_entry": 444.82,
       "risk_per_share": 20.81,
       "target_2r": 486.45,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 54.89,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 58.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-23",
       "exit_date": "2026-06-24",
       "exit_price": 371.68,
       "status": "CLOSED",
-      "sessions_held": 117
+      "sessions_held": 118
     },
     {
       "symbol": "KALYANKJIL",
@@ -73,16 +73,16 @@
       "weighted_entry": 452.23,
       "risk_per_share": 13.28,
       "target_2r": 478.78,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 52.36,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 56.09,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-11",
       "exit_price": 396.05,
       "status": "CLOSED",
-      "sessions_held": 144
+      "sessions_held": 145
     },
     {
       "symbol": "KALYANKJIL",
@@ -100,16 +100,16 @@
       "weighted_entry": 437.7,
       "risk_per_share": 20.53,
       "target_2r": 478.76,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 57.41,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 61.27,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-07",
       "exit_price": 412.7,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "KALYANKJIL",
@@ -127,16 +127,16 @@
       "weighted_entry": 500.21,
       "risk_per_share": 12.68,
       "target_2r": 525.58,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 37.74,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 41.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-12",
       "exit_date": "2026-01-13",
       "exit_price": 502.9,
       "status": "CLOSED",
-      "sessions_held": 227
+      "sessions_held": 228
     },
     {
       "symbol": "KALYANKJIL",
@@ -154,16 +154,16 @@
       "weighted_entry": 502.08,
       "risk_per_share": 15.05,
       "target_2r": 532.19,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 37.23,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 40.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-03",
       "exit_date": "2025-12-04",
       "exit_price": 489.9,
       "status": "CLOSED",
-      "sessions_held": 249
+      "sessions_held": 250
     },
     {
       "symbol": "KALYANKJIL",
@@ -181,16 +181,16 @@
       "weighted_entry": 500.79,
       "risk_per_share": 17.3,
       "target_2r": 535.38,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 37.58,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 40.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-10",
       "exit_date": "2025-11-11",
       "exit_price": 510.92,
       "status": "CLOSED",
-      "sessions_held": 276
+      "sessions_held": 277
     },
     {
       "symbol": "KALYANKJIL",
@@ -208,16 +208,16 @@
       "weighted_entry": 515.11,
       "risk_per_share": 20.08,
       "target_2r": 555.27,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 33.76,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 37.04,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-25",
       "exit_date": "2025-07-28",
       "exit_price": 586.78,
       "status": "CLOSED",
-      "sessions_held": 355
+      "sessions_held": 356
     },
     {
       "symbol": "KALYANKJIL",
@@ -235,16 +235,16 @@
       "weighted_entry": 507.02,
       "risk_per_share": 28.92,
       "target_2r": 564.85,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 35.89,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 39.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 456.99,
       "status": "CLOSED",
-      "sessions_held": 418
+      "sessions_held": 419
     },
     {
       "symbol": "KALYANKJIL",
@@ -262,16 +262,16 @@
       "weighted_entry": 568.62,
       "risk_per_share": 38.47,
       "target_2r": 645.56,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 21.17,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 24.14,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-25",
       "exit_price": 679.35,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "KALYANKJIL",
@@ -289,16 +289,16 @@
       "weighted_entry": 488.17,
       "risk_per_share": 22.48,
       "target_2r": 533.13,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 41.14,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 44.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-13",
       "exit_date": "2024-06-14",
       "exit_price": 394.74,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "KALYANKJIL",
@@ -316,16 +316,16 @@
       "weighted_entry": 488.37,
       "risk_per_share": 25.31,
       "target_2r": 538.98,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 41.08,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 44.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-10",
       "exit_date": "2024-04-12",
       "exit_price": 412.03,
       "status": "CLOSED",
-      "sessions_held": 666
+      "sessions_held": 667
     },
     {
       "symbol": "KALYANKJIL",
@@ -343,16 +343,16 @@
       "weighted_entry": 475.27,
       "risk_per_share": 22.92,
       "target_2r": 521.12,
-      "latest_close": 689.0,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 44.97,
+      "latest_close": 705.9,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 48.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-20",
       "exit_date": "2024-02-21",
       "exit_price": 361.2,
       "status": "CLOSED",
-      "sessions_held": 694
+      "sessions_held": 695
     }
   ]
 }

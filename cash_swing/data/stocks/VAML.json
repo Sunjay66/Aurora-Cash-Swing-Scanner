@@ -1,7 +1,7 @@
 {
   "symbol": "VAML",
   "company": "Vedanta Aluminium Metal Ltd.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "setups": [
     {
       "symbol": "VAML",
@@ -19,16 +19,16 @@
       "weighted_entry": 392.0,
       "risk_per_share": 20.06,
       "target_2r": 432.12,
-      "latest_close": 412.85,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 5.32,
+      "latest_close": 402.35,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 2.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "OPEN",
-      "sessions_held": 4
+      "sessions_held": 5
     },
     {
       "symbol": "VAML",
@@ -46,16 +46,16 @@
       "weighted_entry": 388.4,
       "risk_per_share": 18.29,
       "target_2r": 424.97,
-      "latest_close": 412.85,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": 6.3,
+      "latest_close": 402.35,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": 3.59,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-18",
       "exit_price": 370.11,
       "status": "CLOSED",
-      "sessions_held": 17
+      "sessions_held": 18
     },
     {
       "symbol": "VAML",
@@ -73,16 +73,16 @@
       "weighted_entry": 464.9,
       "risk_per_share": 15.65,
       "target_2r": 496.19,
-      "latest_close": 412.85,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -11.2,
+      "latest_close": 402.35,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -13.45,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-31",
       "exit_price": 449.25,
       "status": "CLOSED",
-      "sessions_held": 68
+      "sessions_held": 69
     },
     {
       "symbol": "VAML",
@@ -100,16 +100,16 @@
       "weighted_entry": 463.55,
       "risk_per_share": 18.37,
       "target_2r": 500.29,
-      "latest_close": 412.85,
-      "latest_date": "2026-12-07",
-      "unrealised_return_pct": -10.94,
+      "latest_close": 402.35,
+      "latest_date": "2026-12-08",
+      "unrealised_return_pct": -13.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 461.6,
       "status": "CLOSED",
-      "sessions_held": 84
+      "sessions_held": 85
     }
   ]
 }
