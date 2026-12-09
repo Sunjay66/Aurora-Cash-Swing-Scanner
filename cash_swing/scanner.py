@@ -48,6 +48,40 @@ def indicators(f):
     d["EMA9_EXIT"]=(d.Close<d.EMA9)
     return d
 
+def entry_assessment(d, ix):
+    row=d.iloc[ix]
+    adx=float(row.ADX14) if pd.notna(row.ADX14) else np.nan
+    pdi=float(row.PLUS_DI14) if pd.notna(row.PLUS_DI14) else np.nan
+    mdi=float(row.MINUS_DI14) if pd.notna(row.MINUS_DI14) else np.nan
+    adx_prior=float(d.iloc[ix-3].ADX14) if ix>=3 and pd.notna(d.iloc[ix-3].ADX14) else np.nan
+    adx_rising=bool(np.isfinite(adx) and np.isfinite(adx_prior) and adx>adx_prior)
+    vol=float(row.Volume) if "Volume" in d.columns and pd.notna(row.get("Volume")) else np.nan
+    vol_avg=float(d.iloc[max(0,ix-20):ix].Volume.mean()) if "Volume" in d.columns and ix>0 else np.nan
+    rvol=vol/vol_avg if np.isfinite(vol) and np.isfinite(vol_avg) and vol_avg>0 else np.nan
+    prior_high=float(d.iloc[max(0,ix-5):ix].High.max()) if ix>0 else np.nan
+    breakout=bool(np.isfinite(prior_high) and float(row.Close)>prior_high)
+    bullish_di=bool(np.isfinite(pdi) and np.isfinite(mdi) and pdi>mdi)
+    if np.isfinite(adx) and adx>25 and adx_rising and bullish_di and np.isfinite(rvol) and rvol>=1.2 and breakout:
+        label="FAVOURABLE"
+        reason="ADX >25 and rising; +DI > -DI; relative volume >=1.2; close above prior 5-session high."
+    elif (not np.isfinite(adx)) or adx<20 or (np.isfinite(pdi) and np.isfinite(mdi) and pdi<=mdi):
+        label="AVOID / DEFER"
+        reason="Trend strength is weak or directional movement is not bullish; wait for improvement."
+    else:
+        label="WAIT FOR CONFIRMATION"
+        missing=[]
+        if adx<=25 or not adx_rising: missing.append("ADX >25 and rising")
+        if not bullish_di: missing.append("+DI above -DI")
+        if not np.isfinite(rvol) or rvol<1.2: missing.append("relative volume >=1.2")
+        if not breakout: missing.append("close above prior 5-session high")
+        reason="Await "+", ".join(missing)+"."
+    return {"entry_assessment":label,"assessment_reason":reason,
+            "adx14_signal":round(adx,2) if np.isfinite(adx) else None,
+            "plus_di14_signal":round(pdi,2) if np.isfinite(pdi) else None,
+            "minus_di14_signal":round(mdi,2) if np.isfinite(mdi) else None,
+            "adx_rising":adx_rising,"relative_volume":round(rvol,2) if np.isfinite(rvol) else None,
+            "breakout_5d":breakout}
+
 def main():
     os.makedirs("cash_swing/data/stocks",exist_ok=True); os.makedirs("cash_swing/reports",exist_ok=True)
     # Use the repository's maintained Nifty 200 constituent file.
@@ -190,7 +224,8 @@ def main():
                     state="CLOSED"
                 elif target_hit: state="TWO_R"
                 else: state="OPEN"
-                row={"symbol":sym,"company":company,"signal_date":pd.Timestamp(sig.name).strftime("%Y-%m-%d"),
+                assessment=entry_assessment(d,ix)
+                row={"symbol":sym,"company":company,**assessment,"signal_date":pd.Timestamp(sig.name).strftime("%Y-%m-%d"),
                      "entry_date":"NEXT SESSION (PENDING)" if pending_entry else pd.Timestamp(ent.name).strftime("%Y-%m-%d"),"entry_price":round(entry,2),
                      "atr14":round(atr,2),"initial_stop":round(stop,2),"stage2_signal_date":pd.Timestamp(d.index[stage2_ix]).strftime("%Y-%m-%d") if stage2_ix is not None else None,
                      "stage2_entry_date":pd.Timestamp(d.index[stage2_ix+1]).strftime("%Y-%m-%d") if stage2_ix is not None and stage2_ix+1<len(d) else None,
