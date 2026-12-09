@@ -211,7 +211,8 @@ def main():
                 if row["stage2_signal_date"]==dates[-1]: confirm.append(row)
                 elif row["signal_date"]==dates[-1]: fresh.append(row)
                 else: running.append(row)
-            stock={"symbol":sym,"company":company,"market_date":dates[-1],"setups":setups[::-1]}
+            atr_history=[{"date":pd.Timestamp(idx).strftime("%Y-%m-%d"),"atr14":round(float(val),2)} for idx,val in d["ATR14"].tail(5).items() if pd.notna(val)]
+            stock={"symbol":sym,"company":company,"market_date":dates[-1],"atr14_last_5_sessions":atr_history,"setups":setups[::-1]}
             with open(f"cash_swing/data/stocks/{sym}.json","w",encoding="utf-8") as fp: json.dump(safe(stock),fp,indent=2)
             processed.append(sym)
         except Exception as e:
