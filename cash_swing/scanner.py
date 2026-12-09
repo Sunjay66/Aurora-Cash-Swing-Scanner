@@ -31,6 +31,18 @@ def indicators(f):
     prev=d.Close.shift()
     tr=pd.concat([d.High-d.Low,(d.High-prev).abs(),(d.Low-prev).abs()],axis=1).max(axis=1)
     d["ATR14"]=tr.rolling(14).mean()
+    # Wilder's 14-period Directional Movement Index and ADX.
+    up=d.High.diff()
+    down=-d.Low.diff()
+    plus_dm=up.where((up>down)&(up>0),0.0)
+    minus_dm=down.where((down>up)&(down>0),0.0)
+    smooth_tr=tr.ewm(alpha=1/14,adjust=False,min_periods=14).mean()
+    plus_di=100*plus_dm.ewm(alpha=1/14,adjust=False,min_periods=14).mean()/smooth_tr
+    minus_di=100*minus_dm.ewm(alpha=1/14,adjust=False,min_periods=14).mean()/smooth_tr
+    dx=100*(plus_di-minus_di).abs()/(plus_di+minus_di).replace(0,np.nan)
+    d["PLUS_DI14"]=plus_di
+    d["MINUS_DI14"]=minus_di
+    d["ADX14"]=dx.ewm(alpha=1/14,adjust=False,min_periods=14).mean()
     d["CROSS_920"]=(d.EMA9>d.EMA20)&(d.EMA9.shift()<=d.EMA20.shift())
     d["CROSS_2055"]=(d.EMA20>d.EMA55)&(d.EMA20.shift()<=d.EMA55.shift())
     d["EMA9_EXIT"]=(d.Close<d.EMA9)
@@ -211,8 +223,8 @@ def main():
                 if row["stage2_signal_date"]==dates[-1]: confirm.append(row)
                 elif row["signal_date"]==dates[-1]: fresh.append(row)
                 else: running.append(row)
-            atr_history=[{"date":pd.Timestamp(idx).strftime("%Y-%m-%d"),"atr14":round(float(val),2)} for idx,val in d["ATR14"].tail(5).items() if pd.notna(val)]
-            stock={"symbol":sym,"company":company,"market_date":dates[-1],"atr14_last_5_sessions":atr_history,"setups":setups[::-1]}
+            adx_history=[{"date":pd.Timestamp(idx).strftime("%Y-%m-%d"),"adx14":round(float(d.loc[idx,"ADX14"]),2),"plus_di14":round(float(d.loc[idx,"PLUS_DI14"]),2),"minus_di14":round(float(d.loc[idx,"MINUS_DI14"]),2)} for idx in d.tail(5).index if pd.notna(d.loc[idx,"ADX14"]) and pd.notna(d.loc[idx,"PLUS_DI14"]) and pd.notna(d.loc[idx,"MINUS_DI14"])]
+            stock={"symbol":sym,"company":company,"market_date":dates[-1],"adx_last_5_sessions":adx_history,"setups":setups[::-1]}
             with open(f"cash_swing/data/stocks/{sym}.json","w",encoding="utf-8") as fp: json.dump(safe(stock),fp,indent=2)
             processed.append(sym)
         except Exception as e:
