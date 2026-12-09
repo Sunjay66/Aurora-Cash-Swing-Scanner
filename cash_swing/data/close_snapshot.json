@@ -1,6 +1,6 @@
 {
   "market_date": "2026-12-09",
-  "generated_at_ist": "2026-12-09T17:26:31.113224+05:30",
+  "generated_at_ist": "2026-12-09T17:38:32.306182+05:30",
   "stocks": [
     {
       "symbol": "360ONE",
@@ -426,15 +426,6 @@
       "previous_close": 1730.0
     },
     {
-      "symbol": "CONCOR",
-      "company": "Container Corporation of India Ltd.",
-      "market_date": "2026-12-09",
-      "latest_close": 407.2,
-      "latest_high": 411.05,
-      "latest_low": 406.55,
-      "previous_close": 408.0
-    },
-    {
       "symbol": "CUMMINSIND",
       "company": "Cummins India Ltd.",
       "market_date": "2026-12-09",
@@ -514,15 +505,6 @@
       "latest_high": 388.3,
       "latest_low": 368.25,
       "previous_close": 369.75
-    },
-    {
-      "symbol": "NYKAA",
-      "company": "FSN E-Commerce Ventures Ltd.",
-      "market_date": "2026-12-09",
-      "latest_close": 381.4,
-      "latest_high": 382.9,
-      "latest_low": 370.4,
-      "previous_close": 370.4
     },
     {
       "symbol": "FEDERALBNK",
@@ -649,15 +631,6 @@
       "latest_high": 592.5,
       "latest_low": 575.9,
       "previous_close": 582.7
-    },
-    {
-      "symbol": "HAVELLS",
-      "company": "Havells India Ltd.",
-      "market_date": "2026-12-09",
-      "latest_close": 1115.0,
-      "latest_high": 1126.5,
-      "latest_low": 1110.9,
-      "previous_close": 1115.0
     },
     {
       "symbol": "HEROMOTOCO",
