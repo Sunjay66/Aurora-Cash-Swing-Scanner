@@ -53,34 +53,70 @@ def entry_assessment(d, ix):
     adx=float(row.ADX14) if pd.notna(row.ADX14) else np.nan
     pdi=float(row.PLUS_DI14) if pd.notna(row.PLUS_DI14) else np.nan
     mdi=float(row.MINUS_DI14) if pd.notna(row.MINUS_DI14) else np.nan
+    prev=d.iloc[ix-1] if ix>0 else None
+    prev_adx=float(prev.ADX14) if prev is not None and pd.notna(prev.ADX14) else np.nan
+    prev_pdi=float(prev.PLUS_DI14) if prev is not None and pd.notna(prev.PLUS_DI14) else np.nan
+    prev_mdi=float(prev.MINUS_DI14) if prev is not None and pd.notna(prev.MINUS_DI14) else np.nan
     adx_prior=float(d.iloc[ix-3].ADX14) if ix>=3 and pd.notna(d.iloc[ix-3].ADX14) else np.nan
     adx_rising=bool(np.isfinite(adx) and np.isfinite(adx_prior) and adx>adx_prior)
+    adx_change=adx-prev_adx if np.isfinite(adx) and np.isfinite(prev_adx) else np.nan
     vol=float(row.Volume) if "Volume" in d.columns and pd.notna(row.get("Volume")) else np.nan
     vol_avg=float(d.iloc[max(0,ix-20):ix].Volume.mean()) if "Volume" in d.columns and ix>0 else np.nan
     rvol=vol/vol_avg if np.isfinite(vol) and np.isfinite(vol_avg) and vol_avg>0 else np.nan
     prior_high=float(d.iloc[max(0,ix-5):ix].High.max()) if ix>0 else np.nan
     breakout=bool(np.isfinite(prior_high) and float(row.Close)>prior_high)
     bullish_di=bool(np.isfinite(pdi) and np.isfinite(mdi) and pdi>mdi)
+    di_cross_up=bool(bullish_di and np.isfinite(prev_pdi) and np.isfinite(prev_mdi) and prev_pdi<=prev_mdi)
+    di_cross_down=bool((not bullish_di) and np.isfinite(prev_pdi) and np.isfinite(prev_mdi) and prev_pdi>prev_mdi)
+
+    reasons=[]
+    if not np.isfinite(adx):
+        reasons.append("ADX(14) data is unavailable, so trend strength cannot yet be assessed.")
+    elif adx<20:
+        reasons.append(f"ADX(14) is {adx:.2f}, below 20, indicating a weak trend with limited directional strength.")
+    elif adx<=25:
+        reasons.append(f"ADX(14) is {adx:.2f}; it has not crossed above 25, so the trend has not entered the stronger-trend zone.")
+    else:
+        reasons.append(f"ADX(14) is {adx:.2f}, above 25, indicating an established trend.")
+    if np.isfinite(adx_change):
+        if adx_change>0: reasons.append(f"ADX is rising versus the previous session by {adx_change:.2f}, showing improving trend strength.")
+        elif adx_change<0: reasons.append(f"ADX is falling versus the previous session by {abs(adx_change):.2f}, showing weakening trend strength.")
+        else: reasons.append("ADX is unchanged versus the previous session.")
+    if bullish_di:
+        if di_cross_up:
+            reasons.append("+DI has crossed above -DI today, indicating a fresh bullish directional shift.")
+        else:
+            reasons.append(f"+DI ({pdi:.2f}) is above -DI ({mdi:.2f}), indicating bullish directional bias, although this is not a fresh crossover today.")
+    elif np.isfinite(pdi) and np.isfinite(mdi):
+        if di_cross_down:
+            reasons.append(f"+DI ({pdi:.2f}) has crossed below -DI ({mdi:.2f}), indicating a bearish directional shift.")
+        else:
+            reasons.append(f"+DI ({pdi:.2f}) is below -DI ({mdi:.2f}); bullish directional confirmation is absent.")
+    else:
+        reasons.append("Directional Indicator readings are unavailable.")
+    if np.isfinite(rvol):
+        if rvol>=1.2: reasons.append(f"Relative volume is {rvol:.2f}x the preceding 20-session average, showing supportive participation.")
+        elif rvol<1.0: reasons.append(f"Relative volume is only {rvol:.2f}x the preceding 20-session average; participation is weak.")
+        else: reasons.append(f"Relative volume is {rvol:.2f}x the preceding 20-session average, below the 1.2x confirmation threshold.")
+    else:
+        reasons.append("Relative volume could not be calculated because volume data is unavailable.")
+    if breakout:
+        reasons.append("The close is above the previous five-session high, confirming a short-term price breakout.")
+    else:
+        reasons.append("The close has not moved above the previous five-session high; a price breakout is not yet confirmed.")
+
     if np.isfinite(adx) and adx>25 and adx_rising and bullish_di and np.isfinite(rvol) and rvol>=1.2 and breakout:
         label="FAVOURABLE"
-        reason="ADX >25 and rising; +DI > -DI; relative volume >=1.2; close above prior 5-session high."
-    elif (not np.isfinite(adx)) or adx<20 or (np.isfinite(pdi) and np.isfinite(mdi) and pdi<=mdi):
+    elif (not np.isfinite(adx)) or adx<20 or not bullish_di:
         label="AVOID / DEFER"
-        reason="Trend strength is weak or directional movement is not bullish; wait for improvement."
     else:
         label="WAIT FOR CONFIRMATION"
-        missing=[]
-        if adx<=25 or not adx_rising: missing.append("ADX >25 and rising")
-        if not bullish_di: missing.append("+DI above -DI")
-        if not np.isfinite(rvol) or rvol<1.2: missing.append("relative volume >=1.2")
-        if not breakout: missing.append("close above prior 5-session high")
-        reason="Await "+", ".join(missing)+"."
-    return {"entry_assessment":label,"assessment_reason":reason,
+    return {"entry_assessment":label,"assessment_reason":" ".join(reasons),
             "adx14_signal":round(adx,2) if np.isfinite(adx) else None,
             "plus_di14_signal":round(pdi,2) if np.isfinite(pdi) else None,
             "minus_di14_signal":round(mdi,2) if np.isfinite(mdi) else None,
             "adx_rising":adx_rising,"relative_volume":round(rvol,2) if np.isfinite(rvol) else None,
-            "breakout_5d":breakout}
+            "breakout_5d":breakout,"di_crossover_up":di_cross_up,"di_crossover_down":di_cross_down}
 
 def main():
     os.makedirs("cash_swing/data/stocks",exist_ok=True); os.makedirs("cash_swing/reports",exist_ok=True)
