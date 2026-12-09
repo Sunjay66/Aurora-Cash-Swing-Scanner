@@ -253,7 +253,7 @@
       "entry_date": "2025-02-06",
       "entry_price": 5859.54,
       "atr14": 164.49,
-      "initial_stop": 5653.93,
+      "initial_stop": 5653.94,
       "stage2_signal_date": "2025-05-22",
       "stage2_entry_date": "2025-05-23",
       "stage2_entry_price": 4885.81,
@@ -269,7 +269,7 @@
       "hard_stop_date": "2025-02-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-10",
-      "exit_price": 5653.93,
+      "exit_price": 5653.94,
       "status": "CLOSED",
       "sessions_held": 452
     },
