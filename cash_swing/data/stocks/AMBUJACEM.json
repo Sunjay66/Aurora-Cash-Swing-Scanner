@@ -1,14 +1,8 @@
 {
   "symbol": "AMBUJACEM",
   "company": "Ambuja Cements Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 29.4,
-      "plus_di14": 17.16,
-      "minus_di14": 21.07
-    },
     {
       "date": "2026-12-04",
       "adx14": 28.47,
@@ -32,6 +26,12 @@
       "adx14": 24.63,
       "plus_di14": 18.3,
       "minus_di14": 21.1
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 23.37,
+      "plus_di14": 17.82,
+      "minus_di14": 20.54
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 390.26,
       "risk_per_share": 18.5,
       "target_2r": 427.27,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -5.99,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -6.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-27",
       "exit_date": "2026-11-30",
       "exit_price": 388.95,
       "status": "CLOSED",
-      "sessions_held": 22
+      "sessions_held": 23
     },
     {
       "symbol": "AMBUJACEM",
@@ -98,16 +98,16 @@
       "weighted_entry": 401.83,
       "risk_per_share": 13.73,
       "target_2r": 429.3,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -8.69,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -9.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-06",
       "exit_date": "2026-08-07",
       "exit_price": 438.0,
       "status": "CLOSED",
-      "sessions_held": 90
+      "sessions_held": 91
     },
     {
       "symbol": "AMBUJACEM",
@@ -135,16 +135,16 @@
       "weighted_entry": 404.02,
       "risk_per_share": 12.54,
       "target_2r": 429.11,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.19,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -9.51,
       "target_2r_touched": true,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 431.05,
       "status": "CLOSED",
-      "sessions_held": 108
+      "sessions_held": 109
     },
     {
       "symbol": "AMBUJACEM",
@@ -172,16 +172,16 @@
       "weighted_entry": 406.8,
       "risk_per_share": 14.97,
       "target_2r": 436.75,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.81,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.13,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-29",
       "exit_price": 443.7,
       "status": "CLOSED",
-      "sessions_held": 133
+      "sessions_held": 134
     },
     {
       "symbol": "AMBUJACEM",
@@ -209,16 +209,16 @@
       "weighted_entry": 404.34,
       "risk_per_share": 16.07,
       "target_2r": 436.47,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.26,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -9.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-08",
       "exit_date": "2026-05-11",
       "exit_price": 439.57,
       "status": "CLOSED",
-      "sessions_held": 147
+      "sessions_held": 148
     },
     {
       "symbol": "AMBUJACEM",
@@ -246,16 +246,16 @@
       "weighted_entry": 407.56,
       "risk_per_share": 21.64,
       "target_2r": 450.83,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.98,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.29,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 448.78,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     },
     {
       "symbol": "AMBUJACEM",
@@ -283,16 +283,16 @@
       "weighted_entry": 422.29,
       "risk_per_share": 12.14,
       "target_2r": 446.57,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -13.12,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -13.42,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-20",
       "exit_price": 537.29,
       "status": "CLOSED",
-      "sessions_held": 218
+      "sessions_held": 219
     },
     {
       "symbol": "AMBUJACEM",
@@ -320,16 +320,16 @@
       "weighted_entry": 422.92,
       "risk_per_share": 13.33,
       "target_2r": 449.57,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -13.25,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -13.55,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 544.01,
       "status": "CLOSED",
-      "sessions_held": 234
+      "sessions_held": 235
     },
     {
       "symbol": "AMBUJACEM",
@@ -357,16 +357,16 @@
       "weighted_entry": 582.12,
       "risk_per_share": 14.34,
       "target_2r": 610.81,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -36.97,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -37.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 577.89,
       "status": "CLOSED",
-      "sessions_held": 300
+      "sessions_held": 301
     },
     {
       "symbol": "AMBUJACEM",
@@ -394,16 +394,16 @@
       "weighted_entry": 578.18,
       "risk_per_share": 15.28,
       "target_2r": 608.74,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -36.54,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -36.77,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-31",
       "exit_date": "2025-08-01",
       "exit_price": 591.92,
       "status": "CLOSED",
-      "sessions_held": 359
+      "sessions_held": 360
     },
     {
       "symbol": "AMBUJACEM",
@@ -431,16 +431,16 @@
       "weighted_entry": 576.73,
       "risk_per_share": 18.22,
       "target_2r": 613.17,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -36.38,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -36.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-28",
       "exit_date": "2025-05-29",
       "exit_price": 557.14,
       "status": "CLOSED",
-      "sessions_held": 388
+      "sessions_held": 389
     },
     {
       "symbol": "AMBUJACEM",
@@ -468,16 +468,16 @@
       "weighted_entry": 520.32,
       "risk_per_share": 17.43,
       "target_2r": 555.17,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -29.49,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -29.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 490.77,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "AMBUJACEM",
@@ -505,16 +505,16 @@
       "weighted_entry": 530.45,
       "risk_per_share": 20.38,
       "target_2r": 571.22,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -30.83,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -31.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-27",
       "exit_date": "2025-01-28",
       "exit_price": 535.28,
       "status": "CLOSED",
-      "sessions_held": 462
+      "sessions_held": 463
     },
     {
       "symbol": "AMBUJACEM",
@@ -542,23 +542,23 @@
       "weighted_entry": 536.25,
       "risk_per_share": 30.31,
       "target_2r": 596.88,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -31.58,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -31.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 551.0,
       "status": "CLOSED",
-      "sessions_held": 497
+      "sessions_held": 498
     },
     {
       "symbol": "AMBUJACEM",
       "company": "Ambuja Cements Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 21.60; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.17, showing weakening trend strength. +DI (21.15) is below -DI (24.06); bullish directional confirmation is absent. Relative volume is only 0.78x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 21.6,
+      "assessment_reason": "ADX(14) is 21.61; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.17, showing weakening trend strength. +DI (21.15) is below -DI (24.06); bullish directional confirmation is absent. Relative volume is only 0.78x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 21.61,
       "plus_di14_signal": 21.15,
       "minus_di14_signal": 24.06,
       "adx_rising": false,
@@ -579,16 +579,16 @@
       "weighted_entry": 546.18,
       "risk_per_share": 14.51,
       "target_2r": 575.2,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -32.82,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -33.06,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 610.18,
       "status": "CLOSED",
-      "sessions_held": 541
+      "sessions_held": 542
     },
     {
       "symbol": "AMBUJACEM",
@@ -616,16 +616,16 @@
       "weighted_entry": 553.97,
       "risk_per_share": 39.19,
       "target_2r": 632.34,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -33.77,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -34.0,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-25",
       "exit_date": "2024-06-26",
       "exit_price": 643.25,
       "status": "CLOSED",
-      "sessions_held": 619
+      "sessions_held": 620
     },
     {
       "symbol": "AMBUJACEM",
@@ -653,16 +653,16 @@
       "weighted_entry": 547.66,
       "risk_per_share": 22.96,
       "target_2r": 593.58,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -33.01,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -33.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-30",
       "exit_date": "2024-05-31",
       "exit_price": 617.79,
       "status": "CLOSED",
-      "sessions_held": 633
+      "sessions_held": 634
     },
     {
       "symbol": "AMBUJACEM",
@@ -690,16 +690,16 @@
       "weighted_entry": 540.9,
       "risk_per_share": 24.2,
       "target_2r": 589.3,
-      "latest_close": 366.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -32.17,
+      "latest_close": 365.6,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -32.41,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 593.08,
       "status": "CLOSED",
-      "sessions_held": 668
+      "sessions_held": 669
     }
   ]
 }

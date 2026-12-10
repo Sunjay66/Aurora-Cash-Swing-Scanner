@@ -1,14 +1,8 @@
 {
   "symbol": "MANKIND",
   "company": "Mankind Pharma Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 42.36,
-      "plus_di14": 24.98,
-      "minus_di14": 9.23
-    },
     {
       "date": "2026-12-04",
       "adx14": 42.84,
@@ -32,6 +26,12 @@
       "adx14": 44.51,
       "plus_di14": 24.01,
       "minus_di14": 7.58
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 45.04,
+      "plus_di14": 23.09,
+      "minus_di14": 7.29
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 2492.33,
       "risk_per_share": 98.37,
       "target_2r": 2689.06,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 10.66,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 10.74,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 2626.8,
       "status": "CLOSED",
-      "sessions_held": 27
+      "sessions_held": 28
     },
     {
       "symbol": "MANKIND",
@@ -98,16 +98,16 @@
       "weighted_entry": 2527.08,
       "risk_per_share": 71.44,
       "target_2r": 2669.95,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 9.14,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 9.22,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 2403.66,
       "status": "CLOSED",
-      "sessions_held": 52
+      "sessions_held": 53
     },
     {
       "symbol": "MANKIND",
@@ -135,16 +135,16 @@
       "weighted_entry": 2512.18,
       "risk_per_share": 71.38,
       "target_2r": 2654.95,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 9.79,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 9.86,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 2503.3,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "MANKIND",
@@ -172,16 +172,16 @@
       "weighted_entry": 2256.18,
       "risk_per_share": 74.65,
       "target_2r": 2405.49,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 22.24,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 22.33,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-25",
       "exit_date": "2026-05-26",
       "exit_price": 2448.4,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     },
     {
       "symbol": "MANKIND",
@@ -209,16 +209,16 @@
       "weighted_entry": 2214.94,
       "risk_per_share": 58.62,
       "target_2r": 2332.17,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 24.52,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 24.61,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-02",
       "exit_price": 2161.0,
       "status": "CLOSED",
-      "sessions_held": 191
+      "sessions_held": 192
     },
     {
       "symbol": "MANKIND",
@@ -246,16 +246,16 @@
       "weighted_entry": 2210.02,
       "risk_per_share": 54.65,
       "target_2r": 2319.33,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 24.8,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 24.89,
       "target_2r_touched": true,
       "hard_stop_date": "2026-01-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-09",
       "exit_price": 2186.35,
       "status": "CLOSED",
-      "sessions_held": 227
+      "sessions_held": 228
     },
     {
       "symbol": "MANKIND",
@@ -283,16 +283,16 @@
       "weighted_entry": 2289.56,
       "risk_per_share": 79.27,
       "target_2r": 2448.1,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 20.46,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 20.55,
       "target_2r_touched": true,
       "hard_stop_date": "2025-09-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-08",
       "exit_price": 2530.83,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "MANKIND",
@@ -320,16 +320,16 @@
       "weighted_entry": 2290.54,
       "risk_per_share": 86.95,
       "target_2r": 2464.45,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 20.41,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 20.5,
       "target_2r_touched": true,
       "hard_stop_date": "2025-08-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-26",
       "exit_price": 2527.65,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "MANKIND",
@@ -357,16 +357,16 @@
       "weighted_entry": 2493.4,
       "risk_per_share": 69.23,
       "target_2r": 2631.87,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 10.61,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 10.69,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-23",
       "exit_date": "2025-07-24",
       "exit_price": 2618.77,
       "status": "CLOSED",
-      "sessions_held": 352
+      "sessions_held": 353
     },
     {
       "symbol": "MANKIND",
@@ -394,16 +394,16 @@
       "weighted_entry": 2524.79,
       "risk_per_share": 112.38,
       "target_2r": 2749.54,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 9.24,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 9.32,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-22",
       "exit_price": 2431.62,
       "status": "CLOSED",
-      "sessions_held": 391
+      "sessions_held": 392
     },
     {
       "symbol": "MANKIND",
@@ -431,16 +431,16 @@
       "weighted_entry": 2533.55,
       "risk_per_share": 102.87,
       "target_2r": 2739.3,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 8.86,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 8.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 2407.9,
       "status": "CLOSED",
-      "sessions_held": 420
+      "sessions_held": 421
     },
     {
       "symbol": "MANKIND",
@@ -468,16 +468,16 @@
       "weighted_entry": 2595.43,
       "risk_per_share": 92.84,
       "target_2r": 2781.1,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.26,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 6.34,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-08",
       "exit_date": "2025-01-09",
       "exit_price": 2878.42,
       "status": "CLOSED",
-      "sessions_held": 495
+      "sessions_held": 496
     },
     {
       "symbol": "MANKIND",
@@ -505,16 +505,16 @@
       "weighted_entry": 2606.21,
       "risk_per_share": 112.45,
       "target_2r": 2831.11,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 5.82,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.9,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-08",
       "exit_date": "2024-11-11",
       "exit_price": 2661.5,
       "status": "CLOSED",
-      "sessions_held": 519
+      "sessions_held": 520
     },
     {
       "symbol": "MANKIND",
@@ -542,16 +542,16 @@
       "weighted_entry": 2296.89,
       "risk_per_share": 87.54,
       "target_2r": 2471.97,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 20.08,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 20.16,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 2407.8,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "MANKIND",
@@ -579,16 +579,16 @@
       "weighted_entry": 2323.03,
       "risk_per_share": 103.44,
       "target_2r": 2529.91,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 18.72,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-20",
       "exit_date": "2024-06-21",
       "exit_price": 2217.13,
       "status": "CLOSED",
-      "sessions_held": 617
+      "sessions_held": 618
     },
     {
       "symbol": "MANKIND",
@@ -616,16 +616,16 @@
       "weighted_entry": 2297.17,
       "risk_per_share": 106.69,
       "target_2r": 2510.55,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 20.06,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 20.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 2255.11,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "MANKIND",
@@ -653,16 +653,16 @@
       "weighted_entry": 2293.78,
       "risk_per_share": 88.06,
       "target_2r": 2469.91,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 20.24,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 20.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-12",
       "exit_date": "2024-03-13",
       "exit_price": 2113.62,
       "status": "CLOSED",
-      "sessions_held": 679
+      "sessions_held": 680
     },
     {
       "symbol": "MANKIND",
@@ -690,16 +690,16 @@
       "weighted_entry": 2303.28,
       "risk_per_share": 93.02,
       "target_2r": 2489.32,
-      "latest_close": 2758.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 19.74,
+      "latest_close": 2760.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 19.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-21",
       "exit_date": "2024-02-22",
       "exit_price": 2217.93,
       "status": "CLOSED",
-      "sessions_held": 700
+      "sessions_held": 701
     }
   ]
 }

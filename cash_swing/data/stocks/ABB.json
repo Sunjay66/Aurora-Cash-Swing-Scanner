@@ -1,14 +1,8 @@
 {
   "symbol": "ABB",
   "company": "ABB India Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 18.67,
-      "plus_di14": 27.38,
-      "minus_di14": 11.89
-    },
     {
       "date": "2026-12-04",
       "adx14": 19.17,
@@ -32,6 +26,12 @@
       "adx14": 20.46,
       "plus_di14": 25.35,
       "minus_di14": 17.46
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 20.32,
+      "plus_di14": 23.3,
+      "minus_di14": 16.05
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 7251.48,
       "risk_per_share": 292.28,
       "target_2r": 7836.04,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.54,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 2.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 6829.5,
       "status": "CLOSED",
-      "sessions_held": 19
+      "sessions_held": 20
     },
     {
       "symbol": "ABB",
@@ -98,16 +98,16 @@
       "weighted_entry": 7402.68,
       "risk_per_share": 295.41,
       "target_2r": 7993.49,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -1.51,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.56,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-24",
       "exit_price": 7282.88,
       "status": "CLOSED",
-      "sessions_held": 99
+      "sessions_held": 100
     },
     {
       "symbol": "ABB",
@@ -135,16 +135,16 @@
       "weighted_entry": 7265.56,
       "risk_per_share": 223.97,
       "target_2r": 7713.5,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.35,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 2.46,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-07",
       "exit_price": 6800.34,
       "status": "CLOSED",
-      "sessions_held": 107
+      "sessions_held": 108
     },
     {
       "symbol": "ABB",
@@ -172,16 +172,16 @@
       "weighted_entry": 7226.61,
       "risk_per_share": 248.46,
       "target_2r": 7723.53,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.89,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 3.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 6958.09,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "ABB",
@@ -209,16 +209,16 @@
       "weighted_entry": 7314.3,
       "risk_per_share": 298.32,
       "target_2r": 7910.94,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -0.32,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.77,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-02",
       "exit_price": 6888.9,
       "status": "CLOSED",
-      "sessions_held": 133
+      "sessions_held": 134
     },
     {
       "symbol": "ABB",
@@ -236,7 +236,7 @@
       "signal_date": "2026-01-30",
       "entry_date": "2026-02-02",
       "entry_price": 5404.02,
-      "atr14": 165.61,
+      "atr14": 165.62,
       "initial_stop": 5197.0,
       "stage2_signal_date": "2026-02-03",
       "stage2_entry_date": "2026-02-04",
@@ -246,16 +246,16 @@
       "weighted_entry": 5529.06,
       "risk_per_share": 207.02,
       "target_2r": 5943.1,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 31.87,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 34.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 5635.34,
       "status": "CLOSED",
-      "sessions_held": 210
+      "sessions_held": 211
     },
     {
       "symbol": "ABB",
@@ -283,16 +283,16 @@
       "weighted_entry": 5143.82,
       "risk_per_share": 106.65,
       "target_2r": 5357.12,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.74,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 44.72,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-01",
       "exit_price": 5070.97,
       "status": "CLOSED",
-      "sessions_held": 254
+      "sessions_held": 255
     },
     {
       "symbol": "ABB",
@@ -320,16 +320,16 @@
       "weighted_entry": 5152.56,
       "risk_per_share": 114.25,
       "target_2r": 5381.07,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.5,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 44.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 5133.33,
       "status": "CLOSED",
-      "sessions_held": 274
+      "sessions_held": 275
     },
     {
       "symbol": "ABB",
@@ -357,16 +357,16 @@
       "weighted_entry": 5143.82,
       "risk_per_share": 115.22,
       "target_2r": 5374.26,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.74,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 44.72,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-28",
       "exit_price": 5062.4,
       "status": "CLOSED",
-      "sessions_held": 276
+      "sessions_held": 277
     },
     {
       "symbol": "ABB",
@@ -393,17 +393,17 @@
       "quantity_stage2": 29,
       "weighted_entry": 5141.16,
       "risk_per_share": 106.68,
-      "target_2r": 5354.51,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.82,
+      "target_2r": 5354.52,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 44.79,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 5215.03,
       "status": "CLOSED",
-      "sessions_held": 305
+      "sessions_held": 306
     },
     {
       "symbol": "ABB",
@@ -431,16 +431,16 @@
       "weighted_entry": 5728.14,
       "risk_per_share": 241.14,
       "target_2r": 6210.42,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 27.28,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 29.95,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 5303.92,
       "status": "CLOSED",
-      "sessions_held": 407
+      "sessions_held": 408
     },
     {
       "symbol": "ABB",
@@ -468,16 +468,16 @@
       "weighted_entry": 5674.55,
       "risk_per_share": 210.88,
       "target_2r": 6096.3,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 28.49,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 31.18,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 5297.71,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 424
     },
     {
       "symbol": "ABB",
@@ -505,16 +505,16 @@
       "weighted_entry": 6096.36,
       "risk_per_share": 258.67,
       "target_2r": 6613.71,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 19.6,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 22.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 7440.93,
       "status": "CLOSED",
-      "sessions_held": 500
+      "sessions_held": 501
     },
     {
       "symbol": "ABB",
@@ -542,16 +542,16 @@
       "weighted_entry": 7936.99,
       "risk_per_share": 241.53,
       "target_2r": 8420.05,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -8.14,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -6.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-04",
       "exit_date": "2024-10-07",
       "exit_price": 7717.28,
       "status": "CLOSED",
-      "sessions_held": 547
+      "sessions_held": 548
     },
     {
       "symbol": "ABB",
@@ -579,16 +579,16 @@
       "weighted_entry": 7750.38,
       "risk_per_share": 273.11,
       "target_2r": 8296.59,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -5.93,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -3.95,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-02",
       "exit_price": 7493.49,
       "status": "CLOSED",
-      "sessions_held": 565
+      "sessions_held": 566
     },
     {
       "symbol": "ABB",
@@ -616,16 +616,16 @@
       "weighted_entry": 5169.81,
       "risk_per_share": 202.0,
       "target_2r": 5573.8,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.03,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 43.99,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-13",
       "exit_date": "2024-03-14",
       "exit_price": 5456.01,
       "status": "CLOSED",
-      "sessions_held": 690
+      "sessions_held": 691
     },
     {
       "symbol": "ABB",
@@ -650,19 +650,19 @@
       "stage2_entry_price": 5207.4,
       "quantity_stage1": 10,
       "quantity_stage2": 28,
-      "weighted_entry": 5051.91,
+      "weighted_entry": 5051.9,
       "risk_per_share": 147.63,
       "target_2r": 5347.16,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 44.32,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 47.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-23",
       "exit_date": "2024-01-24",
       "exit_price": 4630.11,
       "status": "CLOSED",
-      "sessions_held": 711
+      "sessions_held": 712
     },
     {
       "symbol": "ABB",
@@ -690,16 +690,16 @@
       "weighted_entry": 4786.14,
       "risk_per_share": 154.24,
       "target_2r": 5094.62,
-      "latest_close": 7291.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 52.34,
+      "latest_close": 7444.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 55.53,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-08",
       "exit_date": "2024-01-09",
-      "exit_price": 4648.62,
+      "exit_price": 4648.63,
       "status": "CLOSED",
-      "sessions_held": 721
+      "sessions_held": 722
     }
   ]
 }

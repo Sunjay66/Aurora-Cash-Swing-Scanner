@@ -1,14 +1,8 @@
 {
   "symbol": "BHARATFORG",
   "company": "Bharat Forge Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 19.72,
-      "plus_di14": 29.43,
-      "minus_di14": 15.99
-    },
     {
       "date": "2026-12-04",
       "adx14": 20.39,
@@ -32,6 +26,12 @@
       "adx14": 25.47,
       "plus_di14": 39.15,
       "minus_di14": 14.25
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 26.98,
+      "plus_di14": 37.74,
+      "minus_di14": 13.73
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1837.5,
       "risk_per_share": 57.49,
       "target_2r": 1952.48,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.78,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 3.97,
       "target_2r_touched": false,
       "hard_stop_date": "2026-12-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-12-02",
       "exit_price": 1780.01,
       "status": "CLOSED",
-      "sessions_held": 7
+      "sessions_held": 8
     },
     {
       "symbol": "BHARATFORG",
@@ -98,16 +98,16 @@
       "weighted_entry": 1824.46,
       "risk_per_share": 84.79,
       "target_2r": 1994.04,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 3.51,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 4.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-04",
       "exit_date": "2026-05-05",
       "exit_price": 1840.22,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "BHARATFORG",
@@ -135,16 +135,16 @@
       "weighted_entry": 1533.59,
       "risk_per_share": 61.42,
       "target_2r": 1656.43,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 23.14,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 24.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 1894.25,
       "status": "CLOSED",
-      "sessions_held": 208
+      "sessions_held": 209
     },
     {
       "symbol": "BHARATFORG",
@@ -172,16 +172,16 @@
       "weighted_entry": 1252.34,
       "risk_per_share": 43.35,
       "target_2r": 1339.05,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 50.8,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 52.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 1205.36,
       "status": "CLOSED",
-      "sessions_held": 306
+      "sessions_held": 307
     },
     {
       "symbol": "BHARATFORG",
@@ -209,16 +209,16 @@
       "weighted_entry": 1173.52,
       "risk_per_share": 62.32,
       "target_2r": 1298.16,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 60.93,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 62.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 1082.33,
       "status": "CLOSED",
-      "sessions_held": 402
+      "sessions_held": 403
     },
     {
       "symbol": "BHARATFORG",
@@ -246,16 +246,16 @@
       "weighted_entry": 1183.41,
       "risk_per_share": 43.91,
       "target_2r": 1271.23,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 59.58,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 61.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 1143.89,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "BHARATFORG",
@@ -283,16 +283,16 @@
       "weighted_entry": 1312.33,
       "risk_per_share": 71.42,
       "target_2r": 1455.16,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 43.9,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 45.58,
       "target_2r_touched": true,
       "hard_stop_date": "2024-08-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-02",
       "exit_price": 1649.8,
       "status": "CLOSED",
-      "sessions_held": 585
+      "sessions_held": 586
     },
     {
       "symbol": "BHARATFORG",
@@ -320,16 +320,16 @@
       "weighted_entry": 1192.66,
       "risk_per_share": 39.32,
       "target_2r": 1271.31,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 58.34,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 60.19,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-09",
       "exit_price": 1126.29,
       "status": "CLOSED",
-      "sessions_held": 659
+      "sessions_held": 660
     },
     {
       "symbol": "BHARATFORG",
@@ -348,7 +348,7 @@
       "entry_date": "2024-02-06",
       "entry_price": 1262.08,
       "atr14": 36.22,
-      "initial_stop": 1216.8,
+      "initial_stop": 1216.79,
       "stage2_signal_date": "2024-04-23",
       "stage2_entry_date": "2024-04-24",
       "stage2_entry_price": 1201.82,
@@ -357,16 +357,16 @@
       "weighted_entry": 1216.24,
       "risk_per_share": 45.28,
       "target_2r": 1306.8,
-      "latest_close": 1888.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 55.27,
+      "latest_close": 1910.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 57.08,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-12",
-      "exit_price": 1216.8,
+      "exit_price": 1216.79,
       "status": "CLOSED",
-      "sessions_held": 701
+      "sessions_held": 702
     }
   ]
 }

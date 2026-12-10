@@ -1,14 +1,8 @@
 {
   "symbol": "EXIDEIND",
   "company": "Exide Industries Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 24.32,
-      "plus_di14": 27.98,
-      "minus_di14": 24.74
-    },
     {
       "date": "2026-12-04",
       "adx14": 22.73,
@@ -32,9 +26,52 @@
       "adx14": 19.34,
       "plus_di14": 28.43,
       "minus_di14": 23.25
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 18.71,
+      "plus_di14": 27.34,
+      "minus_di14": 22.13
     }
   ],
   "setups": [
+    {
+      "symbol": "EXIDEIND",
+      "company": "Exide Industries Ltd.",
+      "entry_assessment": "AVOID / DEFER",
+      "assessment_reason": "ADX(14) is 18.71, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.63, showing weakening trend strength. +DI (27.34) is above -DI (22.13), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.45x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 18.71,
+      "plus_di14_signal": 27.34,
+      "minus_di14_signal": 22.13,
+      "adx_rising": false,
+      "relative_volume": 0.45,
+      "breakout_5d": false,
+      "di_crossover_up": false,
+      "di_crossover_down": false,
+      "signal_date": "2026-12-10",
+      "entry_date": "NEXT SESSION (PENDING)",
+      "entry_price": 384.9,
+      "atr14": 12.24,
+      "initial_stop": 369.61,
+      "stage2_signal_date": null,
+      "stage2_entry_date": null,
+      "stage2_entry_price": null,
+      "quantity_stage1": 129,
+      "quantity_stage2": 0,
+      "weighted_entry": 384.9,
+      "risk_per_share": 15.29,
+      "target_2r": 415.49,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.0,
+      "target_2r_touched": false,
+      "hard_stop_date": null,
+      "ema9_exit_signal_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "status": "OPEN",
+      "sessions_held": 0
+    },
     {
       "symbol": "EXIDEIND",
       "company": "Exide Industries Ltd.",
@@ -61,16 +98,16 @@
       "weighted_entry": 377.9,
       "risk_per_share": 19.32,
       "target_2r": 416.54,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.06,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 366.0,
       "status": "CLOSED",
-      "sessions_held": 18
+      "sessions_held": 19
     },
     {
       "symbol": "EXIDEIND",
@@ -98,16 +135,16 @@
       "weighted_entry": 363.26,
       "risk_per_share": 12.75,
       "target_2r": 388.76,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.18,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.96,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-08",
       "exit_date": "2026-06-09",
       "exit_price": 385.95,
       "status": "CLOSED",
-      "sessions_held": 134
+      "sessions_held": 135
     },
     {
       "symbol": "EXIDEIND",
@@ -135,16 +172,16 @@
       "weighted_entry": 336.5,
       "risk_per_share": 14.33,
       "target_2r": 365.16,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.62,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 14.38,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-06",
       "exit_date": "2026-05-07",
       "exit_price": 350.32,
       "status": "CLOSED",
-      "sessions_held": 164
+      "sessions_held": 165
     },
     {
       "symbol": "EXIDEIND",
@@ -172,16 +209,16 @@
       "weighted_entry": 341.2,
       "risk_per_share": 8.28,
       "target_2r": 357.76,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 13.04,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 12.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 313.85,
       "status": "CLOSED",
-      "sessions_held": 191
+      "sessions_held": 192
     },
     {
       "symbol": "EXIDEIND",
@@ -209,16 +246,16 @@
       "weighted_entry": 342.23,
       "risk_per_share": 11.73,
       "target_2r": 365.68,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 12.7,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 12.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 331.61,
       "status": "CLOSED",
-      "sessions_held": 198
+      "sessions_held": 199
     },
     {
       "symbol": "EXIDEIND",
@@ -246,16 +283,16 @@
       "weighted_entry": 355.44,
       "risk_per_share": 11.75,
       "target_2r": 378.94,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 8.51,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 8.29,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-15",
       "exit_date": "2025-09-16",
       "exit_price": 413.77,
       "status": "CLOSED",
-      "sessions_held": 321
+      "sessions_held": 322
     },
     {
       "symbol": "EXIDEIND",
@@ -283,16 +320,16 @@
       "weighted_entry": 395.45,
       "risk_per_share": 8.49,
       "target_2r": 412.44,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -2.47,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.67,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-25",
       "exit_price": 380.64,
       "status": "CLOSED",
-      "sessions_held": 342
+      "sessions_held": 343
     },
     {
       "symbol": "EXIDEIND",
@@ -320,16 +357,16 @@
       "weighted_entry": 394.14,
       "risk_per_share": 8.76,
       "target_2r": 411.66,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -2.14,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.35,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-11",
       "exit_price": 375.38,
       "status": "CLOSED",
-      "sessions_held": 351
+      "sessions_held": 352
     },
     {
       "symbol": "EXIDEIND",
@@ -357,16 +394,16 @@
       "weighted_entry": 394.31,
       "risk_per_share": 11.05,
       "target_2r": 416.41,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -2.18,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-01",
       "exit_date": "2025-07-02",
       "exit_price": 382.16,
       "status": "CLOSED",
-      "sessions_held": 357
+      "sessions_held": 358
     },
     {
       "symbol": "EXIDEIND",
@@ -394,16 +431,16 @@
       "weighted_entry": 380.93,
       "risk_per_share": 18.62,
       "target_2r": 418.18,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 1.25,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-23",
       "exit_date": "2025-05-26",
       "exit_price": 380.08,
       "status": "CLOSED",
-      "sessions_held": 392
+      "sessions_held": 393
     },
     {
       "symbol": "EXIDEIND",
@@ -431,16 +468,16 @@
       "weighted_entry": 380.38,
       "risk_per_share": 16.65,
       "target_2r": 413.68,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 1.4,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.19,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-08",
       "exit_price": 355.66,
       "status": "CLOSED",
-      "sessions_held": 395
+      "sessions_held": 396
     },
     {
       "symbol": "EXIDEIND",
@@ -468,16 +505,16 @@
       "weighted_entry": 375.47,
       "risk_per_share": 12.4,
       "target_2r": 400.27,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.72,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 2.51,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 324.73,
       "status": "CLOSED",
-      "sessions_held": 420
+      "sessions_held": 421
     },
     {
       "symbol": "EXIDEIND",
@@ -505,16 +542,16 @@
       "weighted_entry": 398.07,
       "risk_per_share": 16.16,
       "target_2r": 430.4,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -3.11,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -3.31,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 450.62,
       "status": "CLOSED",
-      "sessions_held": 499
+      "sessions_held": 500
     },
     {
       "symbol": "EXIDEIND",
@@ -542,16 +579,16 @@
       "weighted_entry": 521.43,
       "risk_per_share": 15.86,
       "target_2r": 553.14,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.03,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -26.18,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-07",
       "exit_price": 487.03,
       "status": "CLOSED",
-      "sessions_held": 541
+      "sessions_held": 542
     },
     {
       "symbol": "EXIDEIND",
@@ -579,16 +616,16 @@
       "weighted_entry": 359.46,
       "risk_per_share": 8.29,
       "target_2r": 376.05,
-      "latest_close": 385.7,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 7.3,
+      "latest_close": 384.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 7.08,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 447.62,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     }
   ]
 }

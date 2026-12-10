@@ -1,14 +1,8 @@
 {
   "symbol": "NMDC",
   "company": "NMDC Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 23.51,
-      "plus_di14": 17.88,
-      "minus_di14": 26.53
-    },
     {
       "date": "2026-12-04",
       "adx14": 23.37,
@@ -32,6 +26,12 @@
       "adx14": 22.02,
       "plus_di14": 17.63,
       "minus_di14": 24.75
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 22.15,
+      "plus_di14": 16.84,
+      "minus_di14": 27.37
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 85.45,
       "risk_per_share": 2.32,
       "target_2r": 90.1,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -21.0,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -21.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-01",
       "exit_date": "2026-09-02",
       "exit_price": 83.76,
       "status": "CLOSED",
-      "sessions_held": 71
+      "sessions_held": 72
     },
     {
       "symbol": "NMDC",
@@ -98,16 +98,16 @@
       "weighted_entry": 85.42,
       "risk_per_share": 2.03,
       "target_2r": 89.48,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -20.98,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -21.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-07",
       "exit_date": "2026-08-10",
       "exit_price": 83.82,
       "status": "CLOSED",
-      "sessions_held": 84
+      "sessions_held": 85
     },
     {
       "symbol": "NMDC",
@@ -135,16 +135,16 @@
       "weighted_entry": 84.74,
       "risk_per_share": 3.3,
       "target_2r": 91.35,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -20.35,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -21.05,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-04",
       "exit_date": "2026-05-05",
       "exit_price": 87.81,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "NMDC",
@@ -172,16 +172,16 @@
       "weighted_entry": 81.57,
       "risk_per_share": 2.68,
       "target_2r": 86.92,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -17.25,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -17.98,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-04",
       "exit_price": 77.24,
       "status": "CLOSED",
-      "sessions_held": 193
+      "sessions_held": 194
     },
     {
       "symbol": "NMDC",
@@ -209,16 +209,16 @@
       "weighted_entry": 81.58,
       "risk_per_share": 3.01,
       "target_2r": 87.6,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -17.26,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -17.99,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-30",
       "exit_price": 76.94,
       "status": "CLOSED",
-      "sessions_held": 211
+      "sessions_held": 212
     },
     {
       "symbol": "NMDC",
@@ -246,16 +246,16 @@
       "weighted_entry": 79.57,
       "risk_per_share": 1.87,
       "target_2r": 83.31,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.17,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.93,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-18",
       "exit_date": "2025-12-19",
       "exit_price": 73.26,
       "status": "CLOSED",
-      "sessions_held": 244
+      "sessions_held": 245
     },
     {
       "symbol": "NMDC",
@@ -283,16 +283,16 @@
       "weighted_entry": 79.63,
       "risk_per_share": 1.7,
       "target_2r": 83.02,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.23,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.98,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-08",
       "exit_price": 71.25,
       "status": "CLOSED",
-      "sessions_held": 250
+      "sessions_held": 251
     },
     {
       "symbol": "NMDC",
@@ -320,16 +320,16 @@
       "weighted_entry": 80.0,
       "risk_per_share": 2.08,
       "target_2r": 84.15,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.62,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -16.37,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-18",
       "exit_price": 72.13,
       "status": "CLOSED",
-      "sessions_held": 265
+      "sessions_held": 266
     },
     {
       "symbol": "NMDC",
@@ -357,16 +357,16 @@
       "weighted_entry": 78.74,
       "risk_per_share": 2.0,
       "target_2r": 82.74,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -14.28,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 73.0,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 314
     },
     {
       "symbol": "NMDC",
@@ -394,16 +394,16 @@
       "weighted_entry": 78.04,
       "risk_per_share": 1.74,
       "target_2r": 81.53,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -13.51,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -14.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-28",
       "exit_date": "2025-07-29",
       "exit_price": 66.55,
       "status": "CLOSED",
-      "sessions_held": 343
+      "sessions_held": 344
     },
     {
       "symbol": "NMDC",
@@ -431,16 +431,16 @@
       "weighted_entry": 76.61,
       "risk_per_share": 2.79,
       "target_2r": 82.19,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -11.89,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -12.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-28",
       "exit_date": "2025-05-29",
       "exit_price": 67.42,
       "status": "CLOSED",
-      "sessions_held": 391
+      "sessions_held": 392
     },
     {
       "symbol": "NMDC",
@@ -468,16 +468,16 @@
       "weighted_entry": 76.9,
       "risk_per_share": 3.02,
       "target_2r": 82.94,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -12.22,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -13.0,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 61.52,
       "status": "CLOSED",
-      "sessions_held": 406
+      "sessions_held": 407
     },
     {
       "symbol": "NMDC",
@@ -505,16 +505,16 @@
       "weighted_entry": 63.52,
       "risk_per_share": 2.86,
       "target_2r": 69.24,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.26,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.32,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-11",
       "exit_price": 58.16,
       "status": "CLOSED",
-      "sessions_held": 433
+      "sessions_held": 434
     },
     {
       "symbol": "NMDC",
@@ -542,16 +542,16 @@
       "weighted_entry": 63.56,
       "risk_per_share": 2.89,
       "target_2r": 69.34,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.2,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-25",
       "exit_date": "2025-02-27",
       "exit_price": 59.42,
       "status": "CLOSED",
-      "sessions_held": 441
+      "sessions_held": 442
     },
     {
       "symbol": "NMDC",
@@ -579,16 +579,16 @@
       "weighted_entry": 70.68,
       "risk_per_share": 2.79,
       "target_2r": 76.26,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -4.5,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -5.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 71.12,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "NMDC",
@@ -616,16 +616,16 @@
       "weighted_entry": 73.3,
       "risk_per_share": 3.41,
       "target_2r": 80.12,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -7.91,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -8.73,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-12",
       "exit_price": 68.92,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 518
     },
     {
       "symbol": "NMDC",
@@ -653,16 +653,16 @@
       "weighted_entry": 68.28,
       "risk_per_share": 2.44,
       "target_2r": 73.17,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -1.15,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-07",
       "exit_date": "2024-10-08",
       "exit_price": 68.15,
       "status": "CLOSED",
-      "sessions_held": 545
+      "sessions_held": 546
     },
     {
       "symbol": "NMDC",
@@ -690,16 +690,16 @@
       "weighted_entry": 71.16,
       "risk_per_share": 5.02,
       "target_2r": 81.19,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -5.14,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -5.98,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 80.54,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "NMDC",
@@ -727,16 +727,16 @@
       "weighted_entry": 69.05,
       "risk_per_share": 2.6,
       "target_2r": 74.24,
-      "latest_close": 67.5,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -2.25,
+      "latest_close": 66.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -3.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-09",
       "exit_date": "2024-05-10",
       "exit_price": 76.45,
       "status": "CLOSED",
-      "sessions_held": 660
+      "sessions_held": 661
     }
   ]
 }

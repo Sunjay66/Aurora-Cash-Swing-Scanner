@@ -1,14 +1,8 @@
 {
   "symbol": "TATAPOWER",
   "company": "Tata Power Co. Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 24.19,
-      "plus_di14": 15.14,
-      "minus_di14": 25.83
-    },
     {
       "date": "2026-12-04",
       "adx14": 24.67,
@@ -32,6 +26,12 @@
       "adx14": 25.48,
       "plus_di14": 13.28,
       "minus_di14": 24.83
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 25.83,
+      "plus_di14": 12.95,
+      "minus_di14": 24.21
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 365.0,
       "risk_per_share": 10.72,
       "target_2r": 386.44,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -11.03,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.77,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 354.28,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "TATAPOWER",
@@ -98,16 +98,16 @@
       "weighted_entry": 366.5,
       "risk_per_share": 9.45,
       "target_2r": 385.4,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -11.39,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -11.13,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-24",
       "exit_date": "2026-09-25",
       "exit_price": 363.0,
       "status": "CLOSED",
-      "sessions_held": 51
+      "sessions_held": 52
     },
     {
       "symbol": "TATAPOWER",
@@ -135,16 +135,16 @@
       "weighted_entry": 382.5,
       "risk_per_share": 7.4,
       "target_2r": 397.3,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.1,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -14.85,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-19",
       "exit_price": 375.1,
       "status": "CLOSED",
-      "sessions_held": 79
+      "sessions_held": 80
     },
     {
       "symbol": "TATAPOWER",
@@ -172,16 +172,16 @@
       "weighted_entry": 357.21,
       "risk_per_share": 10.74,
       "target_2r": 378.69,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.09,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -8.82,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 367.03,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "TATAPOWER",
@@ -209,16 +209,16 @@
       "weighted_entry": 362.23,
       "risk_per_share": 6.5,
       "target_2r": 375.23,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -10.35,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.09,
       "target_2r_touched": true,
       "hard_stop_date": "2026-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-06",
       "exit_price": 383.59,
       "status": "CLOSED",
-      "sessions_held": 229
+      "sessions_held": 230
     },
     {
       "symbol": "TATAPOWER",
@@ -246,16 +246,16 @@
       "weighted_entry": 391.18,
       "risk_per_share": 7.82,
       "target_2r": 406.81,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -16.98,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -16.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 387.9,
       "status": "CLOSED",
-      "sessions_held": 304
+      "sessions_held": 305
     },
     {
       "symbol": "TATAPOWER",
@@ -264,7 +264,7 @@
       "assessment_reason": "ADX(14) is 11.69, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.71, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.08x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 11.69,
       "plus_di14_signal": 22.92,
-      "minus_di14_signal": 21.82,
+      "minus_di14_signal": 21.83,
       "adx_rising": false,
       "relative_volume": 1.08,
       "breakout_5d": false,
@@ -283,16 +283,16 @@
       "weighted_entry": 394.91,
       "risk_per_share": 11.39,
       "target_2r": 417.68,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -17.77,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -17.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-03",
       "exit_date": "2025-07-04",
       "exit_price": 396.54,
       "status": "CLOSED",
-      "sessions_held": 360
+      "sessions_held": 361
     },
     {
       "symbol": "TATAPOWER",
@@ -320,16 +320,16 @@
       "weighted_entry": 391.61,
       "risk_per_share": 16.86,
       "target_2r": 425.32,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -17.07,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -16.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-22",
       "exit_date": "2025-05-23",
       "exit_price": 391.41,
       "status": "CLOSED",
-      "sessions_held": 392
+      "sessions_held": 393
     },
     {
       "symbol": "TATAPOWER",
@@ -357,16 +357,16 @@
       "weighted_entry": 369.72,
       "risk_per_share": 12.44,
       "target_2r": 394.61,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -12.16,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -11.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
-      "exit_price": 332.97,
+      "exit_price": 332.96,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "TATAPOWER",
@@ -394,16 +394,16 @@
       "weighted_entry": 384.5,
       "risk_per_share": 13.3,
       "target_2r": 411.09,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.54,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.29,
       "target_2r_touched": true,
       "hard_stop_date": "2024-12-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-12",
       "exit_price": 424.4,
       "status": "CLOSED",
-      "sessions_held": 496
+      "sessions_held": 497
     },
     {
       "symbol": "TATAPOWER",
@@ -431,16 +431,16 @@
       "weighted_entry": 440.64,
       "risk_per_share": 10.58,
       "target_2r": 461.8,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.3,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -26.08,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-11",
       "exit_price": 429.98,
       "status": "CLOSED",
-      "sessions_held": 556
+      "sessions_held": 557
     },
     {
       "symbol": "TATAPOWER",
@@ -468,16 +468,16 @@
       "weighted_entry": 438.11,
       "risk_per_share": 9.73,
       "target_2r": 457.58,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -25.87,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -25.66,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-04",
       "exit_price": 420.9,
       "status": "CLOSED",
-      "sessions_held": 563
+      "sessions_held": 564
     },
     {
       "symbol": "TATAPOWER",
@@ -505,16 +505,16 @@
       "weighted_entry": 440.76,
       "risk_per_share": 16.86,
       "target_2r": 474.48,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.32,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -26.1,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-05",
       "exit_date": "2024-08-06",
       "exit_price": 432.76,
       "status": "CLOSED",
-      "sessions_held": 585
+      "sessions_held": 586
     },
     {
       "symbol": "TATAPOWER",
@@ -542,16 +542,16 @@
       "weighted_entry": 439.62,
       "risk_per_share": 11.13,
       "target_2r": 461.88,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.13,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -25.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-12",
       "exit_date": "2024-07-15",
       "exit_price": 431.17,
       "status": "CLOSED",
-      "sessions_held": 597
+      "sessions_held": 598
     },
     {
       "symbol": "TATAPOWER",
@@ -579,16 +579,16 @@
       "weighted_entry": 440.64,
       "risk_per_share": 24.23,
       "target_2r": 489.1,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.3,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -26.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 435.68,
       "status": "CLOSED",
-      "sessions_held": 619
+      "sessions_held": 620
     },
     {
       "symbol": "TATAPOWER",
@@ -616,16 +616,16 @@
       "weighted_entry": 437.11,
       "risk_per_share": 17.18,
       "target_2r": 471.46,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -25.7,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -25.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-28",
       "exit_date": "2024-05-29",
       "exit_price": 427.81,
       "status": "CLOSED",
-      "sessions_held": 635
+      "sessions_held": 636
     },
     {
       "symbol": "TATAPOWER",
@@ -653,16 +653,16 @@
       "weighted_entry": 422.13,
       "risk_per_share": 11.2,
       "target_2r": 444.53,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -23.07,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -22.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-12",
       "exit_date": "2024-03-13",
       "exit_price": 392.65,
       "status": "CLOSED",
-      "sessions_held": 683
+      "sessions_held": 684
     },
     {
       "symbol": "TATAPOWER",
@@ -690,16 +690,16 @@
       "weighted_entry": 336.98,
       "risk_per_share": 13.66,
       "target_2r": 364.3,
-      "latest_close": 324.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -3.63,
+      "latest_close": 325.7,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -3.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-18",
       "exit_date": "2024-01-19",
       "exit_price": 342.25,
       "status": "CLOSED",
-      "sessions_held": 721
+      "sessions_held": 722
     }
   ]
 }

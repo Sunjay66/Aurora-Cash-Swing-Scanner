@@ -1,14 +1,8 @@
 {
   "symbol": "RELIANCE",
   "company": "Reliance Industries Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 37.45,
-      "plus_di14": 19.38,
-      "minus_di14": 16.43
-    },
     {
       "date": "2026-12-04",
       "adx14": 34.94,
@@ -32,6 +26,12 @@
       "adx14": 29.16,
       "plus_di14": 14.85,
       "minus_di14": 20.67
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 28.25,
+      "plus_di14": 14.25,
+      "minus_di14": 19.83
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1321.95,
       "risk_per_share": 45.87,
       "target_2r": 1413.68,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.22,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -0.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 1362.1,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "RELIANCE",
@@ -98,16 +98,16 @@
       "weighted_entry": 1330.92,
       "risk_per_share": 25.01,
       "target_2r": 1380.94,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -0.45,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.58,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-08",
       "exit_price": 1298.09,
       "status": "CLOSED",
-      "sessions_held": 63
+      "sessions_held": 64
     },
     {
       "symbol": "RELIANCE",
@@ -135,16 +135,16 @@
       "weighted_entry": 1330.15,
       "risk_per_share": 29.55,
       "target_2r": 1389.25,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -0.39,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-14",
       "exit_date": "2026-08-17",
       "exit_price": 1314.0,
       "status": "CLOSED",
-      "sessions_held": 84
+      "sessions_held": 85
     },
     {
       "symbol": "RELIANCE",
@@ -172,16 +172,16 @@
       "weighted_entry": 1330.4,
       "risk_per_share": 28.36,
       "target_2r": 1387.11,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -0.41,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-21",
       "exit_date": "2026-07-22",
       "exit_price": 1302.0,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "RELIANCE",
@@ -209,16 +209,16 @@
       "weighted_entry": 1410.75,
       "risk_per_share": 36.71,
       "target_2r": 1484.18,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -6.09,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -7.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 1385.59,
       "status": "CLOSED",
-      "sessions_held": 152
+      "sessions_held": 153
     },
     {
       "symbol": "RELIANCE",
@@ -246,16 +246,16 @@
       "weighted_entry": 1425.55,
       "risk_per_share": 37.27,
       "target_2r": 1500.1,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -7.06,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -8.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-13",
       "exit_price": 1425.96,
       "status": "CLOSED",
-      "sessions_held": 202
+      "sessions_held": 203
     },
     {
       "symbol": "RELIANCE",
@@ -283,16 +283,16 @@
       "weighted_entry": 1459.5,
       "risk_per_share": 22.17,
       "target_2r": 1503.85,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.22,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-02",
       "exit_date": "2025-12-03",
       "exit_price": 1538.09,
       "status": "CLOSED",
-      "sessions_held": 281
+      "sessions_held": 282
     },
     {
       "symbol": "RELIANCE",
@@ -320,16 +320,16 @@
       "weighted_entry": 1450.92,
       "risk_per_share": 24.51,
       "target_2r": 1499.94,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -8.69,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -9.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-22",
       "exit_date": "2025-09-23",
       "exit_price": 1384.6,
       "status": "CLOSED",
-      "sessions_held": 303
+      "sessions_held": 304
     },
     {
       "symbol": "RELIANCE",
@@ -357,16 +357,16 @@
       "weighted_entry": 1286.63,
       "risk_per_share": 41.4,
       "target_2r": 1369.43,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.97,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.81,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-09",
       "exit_date": "2025-05-12",
       "exit_price": 1388.01,
       "status": "CLOSED",
-      "sessions_held": 406
+      "sessions_held": 407
     },
     {
       "symbol": "RELIANCE",
@@ -394,16 +394,16 @@
       "weighted_entry": 1272.13,
       "risk_per_share": 30.68,
       "target_2r": 1333.48,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 4.15,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 2.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 1236.87,
       "status": "CLOSED",
-      "sessions_held": 429
+      "sessions_held": 430
     },
     {
       "symbol": "RELIANCE",
@@ -431,16 +431,16 @@
       "weighted_entry": 1277.88,
       "risk_per_share": 34.25,
       "target_2r": 1346.37,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 3.68,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 2.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-07",
       "exit_date": "2025-02-10",
       "exit_price": 1253.67,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "RELIANCE",
@@ -468,16 +468,16 @@
       "weighted_entry": 1269.84,
       "risk_per_share": 31.77,
       "target_2r": 1333.38,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 4.34,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 3.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-03",
       "exit_date": "2025-02-04",
       "exit_price": 1237.36,
       "status": "CLOSED",
-      "sessions_held": 456
+      "sessions_held": 457
     },
     {
       "symbol": "RELIANCE",
@@ -505,16 +505,16 @@
       "weighted_entry": 1287.54,
       "risk_per_share": 28.93,
       "target_2r": 1345.4,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.9,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.74,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-17",
       "exit_price": 1282.0,
       "status": "CLOSED",
-      "sessions_held": 468
+      "sessions_held": 469
     },
     {
       "symbol": "RELIANCE",
@@ -542,16 +542,16 @@
       "weighted_entry": 1287.94,
       "risk_per_share": 35.32,
       "target_2r": 1358.58,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.87,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-09",
       "exit_date": "2024-12-10",
       "exit_price": 1278.21,
       "status": "CLOSED",
-      "sessions_held": 497
+      "sessions_held": 498
     },
     {
       "symbol": "RELIANCE",
@@ -579,16 +579,16 @@
       "weighted_entry": 1323.49,
       "risk_per_share": 24.64,
       "target_2r": 1372.78,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.11,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-30",
       "exit_date": "2024-10-01",
       "exit_price": 1467.97,
       "status": "CLOSED",
-      "sessions_held": 545
+      "sessions_held": 546
     },
     {
       "symbol": "RELIANCE",
@@ -616,16 +616,16 @@
       "weighted_entry": 1493.47,
       "risk_per_share": 24.11,
       "target_2r": 1541.69,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -11.29,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -12.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-05",
       "exit_date": "2024-09-06",
       "exit_price": 1479.72,
       "status": "CLOSED",
-      "sessions_held": 567
+      "sessions_held": 568
     },
     {
       "symbol": "RELIANCE",
@@ -653,16 +653,16 @@
       "weighted_entry": 1482.05,
       "risk_per_share": 49.27,
       "target_2r": 1580.58,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -10.6,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -11.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 1441.62,
       "status": "CLOSED",
-      "sessions_held": 620
+      "sessions_held": 621
     },
     {
       "symbol": "RELIANCE",
@@ -690,16 +690,16 @@
       "weighted_entry": 1489.16,
       "risk_per_share": 34.35,
       "target_2r": 1557.86,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -11.03,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -12.04,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1445.85,
       "status": "CLOSED",
-      "sessions_held": 624
+      "sessions_held": 625
     },
     {
       "symbol": "RELIANCE",
@@ -727,16 +727,16 @@
       "weighted_entry": 1485.47,
       "risk_per_share": 35.96,
       "target_2r": 1557.4,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -10.81,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -11.82,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-29",
       "exit_price": 1429.26,
       "status": "CLOSED",
-      "sessions_held": 631
+      "sessions_held": 632
     },
     {
       "symbol": "RELIANCE",
@@ -764,16 +764,16 @@
       "weighted_entry": 1468.18,
       "risk_per_share": 33.07,
       "target_2r": 1534.32,
-      "latest_close": 1324.9,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.76,
+      "latest_close": 1309.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -10.78,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-04",
       "exit_price": 1442.02,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     }
   ]
 }

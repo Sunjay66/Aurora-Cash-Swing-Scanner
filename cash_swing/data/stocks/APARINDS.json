@@ -1,14 +1,8 @@
 {
   "symbol": "APARINDS",
   "company": "Apar Industries Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 28.64,
-      "plus_di14": 23.11,
-      "minus_di14": 19.67
-    },
     {
       "date": "2026-12-04",
       "adx14": 27.42,
@@ -32,6 +26,12 @@
       "adx14": 25.47,
       "plus_di14": 23.36,
       "minus_di14": 14.93
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 25.22,
+      "plus_di14": 22.62,
+      "minus_di14": 14.46
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 15556.0,
       "risk_per_share": 690.27,
       "target_2r": 16936.54,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 1.68,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "OPEN",
-      "sessions_held": 3
+      "sessions_held": 4
     },
     {
       "symbol": "APARINDS",
@@ -98,16 +98,16 @@
       "weighted_entry": 15682.55,
       "risk_per_share": 811.2,
       "target_2r": 17304.96,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.86,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.97,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 16672.12,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 87
     },
     {
       "symbol": "APARINDS",
@@ -135,16 +135,16 @@
       "weighted_entry": 10349.07,
       "risk_per_share": 636.36,
       "target_2r": 11621.79,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 52.83,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 53.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-30",
       "exit_date": "2026-04-01",
       "exit_price": 10314.19,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 173
     },
     {
       "symbol": "APARINDS",
@@ -172,16 +172,16 @@
       "weighted_entry": 9574.15,
       "risk_per_share": 513.97,
       "target_2r": 10602.1,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 65.21,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 65.39,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 10138.8,
       "status": "CLOSED",
-      "sessions_held": 208
+      "sessions_held": 209
     },
     {
       "symbol": "APARINDS",
@@ -209,16 +209,16 @@
       "weighted_entry": 9440.85,
       "risk_per_share": 320.76,
       "target_2r": 10082.37,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 67.54,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 67.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-16",
       "exit_date": "2025-12-17",
       "exit_price": 8943.45,
       "status": "CLOSED",
-      "sessions_held": 242
+      "sessions_held": 243
     },
     {
       "symbol": "APARINDS",
@@ -246,16 +246,16 @@
       "weighted_entry": 9394.51,
       "risk_per_share": 447.64,
       "target_2r": 10289.79,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 68.36,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 68.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-24",
       "exit_date": "2025-11-25",
       "exit_price": 8930.0,
       "status": "CLOSED",
-      "sessions_held": 264
+      "sessions_held": 265
     },
     {
       "symbol": "APARINDS",
@@ -283,16 +283,16 @@
       "weighted_entry": 9380.56,
       "risk_per_share": 329.08,
       "target_2r": 10038.72,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 68.61,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 68.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 8645.98,
       "status": "CLOSED",
-      "sessions_held": 282
+      "sessions_held": 283
     },
     {
       "symbol": "APARINDS",
@@ -320,16 +320,16 @@
       "weighted_entry": 9302.08,
       "risk_per_share": 275.12,
       "target_2r": 9852.31,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 70.04,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 70.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-15",
       "exit_date": "2025-10-16",
       "exit_price": 8326.59,
       "status": "CLOSED",
-      "sessions_held": 285
+      "sessions_held": 286
     },
     {
       "symbol": "APARINDS",
@@ -357,16 +357,16 @@
       "weighted_entry": 9301.21,
       "risk_per_share": 266.13,
       "target_2r": 9833.47,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 70.05,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 70.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-09",
       "exit_date": "2025-10-10",
       "exit_price": 8407.81,
       "status": "CLOSED",
-      "sessions_held": 288
+      "sessions_held": 289
     },
     {
       "symbol": "APARINDS",
@@ -394,16 +394,16 @@
       "weighted_entry": 8664.24,
       "risk_per_share": 259.01,
       "target_2r": 9182.26,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 82.56,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 82.76,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-26",
       "exit_price": 8301.27,
       "status": "CLOSED",
-      "sessions_held": 304
+      "sessions_held": 305
     },
     {
       "symbol": "APARINDS",
@@ -431,16 +431,16 @@
       "weighted_entry": 7402.32,
       "risk_per_share": 321.45,
       "target_2r": 8045.22,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 113.68,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 113.92,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 7712.9,
       "status": "CLOSED",
-      "sessions_held": 400
+      "sessions_held": 401
     },
     {
       "symbol": "APARINDS",
@@ -468,16 +468,16 @@
       "weighted_entry": 8514.71,
       "risk_per_share": 445.6,
       "target_2r": 9405.9,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 85.76,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 85.97,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-10",
       "exit_date": "2024-12-11",
       "exit_price": 9916.66,
       "status": "CLOSED",
-      "sessions_held": 503
+      "sessions_held": 504
     },
     {
       "symbol": "APARINDS",
@@ -505,16 +505,16 @@
       "weighted_entry": 9541.55,
       "risk_per_share": 364.34,
       "target_2r": 10270.23,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 65.77,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 65.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-02",
       "exit_date": "2024-09-03",
       "exit_price": 8785.35,
       "status": "CLOSED",
-      "sessions_held": 568
+      "sessions_held": 569
     },
     {
       "symbol": "APARINDS",
@@ -542,16 +542,16 @@
       "weighted_entry": 9551.01,
       "risk_per_share": 557.75,
       "target_2r": 10666.52,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 65.61,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 65.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-02",
       "exit_date": "2024-08-05",
       "exit_price": 8319.92,
       "status": "CLOSED",
-      "sessions_held": 585
+      "sessions_held": 586
     },
     {
       "symbol": "APARINDS",
@@ -579,16 +579,16 @@
       "weighted_entry": 9308.84,
       "risk_per_share": 472.96,
       "target_2r": 10254.77,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 69.91,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 70.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-11",
       "exit_date": "2024-07-12",
       "exit_price": 8503.21,
       "status": "CLOSED",
-      "sessions_held": 620
+      "sessions_held": 621
     },
     {
       "symbol": "APARINDS",
@@ -616,16 +616,16 @@
       "weighted_entry": 8664.01,
       "risk_per_share": 331.16,
       "target_2r": 9326.33,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 82.56,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 82.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 6789.52,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "APARINDS",
@@ -653,16 +653,16 @@
       "weighted_entry": 8560.23,
       "risk_per_share": 314.46,
       "target_2r": 9189.15,
-      "latest_close": 15817.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 84.77,
+      "latest_close": 15835.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 84.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-09",
       "exit_date": "2024-02-12",
       "exit_price": 6090.88,
       "status": "CLOSED",
-      "sessions_held": 706
+      "sessions_held": 707
     }
   ]
 }

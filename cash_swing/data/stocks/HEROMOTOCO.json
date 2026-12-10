@@ -1,14 +1,8 @@
 {
   "symbol": "HEROMOTOCO",
   "company": "Hero MotoCorp Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 17.86,
-      "plus_di14": 22.37,
-      "minus_di14": 25.91
-    },
     {
       "date": "2026-12-04",
       "adx14": 17.26,
@@ -32,6 +26,12 @@
       "adx14": 15.34,
       "plus_di14": 23.0,
       "minus_di14": 20.46
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 14.66,
+      "plus_di14": 22.11,
+      "minus_di14": 19.67
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 5430.0,
       "risk_per_share": 191.34,
       "target_2r": 5812.68,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.09,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.5,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-29",
       "exit_price": 5139.66,
       "status": "CLOSED",
-      "sessions_held": 28
+      "sessions_held": 29
     },
     {
       "symbol": "HEROMOTOCO",
@@ -98,16 +98,16 @@
       "weighted_entry": 5119.84,
       "risk_per_share": 111.83,
       "target_2r": 5343.49,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.16,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 6.59,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 5740.0,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "HEROMOTOCO",
@@ -135,16 +135,16 @@
       "weighted_entry": 5097.01,
       "risk_per_share": 136.01,
       "target_2r": 5369.03,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.63,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 7.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-14",
       "exit_date": "2026-07-15",
       "exit_price": 4843.65,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "HEROMOTOCO",
@@ -172,16 +172,16 @@
       "weighted_entry": 5119.76,
       "risk_per_share": 131.69,
       "target_2r": 5383.13,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 6.16,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 6.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 4883.07,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "HEROMOTOCO",
@@ -209,16 +209,16 @@
       "weighted_entry": 5185.3,
       "risk_per_share": 189.27,
       "target_2r": 5563.83,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 4.82,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.24,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-12",
       "exit_price": 4996.94,
       "status": "CLOSED",
-      "sessions_held": 146
+      "sessions_held": 147
     },
     {
       "symbol": "HEROMOTOCO",
@@ -246,16 +246,16 @@
       "weighted_entry": 5287.54,
       "risk_per_share": 198.02,
       "target_2r": 5683.59,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 2.79,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 3.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-11",
       "exit_date": "2026-03-12",
       "exit_price": 5507.98,
       "status": "CLOSED",
-      "sessions_held": 184
+      "sessions_held": 185
     },
     {
       "symbol": "HEROMOTOCO",
@@ -283,16 +283,16 @@
       "weighted_entry": 5531.63,
       "risk_per_share": 190.08,
       "target_2r": 5911.8,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -1.75,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.35,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-02",
       "exit_price": 5484.33,
       "status": "CLOSED",
-      "sessions_held": 191
+      "sessions_held": 192
     },
     {
       "symbol": "HEROMOTOCO",
@@ -320,16 +320,16 @@
       "weighted_entry": 5609.99,
       "risk_per_share": 205.2,
       "target_2r": 6020.39,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -3.12,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 5497.14,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "HEROMOTOCO",
@@ -357,16 +357,16 @@
       "weighted_entry": 5669.46,
       "risk_per_share": 154.8,
       "target_2r": 5979.05,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -4.14,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -3.75,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 5677.56,
       "status": "CLOSED",
-      "sessions_held": 227
+      "sessions_held": 228
     },
     {
       "symbol": "HEROMOTOCO",
@@ -394,16 +394,16 @@
       "weighted_entry": 5620.9,
       "risk_per_share": 161.87,
       "target_2r": 5944.65,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -3.31,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.92,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-08",
       "exit_date": "2025-12-09",
       "exit_price": 5958.51,
       "status": "CLOSED",
-      "sessions_held": 262
+      "sessions_held": 263
     },
     {
       "symbol": "HEROMOTOCO",
@@ -431,16 +431,16 @@
       "weighted_entry": 5209.68,
       "risk_per_share": 111.14,
       "target_2r": 5431.96,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 4.33,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 4.75,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-22",
       "exit_price": 4130.24,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "HEROMOTOCO",
@@ -468,16 +468,16 @@
       "weighted_entry": 5149.92,
       "risk_per_share": 105.72,
       "target_2r": 5361.35,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 5.54,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 5.96,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-11",
       "exit_price": 4027.1,
       "status": "CLOSED",
-      "sessions_held": 353
+      "sessions_held": 354
     },
     {
       "symbol": "HEROMOTOCO",
@@ -505,16 +505,16 @@
       "weighted_entry": 3812.36,
       "risk_per_share": 142.78,
       "target_2r": 4097.93,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 42.56,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 43.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-29",
       "exit_date": "2025-04-30",
       "exit_price": 3668.78,
       "status": "CLOSED",
-      "sessions_held": 409
+      "sessions_held": 410
     },
     {
       "symbol": "HEROMOTOCO",
@@ -542,16 +542,16 @@
       "weighted_entry": 3802.89,
       "risk_per_share": 110.33,
       "target_2r": 4023.56,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 42.92,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 43.5,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-04",
       "exit_price": 3479.7,
       "status": "CLOSED",
-      "sessions_held": 417
+      "sessions_held": 418
     },
     {
       "symbol": "HEROMOTOCO",
@@ -579,16 +579,16 @@
       "weighted_entry": 3930.98,
       "risk_per_share": 124.77,
       "target_2r": 4180.53,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 38.26,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 38.82,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-03",
       "exit_price": 3981.21,
       "status": "CLOSED",
-      "sessions_held": 456
+      "sessions_held": 457
     },
     {
       "symbol": "HEROMOTOCO",
@@ -616,16 +616,16 @@
       "weighted_entry": 4106.57,
       "risk_per_share": 155.57,
       "target_2r": 4417.71,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 32.35,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 32.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-27",
       "exit_date": "2024-09-30",
       "exit_price": 5471.55,
       "status": "CLOSED",
-      "sessions_held": 566
+      "sessions_held": 567
     },
     {
       "symbol": "HEROMOTOCO",
@@ -653,16 +653,16 @@
       "weighted_entry": 3953.29,
       "risk_per_share": 119.2,
       "target_2r": 4191.69,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 37.48,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 38.04,
       "target_2r_touched": true,
       "hard_stop_date": "2024-05-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-07",
       "exit_price": 4102.1,
       "status": "CLOSED",
-      "sessions_held": 645
+      "sessions_held": 646
     },
     {
       "symbol": "HEROMOTOCO",
@@ -690,16 +690,16 @@
       "weighted_entry": 3975.34,
       "risk_per_share": 145.83,
       "target_2r": 4267.01,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 36.72,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 37.27,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-27",
       "exit_date": "2024-03-28",
       "exit_price": 4245.74,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "HEROMOTOCO",
@@ -727,16 +727,16 @@
       "weighted_entry": 3953.81,
       "risk_per_share": 126.68,
       "target_2r": 4207.16,
-      "latest_close": 5435.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 37.46,
+      "latest_close": 5457.0,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 38.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-13",
       "exit_date": "2024-03-14",
       "exit_price": 4108.33,
       "status": "CLOSED",
-      "sessions_held": 681
+      "sessions_held": 682
     }
   ]
 }

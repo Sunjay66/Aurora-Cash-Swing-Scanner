@@ -1,14 +1,8 @@
 {
   "symbol": "BHEL",
   "company": "Bharat Heavy Electricals Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 11.44,
-      "plus_di14": 27.11,
-      "minus_di14": 18.29
-    },
     {
       "date": "2026-12-04",
       "adx14": 10.8,
@@ -32,6 +26,12 @@
       "adx14": 9.25,
       "plus_di14": 21.57,
       "minus_di14": 22.3
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 8.71,
+      "plus_di14": 20.21,
+      "minus_di14": 20.91
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 436.26,
       "risk_per_share": 18.46,
       "target_2r": 473.17,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -1.72,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -0.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 420.9,
       "status": "CLOSED",
-      "sessions_held": 19
+      "sessions_held": 20
     },
     {
       "symbol": "BHEL",
@@ -98,16 +98,16 @@
       "weighted_entry": 440.52,
       "risk_per_share": 16.82,
       "target_2r": 474.16,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -2.67,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -1.46,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 434.68,
       "status": "CLOSED",
-      "sessions_held": 43
+      "sessions_held": 44
     },
     {
       "symbol": "BHEL",
@@ -135,16 +135,16 @@
       "weighted_entry": 434.83,
       "risk_per_share": 16.79,
       "target_2r": 468.4,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -1.4,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -0.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-22",
       "exit_date": "2026-09-23",
       "exit_price": 427.25,
       "status": "CLOSED",
-      "sessions_held": 55
+      "sessions_held": 56
     },
     {
       "symbol": "BHEL",
@@ -172,16 +172,16 @@
       "weighted_entry": 428.26,
       "risk_per_share": 16.73,
       "target_2r": 461.72,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.11,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-23",
       "exit_date": "2026-07-24",
       "exit_price": 405.0,
       "status": "CLOSED",
-      "sessions_held": 101
+      "sessions_held": 102
     },
     {
       "symbol": "BHEL",
@@ -209,16 +209,16 @@
       "weighted_entry": 428.45,
       "risk_per_share": 18.22,
       "target_2r": 464.88,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.07,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-02",
       "exit_date": "2026-07-03",
       "exit_price": 400.71,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "BHEL",
@@ -246,16 +246,16 @@
       "weighted_entry": 287.0,
       "risk_per_share": 13.82,
       "target_2r": 314.63,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 49.39,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 51.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 398.71,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "BHEL",
@@ -283,16 +283,16 @@
       "weighted_entry": 286.03,
       "risk_per_share": 12.06,
       "target_2r": 310.15,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 49.9,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 51.77,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-11",
       "exit_price": 261.06,
       "status": "CLOSED",
-      "sessions_held": 204
+      "sessions_held": 205
     },
     {
       "symbol": "BHEL",
@@ -320,16 +320,16 @@
       "weighted_entry": 287.84,
       "risk_per_share": 9.3,
       "target_2r": 306.43,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 48.95,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 50.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-24",
       "exit_date": "2025-12-26",
       "exit_price": 277.11,
       "status": "CLOSED",
-      "sessions_held": 237
+      "sessions_held": 238
     },
     {
       "symbol": "BHEL",
@@ -357,16 +357,16 @@
       "weighted_entry": 274.94,
       "risk_per_share": 6.1,
       "target_2r": 287.15,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 55.94,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 57.89,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-24",
       "exit_date": "2025-11-25",
       "exit_price": 276.11,
       "status": "CLOSED",
-      "sessions_held": 275
+      "sessions_held": 276
     },
     {
       "symbol": "BHEL",
@@ -394,16 +394,16 @@
       "weighted_entry": 240.11,
       "risk_per_share": 7.19,
       "target_2r": 254.49,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 78.56,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 80.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 230.46,
       "status": "CLOSED",
-      "sessions_held": 304
+      "sessions_held": 305
     },
     {
       "symbol": "BHEL",
@@ -431,16 +431,16 @@
       "weighted_entry": 196.03,
       "risk_per_share": 9.21,
       "target_2r": 214.45,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 118.72,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 121.45,
       "target_2r_touched": true,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 192.97,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "BHEL",
@@ -468,16 +468,16 @@
       "weighted_entry": 205.56,
       "risk_per_share": 10.33,
       "target_2r": 226.22,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 108.58,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 111.18,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 242.71,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "BHEL",
@@ -505,16 +505,16 @@
       "weighted_entry": 210.54,
       "risk_per_share": 10.28,
       "target_2r": 231.1,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 103.65,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 106.19,
       "target_2r_touched": true,
       "hard_stop_date": "2024-10-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-03",
       "exit_price": 272.75,
       "status": "CLOSED",
-      "sessions_held": 543
+      "sessions_held": 544
     },
     {
       "symbol": "BHEL",
@@ -542,16 +542,16 @@
       "weighted_entry": 218.57,
       "risk_per_share": 24.21,
       "target_2r": 267.0,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 96.16,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 98.61,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-20",
       "exit_date": "2024-06-21",
       "exit_price": 292.19,
       "status": "CLOSED",
-      "sessions_held": 617
+      "sessions_held": 618
     },
     {
       "symbol": "BHEL",
@@ -579,16 +579,16 @@
       "weighted_entry": 204.68,
       "risk_per_share": 15.57,
       "target_2r": 235.82,
-      "latest_close": 428.75,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 109.48,
+      "latest_close": 434.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 112.09,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-18",
       "exit_date": "2024-04-19",
       "exit_price": 249.21,
       "status": "CLOSED",
-      "sessions_held": 668
+      "sessions_held": 669
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "MUTHOOTFIN",
   "company": "Muthoot Finance Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 27.95,
-      "plus_di14": 20.93,
-      "minus_di14": 30.91
-    },
     {
       "date": "2026-12-04",
       "adx14": 27.63,
@@ -32,6 +26,12 @@
       "adx14": 23.37,
       "plus_di14": 24.49,
       "minus_di14": 25.72
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 22.09,
+      "plus_di14": 23.43,
+      "minus_di14": 26.12
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 2789.8,
       "risk_per_share": 126.15,
       "target_2r": 3042.1,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -6.1,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -7.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 2771.0,
       "status": "CLOSED",
-      "sessions_held": 22
+      "sessions_held": 23
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -98,16 +98,16 @@
       "weighted_entry": 3209.0,
       "risk_per_share": 94.96,
       "target_2r": 3398.93,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -18.37,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -19.39,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-27",
       "exit_price": 3114.04,
       "status": "CLOSED",
-      "sessions_held": 72
+      "sessions_held": 73
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -135,16 +135,16 @@
       "weighted_entry": 3558.24,
       "risk_per_share": 176.53,
       "target_2r": 3911.31,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.38,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -27.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 3501.4,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -172,16 +172,16 @@
       "weighted_entry": 3648.56,
       "risk_per_share": 229.27,
       "target_2r": 4107.09,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -28.2,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -29.1,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-13",
       "exit_price": 3608.28,
       "status": "CLOSED",
-      "sessions_held": 201
+      "sessions_held": 202
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -209,16 +209,16 @@
       "weighted_entry": 3333.91,
       "risk_per_share": 100.42,
       "target_2r": 3534.75,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -21.43,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -22.41,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-20",
       "exit_price": 2651.31,
       "status": "CLOSED",
-      "sessions_held": 323
+      "sessions_held": 324
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -246,16 +246,16 @@
       "weighted_entry": 2267.13,
       "risk_per_share": 79.4,
       "target_2r": 2425.93,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.55,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 14.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-24",
       "exit_date": "2025-06-25",
       "exit_price": 2558.37,
       "status": "CLOSED",
-      "sessions_held": 376
+      "sessions_held": 377
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -283,16 +283,16 @@
       "weighted_entry": 2285.12,
       "risk_per_share": 90.16,
       "target_2r": 2465.44,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.64,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 13.21,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-08",
       "exit_price": 2196.6,
       "status": "CLOSED",
-      "sessions_held": 395
+      "sessions_held": 396
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -320,16 +320,16 @@
       "weighted_entry": 2275.83,
       "risk_per_share": 73.41,
       "target_2r": 2422.66,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.11,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 13.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-26",
       "exit_date": "2025-03-27",
       "exit_price": 2266.37,
       "status": "CLOSED",
-      "sessions_held": 427
+      "sessions_held": 428
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -357,16 +357,16 @@
       "weighted_entry": 1895.3,
       "risk_per_share": 72.74,
       "target_2r": 2040.79,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 38.22,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 36.49,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 2033.8,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -394,16 +394,16 @@
       "weighted_entry": 1872.87,
       "risk_per_share": 62.56,
       "target_2r": 1997.99,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 39.87,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 38.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-05",
       "exit_date": "2024-08-06",
       "exit_price": 1793.65,
       "status": "CLOSED",
-      "sessions_held": 584
+      "sessions_held": 585
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -431,16 +431,16 @@
       "weighted_entry": 1435.56,
       "risk_per_share": 63.53,
       "target_2r": 1562.63,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 82.48,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 80.2,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-23",
       "exit_date": "2024-04-24",
       "exit_price": 1569.07,
       "status": "CLOSED",
-      "sessions_held": 670
+      "sessions_held": 671
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -468,16 +468,16 @@
       "weighted_entry": 1428.17,
       "risk_per_share": 58.97,
       "target_2r": 1546.11,
-      "latest_close": 2619.6,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 83.42,
+      "latest_close": 2586.9,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 81.13,
       "target_2r_touched": false,
       "hard_stop_date": "2024-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-03-13",
       "exit_price": 1297.58,
       "status": "CLOSED",
-      "sessions_held": 678
+      "sessions_held": 679
     }
   ]
 }

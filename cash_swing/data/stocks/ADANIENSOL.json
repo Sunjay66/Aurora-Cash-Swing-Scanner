@@ -1,14 +1,8 @@
 {
   "symbol": "ADANIENSOL",
   "company": "Adani Energy Solutions Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 23.2,
-      "plus_di14": 18.44,
-      "minus_di14": 25.91
-    },
     {
       "date": "2026-12-04",
       "adx14": 22.7,
@@ -32,6 +26,12 @@
       "adx14": 22.95,
       "plus_di14": 14.44,
       "minus_di14": 27.08
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 23.49,
+      "plus_di14": 13.7,
+      "minus_di14": 25.69
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1445.97,
       "risk_per_share": 62.67,
       "target_2r": 1571.31,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -10.79,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -8.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-25",
       "exit_date": "2026-11-26",
       "exit_price": 1420.0,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "ADANIENSOL",
@@ -98,16 +98,16 @@
       "weighted_entry": 1354.27,
       "risk_per_share": 58.42,
       "target_2r": 1471.11,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -4.75,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -2.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 1357.0,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "ADANIENSOL",
@@ -135,16 +135,16 @@
       "weighted_entry": 1056.73,
       "risk_per_share": 41.69,
       "target_2r": 1140.1,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 22.07,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 24.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-11",
       "exit_date": "2026-03-12",
       "exit_price": 987.0,
       "status": "CLOSED",
-      "sessions_held": 184
+      "sessions_held": 185
     },
     {
       "symbol": "ADANIENSOL",
@@ -172,16 +172,16 @@
       "weighted_entry": 1013.11,
       "risk_per_share": 61.79,
       "target_2r": 1136.69,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 27.33,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 30.1,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 977.0,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "ADANIENSOL",
@@ -209,16 +209,16 @@
       "weighted_entry": 1010.51,
       "risk_per_share": 28.7,
       "target_2r": 1067.91,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 27.66,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 30.44,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-17",
       "exit_price": 971.35,
       "status": "CLOSED",
-      "sessions_held": 244
+      "sessions_held": 245
     },
     {
       "symbol": "ADANIENSOL",
@@ -246,16 +246,16 @@
       "weighted_entry": 912.41,
       "risk_per_share": 23.0,
       "target_2r": 958.41,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 41.38,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 44.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-29",
       "exit_date": "2025-09-30",
       "exit_price": 872.95,
       "status": "CLOSED",
-      "sessions_held": 305
+      "sessions_held": 306
     },
     {
       "symbol": "ADANIENSOL",
@@ -283,16 +283,16 @@
       "weighted_entry": 925.18,
       "risk_per_share": 28.49,
       "target_2r": 982.16,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 39.43,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 42.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-11",
       "exit_date": "2025-07-14",
       "exit_price": 876.8,
       "status": "CLOSED",
-      "sessions_held": 355
+      "sessions_held": 356
     },
     {
       "symbol": "ADANIENSOL",
@@ -320,16 +320,16 @@
       "weighted_entry": 936.01,
       "risk_per_share": 27.8,
       "target_2r": 991.61,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 37.82,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 40.82,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-12",
       "exit_price": 892.05,
       "status": "CLOSED",
-      "sessions_held": 371
+      "sessions_held": 372
     },
     {
       "symbol": "ADANIENSOL",
@@ -357,16 +357,16 @@
       "weighted_entry": 932.11,
       "risk_per_share": 55.45,
       "target_2r": 1043.01,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 38.4,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 41.41,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-19",
       "exit_date": "2025-05-20",
       "exit_price": 894.45,
       "status": "CLOSED",
-      "sessions_held": 391
+      "sessions_held": 392
     },
     {
       "symbol": "ADANIENSOL",
@@ -394,16 +394,16 @@
       "weighted_entry": 814.82,
       "risk_per_share": 40.38,
       "target_2r": 895.58,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 58.32,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 61.77,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 835.0,
       "status": "CLOSED",
-      "sessions_held": 431
+      "sessions_held": 432
     },
     {
       "symbol": "ADANIENSOL",
@@ -431,16 +431,16 @@
       "weighted_entry": 835.31,
       "risk_per_share": 44.63,
       "target_2r": 924.57,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 54.43,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 57.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-24",
       "exit_date": "2025-01-27",
       "exit_price": 779.25,
       "status": "CLOSED",
-      "sessions_held": 465
+      "sessions_held": 466
     },
     {
       "symbol": "ADANIENSOL",
@@ -468,16 +468,16 @@
       "weighted_entry": 832.7,
       "risk_per_share": 32.07,
       "target_2r": 896.84,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 54.92,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 58.29,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-06",
       "exit_price": 782.98,
       "status": "CLOSED",
-      "sessions_held": 477
+      "sessions_held": 478
     },
     {
       "symbol": "ADANIENSOL",
@@ -505,16 +505,16 @@
       "weighted_entry": 880.61,
       "risk_per_share": 58.14,
       "target_2r": 996.89,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 46.49,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 49.68,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-07",
       "exit_date": "2024-11-08",
       "exit_price": 965.0,
       "status": "CLOSED",
-      "sessions_held": 516
+      "sessions_held": 517
     },
     {
       "symbol": "ADANIENSOL",
@@ -542,16 +542,16 @@
       "weighted_entry": 889.89,
       "risk_per_share": 52.88,
       "target_2r": 995.65,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 44.96,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 48.12,
       "target_2r_touched": true,
       "hard_stop_date": "2024-10-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-22",
       "exit_price": 990.42,
       "status": "CLOSED",
-      "sessions_held": 529
+      "sessions_held": 530
     },
     {
       "symbol": "ADANIENSOL",
@@ -579,16 +579,16 @@
       "weighted_entry": 878.05,
       "risk_per_share": 38.4,
       "target_2r": 954.85,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 46.92,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 50.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 1016.0,
       "status": "CLOSED",
-      "sessions_held": 541
+      "sessions_held": 542
     },
     {
       "symbol": "ADANIENSOL",
@@ -616,16 +616,16 @@
       "weighted_entry": 880.67,
       "risk_per_share": 34.78,
       "target_2r": 950.22,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 46.48,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 49.67,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-27",
       "exit_price": 1001.32,
       "status": "CLOSED",
-      "sessions_held": 544
+      "sessions_held": 545
     },
     {
       "symbol": "ADANIENSOL",
@@ -653,16 +653,16 @@
       "weighted_entry": 1121.88,
       "risk_per_share": 32.95,
       "target_2r": 1187.78,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.99,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 17.49,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-06",
       "exit_date": "2024-08-07",
       "exit_price": 1160.0,
       "status": "CLOSED",
-      "sessions_held": 589
+      "sessions_held": 590
     },
     {
       "symbol": "ADANIENSOL",
@@ -690,16 +690,16 @@
       "weighted_entry": 1115.38,
       "risk_per_share": 44.16,
       "target_2r": 1203.69,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.66,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.18,
       "target_2r_touched": true,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1045.74,
       "status": "CLOSED",
-      "sessions_held": 632
+      "sessions_held": 633
     },
     {
       "symbol": "ADANIENSOL",
@@ -727,16 +727,16 @@
       "weighted_entry": 1107.38,
       "risk_per_share": 35.68,
       "target_2r": 1178.75,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 16.49,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 19.03,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-07",
       "exit_price": 1024.67,
       "status": "CLOSED",
-      "sessions_held": 644
+      "sessions_held": 645
     },
     {
       "symbol": "ADANIENSOL",
@@ -764,16 +764,16 @@
       "weighted_entry": 1108.89,
       "risk_per_share": 35.48,
       "target_2r": 1179.84,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 16.33,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-02",
       "exit_date": "2024-05-03",
       "exit_price": 1045.55,
       "status": "CLOSED",
-      "sessions_held": 646
+      "sessions_held": 647
     },
     {
       "symbol": "ADANIENSOL",
@@ -801,16 +801,16 @@
       "weighted_entry": 1117.69,
       "risk_per_share": 74.92,
       "target_2r": 1267.52,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.42,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 17.93,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-09",
       "exit_date": "2024-04-10",
       "exit_price": 1075.8,
       "status": "CLOSED",
-      "sessions_held": 664
+      "sessions_held": 665
     },
     {
       "symbol": "ADANIENSOL",
@@ -838,16 +838,16 @@
       "weighted_entry": 1137.92,
       "risk_per_share": 52.4,
       "target_2r": 1242.71,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 13.36,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 15.83,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-27",
       "exit_price": 1129.6,
       "status": "CLOSED",
-      "sessions_held": 687
+      "sessions_held": 688
     },
     {
       "symbol": "ADANIENSOL",
@@ -875,16 +875,16 @@
       "weighted_entry": 1187.22,
       "risk_per_share": 76.75,
       "target_2r": 1340.71,
-      "latest_close": 1290.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 8.66,
+      "latest_close": 1318.1,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 11.02,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-16",
       "exit_price": 1133.25,
       "status": "CLOSED",
-      "sessions_held": 723
+      "sessions_held": 724
     }
   ]
 }

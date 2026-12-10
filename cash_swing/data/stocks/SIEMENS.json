@@ -1,14 +1,8 @@
 {
   "symbol": "SIEMENS",
   "company": "Siemens Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 15.57,
-      "plus_di14": 21.84,
-      "minus_di14": 16.06
-    },
     {
       "date": "2026-12-04",
       "adx14": 14.78,
@@ -32,6 +26,12 @@
       "adx14": 12.49,
       "plus_di14": 20.59,
       "minus_di14": 19.13
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 12.53,
+      "plus_di14": 23.45,
+      "minus_di14": 18.02
     }
   ],
   "setups": [
@@ -53,7 +53,7 @@
       "entry_price": 3680.0,
       "atr14": 123.66,
       "initial_stop": 3525.43,
-      "stage2_signal_date": null,
+      "stage2_signal_date": "2026-12-10",
       "stage2_entry_date": null,
       "stage2_entry_price": null,
       "quantity_stage1": 13,
@@ -61,16 +61,16 @@
       "weighted_entry": 3680.0,
       "risk_per_share": 154.57,
       "target_2r": 3989.14,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.0,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-17",
       "exit_date": "2026-11-18",
       "exit_price": 3565.5,
       "status": "CLOSED",
-      "sessions_held": 19
+      "sessions_held": 20
     },
     {
       "symbol": "SIEMENS",
@@ -90,7 +90,7 @@
       "entry_price": 3660.41,
       "atr14": 100.12,
       "initial_stop": 3535.26,
-      "stage2_signal_date": null,
+      "stage2_signal_date": "2026-12-10",
       "stage2_entry_date": null,
       "stage2_entry_price": null,
       "quantity_stage1": 13,
@@ -98,16 +98,16 @@
       "weighted_entry": 3660.41,
       "risk_per_share": 125.15,
       "target_2r": 3910.72,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.54,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.42,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 3935.1,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "SIEMENS",
@@ -135,16 +135,16 @@
       "weighted_entry": 3684.97,
       "risk_per_share": 106.75,
       "target_2r": 3898.47,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -0.13,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 0.75,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-23",
       "exit_price": 3653.77,
       "status": "CLOSED",
-      "sessions_held": 117
+      "sessions_held": 118
     },
     {
       "symbol": "SIEMENS",
@@ -172,16 +172,16 @@
       "weighted_entry": 3670.71,
       "risk_per_share": 166.13,
       "target_2r": 4002.97,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 0.25,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 1.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-25",
       "exit_date": "2026-05-26",
       "exit_price": 3667.78,
       "status": "CLOSED",
-      "sessions_held": 137
+      "sessions_held": 138
     },
     {
       "symbol": "SIEMENS",
@@ -209,16 +209,16 @@
       "weighted_entry": 3368.19,
       "risk_per_share": 159.56,
       "target_2r": 3687.3,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 9.26,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 10.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 3587.37,
       "status": "CLOSED",
-      "sessions_held": 164
+      "sessions_held": 165
     },
     {
       "symbol": "SIEMENS",
@@ -246,16 +246,16 @@
       "weighted_entry": 3122.56,
       "risk_per_share": 108.56,
       "target_2r": 3339.67,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 17.85,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.89,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-09",
       "exit_price": 3035.99,
       "status": "CLOSED",
-      "sessions_held": 209
+      "sessions_held": 210
     },
     {
       "symbol": "SIEMENS",
@@ -283,16 +283,16 @@
       "weighted_entry": 3185.88,
       "risk_per_share": 84.62,
       "target_2r": 3355.12,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.51,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 16.53,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-24",
       "exit_date": "2025-11-25",
       "exit_price": 3182.56,
       "status": "CLOSED",
-      "sessions_held": 260
+      "sessions_held": 261
     },
     {
       "symbol": "SIEMENS",
@@ -320,16 +320,16 @@
       "weighted_entry": 3192.62,
       "risk_per_share": 81.48,
       "target_2r": 3355.59,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.27,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 16.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-09",
       "exit_date": "2025-10-10",
       "exit_price": 3162.46,
       "status": "CLOSED",
-      "sessions_held": 288
+      "sessions_held": 289
     },
     {
       "symbol": "SIEMENS",
@@ -357,16 +357,16 @@
       "weighted_entry": 3181.94,
       "risk_per_share": 98.66,
       "target_2r": 3379.26,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.65,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 16.67,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-05",
       "exit_price": 3075.74,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "SIEMENS",
@@ -394,16 +394,16 @@
       "weighted_entry": 3187.7,
       "risk_per_share": 109.44,
       "target_2r": 3406.57,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.44,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 16.46,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-26",
       "exit_price": 3088.75,
       "status": "CLOSED",
-      "sessions_held": 323
+      "sessions_held": 324
     },
     {
       "symbol": "SIEMENS",
@@ -431,16 +431,16 @@
       "weighted_entry": 3206.02,
       "risk_per_share": 127.48,
       "target_2r": 3460.98,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.78,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 15.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-09",
       "exit_date": "2025-07-10",
       "exit_price": 3211.22,
       "status": "CLOSED",
-      "sessions_held": 354
+      "sessions_held": 355
     },
     {
       "symbol": "SIEMENS",
@@ -468,16 +468,16 @@
       "weighted_entry": 3200.83,
       "risk_per_share": 114.28,
       "target_2r": 3429.38,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.97,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 15.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 3179.48,
       "status": "CLOSED",
-      "sessions_held": 389
+      "sessions_held": 390
     },
     {
       "symbol": "SIEMENS",
@@ -505,16 +505,16 @@
       "weighted_entry": 3181.61,
       "risk_per_share": 110.53,
       "target_2r": 3402.67,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 15.66,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 16.69,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-08",
       "exit_price": 2826.73,
       "status": "CLOSED",
-      "sessions_held": 396
+      "sessions_held": 397
     },
     {
       "symbol": "SIEMENS",
@@ -542,16 +542,16 @@
       "weighted_entry": 3221.85,
       "risk_per_share": 128.77,
       "target_2r": 3479.39,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 14.22,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 15.23,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-04",
       "exit_price": 2946.67,
       "status": "CLOSED",
-      "sessions_held": 422
+      "sessions_held": 423
     },
     {
       "symbol": "SIEMENS",
@@ -579,16 +579,16 @@
       "weighted_entry": 4396.43,
       "risk_per_share": 176.54,
       "target_2r": 4749.51,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -16.3,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 4554.74,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "SIEMENS",
@@ -616,16 +616,16 @@
       "weighted_entry": 4218.11,
       "risk_per_share": 96.11,
       "target_2r": 4410.34,
-      "latest_close": 3680.0,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -12.76,
+      "latest_close": 3712.5,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -11.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-07",
       "exit_date": "2024-10-08",
       "exit_price": 4080.37,
       "status": "CLOSED",
-      "sessions_held": 545
+      "sessions_held": 546
     }
   ]
 }

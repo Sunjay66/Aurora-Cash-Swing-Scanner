@@ -1,14 +1,8 @@
 {
   "symbol": "ATGL",
   "company": "Adani Total Gas Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 11.08,
-      "plus_di14": 16.16,
-      "minus_di14": 18.09
-    },
     {
       "date": "2026-12-04",
       "adx14": 10.95,
@@ -32,6 +26,12 @@
       "adx14": 9.21,
       "plus_di14": 15.78,
       "minus_di14": 15.75
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 8.7,
+      "plus_di14": 15.0,
+      "minus_di14": 15.63
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 583.0,
       "risk_per_share": 22.19,
       "target_2r": 627.38,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -6.77,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -6.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 570.0,
       "status": "CLOSED",
-      "sessions_held": 19
+      "sessions_held": 20
     },
     {
       "symbol": "ATGL",
@@ -98,16 +98,16 @@
       "weighted_entry": 725.75,
       "risk_per_share": 30.04,
       "target_2r": 785.82,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -25.11,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -24.9,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-15",
       "exit_date": "2026-07-16",
       "exit_price": 717.15,
       "status": "CLOSED",
-      "sessions_held": 101
+      "sessions_held": 102
     },
     {
       "symbol": "ATGL",
@@ -135,16 +135,16 @@
       "weighted_entry": 580.8,
       "risk_per_share": 40.5,
       "target_2r": 661.79,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -6.41,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -6.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-08",
       "exit_date": "2026-05-11",
       "exit_price": 629.58,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "ATGL",
@@ -172,16 +172,16 @@
       "weighted_entry": 597.86,
       "risk_per_share": 29.18,
       "target_2r": 656.22,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.08,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -8.83,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-13",
       "exit_price": 594.6,
       "status": "CLOSED",
-      "sessions_held": 182
+      "sessions_held": 183
     },
     {
       "symbol": "ATGL",
@@ -209,16 +209,16 @@
       "weighted_entry": 599.58,
       "risk_per_share": 17.44,
       "target_2r": 634.46,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -9.35,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -9.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-03",
       "exit_date": "2025-11-04",
       "exit_price": 625.88,
       "status": "CLOSED",
-      "sessions_held": 272
+      "sessions_held": 273
     },
     {
       "symbol": "ATGL",
@@ -246,16 +246,16 @@
       "weighted_entry": 751.31,
       "risk_per_share": 18.54,
       "target_2r": 788.38,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -27.65,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -27.45,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 658.57,
       "status": "CLOSED",
-      "sessions_held": 300
+      "sessions_held": 301
     },
     {
       "symbol": "ATGL",
@@ -283,16 +283,16 @@
       "weighted_entry": 742.61,
       "risk_per_share": 18.27,
       "target_2r": 779.14,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -26.81,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -26.6,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-28",
       "exit_price": 611.61,
       "status": "CLOSED",
-      "sessions_held": 318
+      "sessions_held": 319
     },
     {
       "symbol": "ATGL",
@@ -320,16 +320,16 @@
       "weighted_entry": 755.7,
       "risk_per_share": 27.35,
       "target_2r": 810.4,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -28.07,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -27.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-07",
       "exit_date": "2025-07-08",
       "exit_price": 658.77,
       "status": "CLOSED",
-      "sessions_held": 356
+      "sessions_held": 357
     },
     {
       "symbol": "ATGL",
@@ -357,16 +357,16 @@
       "weighted_entry": 643.01,
       "risk_per_share": 27.52,
       "target_2r": 698.04,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.47,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -15.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 599.57,
       "status": "CLOSED",
-      "sessions_held": 407
+      "sessions_held": 408
     },
     {
       "symbol": "ATGL",
@@ -394,16 +394,16 @@
       "weighted_entry": 639.88,
       "risk_per_share": 30.65,
       "target_2r": 701.18,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -15.05,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -14.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-25",
       "exit_date": "2025-03-26",
       "exit_price": 607.31,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "ATGL",
@@ -431,16 +431,16 @@
       "weighted_entry": 677.5,
       "risk_per_share": 38.55,
       "target_2r": 754.59,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -19.77,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -19.55,
       "target_2r_touched": true,
       "hard_stop_date": "2025-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-06",
       "exit_price": 711.91,
       "status": "CLOSED",
-      "sessions_held": 480
+      "sessions_held": 481
     },
     {
       "symbol": "ATGL",
@@ -468,16 +468,16 @@
       "weighted_entry": 692.93,
       "risk_per_share": 65.67,
       "target_2r": 824.26,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -21.56,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -21.34,
       "target_2r_touched": false,
       "hard_stop_date": "2024-12-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-04",
       "exit_price": 745.75,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "ATGL",
@@ -505,16 +505,16 @@
       "weighted_entry": 699.95,
       "risk_per_share": 32.78,
       "target_2r": 765.5,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -22.34,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -22.13,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-05",
       "exit_price": 856.58,
       "status": "CLOSED",
-      "sessions_held": 582
+      "sessions_held": 583
     },
     {
       "symbol": "ATGL",
@@ -542,16 +542,16 @@
       "weighted_entry": 1069.69,
       "risk_per_share": 39.27,
       "target_2r": 1148.23,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -49.19,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -49.05,
       "target_2r_touched": true,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 916.49,
       "status": "CLOSED",
-      "sessions_held": 631
+      "sessions_held": 632
     },
     {
       "symbol": "ATGL",
@@ -579,16 +579,16 @@
       "weighted_entry": 1107.37,
       "risk_per_share": 47.74,
       "target_2r": 1202.86,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -50.92,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -50.78,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-28",
       "exit_price": 1040.18,
       "status": "CLOSED",
-      "sessions_held": 687
+      "sessions_held": 688
     },
     {
       "symbol": "ATGL",
@@ -616,16 +616,16 @@
       "weighted_entry": 1101.12,
       "risk_per_share": 46.54,
       "target_2r": 1194.2,
-      "latest_close": 543.55,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": -50.64,
+      "latest_close": 545.05,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": -50.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-12",
       "exit_date": "2024-01-15",
       "exit_price": 1057.46,
       "status": "CLOSED",
-      "sessions_held": 717
+      "sessions_held": 718
     }
   ]
 }

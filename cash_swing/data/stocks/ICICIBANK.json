@@ -1,14 +1,8 @@
 {
   "symbol": "ICICIBANK",
   "company": "ICICI Bank Ltd.",
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-03",
-      "adx14": 52.57,
-      "plus_di14": 34.22,
-      "minus_di14": 10.05
-    },
     {
       "date": "2026-12-04",
       "adx14": 52.51,
@@ -32,6 +26,12 @@
       "adx14": 52.52,
       "plus_di14": 29.84,
       "minus_di14": 9.7
+    },
+    {
+      "date": "2026-12-10",
+      "adx14": 52.41,
+      "plus_di14": 28.79,
+      "minus_di14": 9.36
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1391.23,
       "risk_per_share": 34.13,
       "target_2r": 1459.5,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 19.7,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 19.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-28",
       "exit_date": "2026-10-29",
       "exit_price": 1374.0,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 37
     },
     {
       "symbol": "ICICIBANK",
@@ -98,16 +98,16 @@
       "weighted_entry": 1403.26,
       "risk_per_share": 24.48,
       "target_2r": 1452.23,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 18.67,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.97,
       "target_2r_touched": true,
       "hard_stop_date": "2026-08-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-28",
       "exit_price": 1420.52,
       "status": "CLOSED",
-      "sessions_held": 70
+      "sessions_held": 71
     },
     {
       "symbol": "ICICIBANK",
@@ -135,16 +135,16 @@
       "weighted_entry": 1310.47,
       "risk_per_share": 32.95,
       "target_2r": 1376.38,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 27.08,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 27.39,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 1371.34,
       "status": "CLOSED",
-      "sessions_held": 124
+      "sessions_held": 125
     },
     {
       "symbol": "ICICIBANK",
@@ -172,16 +172,16 @@
       "weighted_entry": 1328.42,
       "risk_per_share": 47.04,
       "target_2r": 1422.5,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 25.36,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 25.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 1316.8,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "ICICIBANK",
@@ -209,16 +209,16 @@
       "weighted_entry": 1341.31,
       "risk_per_share": 36.49,
       "target_2r": 1414.28,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 24.16,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 24.46,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 1376.89,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "ICICIBANK",
@@ -246,16 +246,16 @@
       "weighted_entry": 1410.43,
       "risk_per_share": 21.82,
       "target_2r": 1454.08,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 18.07,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.36,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-19",
       "exit_price": 1374.4,
       "status": "CLOSED",
-      "sessions_held": 227
+      "sessions_held": 228
     },
     {
       "symbol": "ICICIBANK",
@@ -283,16 +283,16 @@
       "weighted_entry": 1401.6,
       "risk_per_share": 21.03,
       "target_2r": 1443.65,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 18.81,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 19.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-21",
       "exit_date": "2025-11-24",
       "exit_price": 1361.82,
       "status": "CLOSED",
-      "sessions_held": 261
+      "sessions_held": 262
     },
     {
       "symbol": "ICICIBANK",
@@ -320,16 +320,16 @@
       "weighted_entry": 1411.43,
       "risk_per_share": 21.15,
       "target_2r": 1453.73,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 17.99,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 18.28,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-20",
       "exit_price": 1379.04,
       "status": "CLOSED",
-      "sessions_held": 282
+      "sessions_held": 283
     },
     {
       "symbol": "ICICIBANK",
@@ -357,16 +357,16 @@
       "weighted_entry": 1423.83,
       "risk_per_share": 23.07,
       "target_2r": 1469.98,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 16.96,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 17.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-01",
       "exit_date": "2025-08-04",
       "exit_price": 1453.24,
       "status": "CLOSED",
-      "sessions_held": 342
+      "sessions_held": 343
     },
     {
       "symbol": "ICICIBANK",
@@ -394,16 +394,16 @@
       "weighted_entry": 1420.87,
       "risk_per_share": 23.18,
       "target_2r": 1467.23,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 17.2,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 17.49,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-01",
       "exit_price": 1415.3,
       "status": "CLOSED",
-      "sessions_held": 358
+      "sessions_held": 359
     },
     {
       "symbol": "ICICIBANK",
@@ -431,16 +431,16 @@
       "weighted_entry": 1283.07,
       "risk_per_share": 21.97,
       "target_2r": 1327.01,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 29.79,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 30.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 1301.06,
       "status": "CLOSED",
-      "sessions_held": 427
+      "sessions_held": 428
     },
     {
       "symbol": "ICICIBANK",
@@ -468,16 +468,16 @@
       "weighted_entry": 1279.6,
       "risk_per_share": 26.96,
       "target_2r": 1333.52,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 30.14,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 30.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-20",
       "exit_date": "2025-02-21",
       "exit_price": 1221.3,
       "status": "CLOSED",
-      "sessions_held": 443
+      "sessions_held": 444
     },
     {
       "symbol": "ICICIBANK",
@@ -505,16 +505,16 @@
       "weighted_entry": 1283.38,
       "risk_per_share": 31.85,
       "target_2r": 1347.08,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 29.76,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 30.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-07",
       "exit_date": "2025-02-10",
       "exit_price": 1237.14,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "ICICIBANK",
@@ -542,16 +542,16 @@
       "weighted_entry": 1293.69,
       "risk_per_share": 32.35,
       "target_2r": 1358.38,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 28.73,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 29.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 1265.48,
       "status": "CLOSED",
-      "sessions_held": 505
+      "sessions_held": 506
     },
     {
       "symbol": "ICICIBANK",
@@ -576,19 +576,19 @@
       "stage2_entry_price": 1295.01,
       "quantity_stage1": 39,
       "quantity_stage2": 115,
-      "weighted_entry": 1291.35,
+      "weighted_entry": 1291.36,
       "risk_per_share": 33.98,
       "target_2r": 1359.32,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 28.96,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 29.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-04",
       "exit_date": "2024-11-05",
       "exit_price": 1252.69,
       "status": "CLOSED",
-      "sessions_held": 523
+      "sessions_held": 524
     },
     {
       "symbol": "ICICIBANK",
@@ -616,16 +616,16 @@
       "weighted_entry": 1268.44,
       "risk_per_share": 24.3,
       "target_2r": 1317.05,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 31.29,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 31.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-06",
       "exit_date": "2024-09-09",
       "exit_price": 1183.71,
       "status": "CLOSED",
-      "sessions_held": 567
+      "sessions_held": 568
     },
     {
       "symbol": "ICICIBANK",
@@ -653,16 +653,16 @@
       "weighted_entry": 1248.22,
       "risk_per_share": 42.42,
       "target_2r": 1333.07,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 33.41,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 33.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-23",
       "exit_date": "2024-07-24",
       "exit_price": 1195.17,
       "status": "CLOSED",
-      "sessions_held": 613
+      "sessions_held": 614
     },
     {
       "symbol": "ICICIBANK",
@@ -690,16 +690,16 @@
       "weighted_entry": 1227.83,
       "risk_per_share": 23.36,
       "target_2r": 1274.55,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 35.63,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 35.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-08",
       "exit_date": "2024-05-09",
       "exit_price": 1093.26,
       "status": "CLOSED",
-      "sessions_held": 650
+      "sessions_held": 651
     },
     {
       "symbol": "ICICIBANK",
@@ -727,16 +727,16 @@
       "weighted_entry": 999.27,
       "risk_per_share": 24.98,
       "target_2r": 1049.24,
-      "latest_close": 1665.3,
-      "latest_date": "2026-12-09",
-      "unrealised_return_pct": 66.65,
+      "latest_close": 1669.4,
+      "latest_date": "2026-12-10",
+      "unrealised_return_pct": 67.06,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-24",
       "exit_price": 979.4,
       "status": "CLOSED",
-      "sessions_held": 710
+      "sessions_held": 711
     }
   ]
 }
