@@ -1,14 +1,8 @@
 {
   "symbol": "MAXHEALTH",
   "company": "Max Healthcare Institute Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 40.53,
-      "plus_di14": 39.7,
-      "minus_di14": 14.98
-    },
     {
       "date": "2026-12-07",
       "adx14": 40.31,
@@ -30,8 +24,14 @@
     {
       "date": "2026-12-10",
       "adx14": 38.44,
-      "plus_di14": 31.45,
-      "minus_di14": 17.07
+      "plus_di14": 30.98,
+      "minus_di14": 16.82
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 37.81,
+      "plus_di14": 30.57,
+      "minus_di14": 16.6
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1044.63,
       "risk_per_share": 35.42,
       "target_2r": 1115.47,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 2.58,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 1042.1,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "MAXHEALTH",
@@ -98,16 +98,16 @@
       "weighted_entry": 1073.2,
       "risk_per_share": 28.45,
       "target_2r": 1130.09,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -0.15,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.86,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-25",
       "exit_date": "2026-09-28",
       "exit_price": 1014.0,
       "status": "CLOSED",
-      "sessions_held": 58
+      "sessions_held": 59
     },
     {
       "symbol": "MAXHEALTH",
@@ -135,16 +135,16 @@
       "weighted_entry": 1094.12,
       "risk_per_share": 33.1,
       "target_2r": 1160.32,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.06,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-31",
       "exit_date": "2026-08-03",
       "exit_price": 1109.8,
       "status": "CLOSED",
-      "sessions_held": 93
+      "sessions_held": 94
     },
     {
       "symbol": "MAXHEALTH",
@@ -172,16 +172,16 @@
       "weighted_entry": 1069.18,
       "risk_per_share": 31.64,
       "target_2r": 1132.47,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.23,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-07",
       "exit_date": "2026-07-08",
       "exit_price": 1119.7,
       "status": "CLOSED",
-      "sessions_held": 122
+      "sessions_held": 123
     },
     {
       "symbol": "MAXHEALTH",
@@ -209,16 +209,16 @@
       "weighted_entry": 1037.33,
       "risk_per_share": 34.38,
       "target_2r": 1106.09,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.3,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.57,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-30",
       "exit_price": 933.34,
       "status": "CLOSED",
-      "sessions_held": 160
+      "sessions_held": 161
     },
     {
       "symbol": "MAXHEALTH",
@@ -246,16 +246,16 @@
       "weighted_entry": 1077.15,
       "risk_per_share": 38.55,
       "target_2r": 1154.25,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -0.52,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -1.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-02",
       "exit_date": "2026-03-04",
       "exit_price": 1063.71,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "MAXHEALTH",
@@ -283,16 +283,16 @@
       "weighted_entry": 1106.88,
       "risk_per_share": 39.15,
       "target_2r": 1185.18,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.19,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.87,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-01",
       "exit_price": 1142.65,
       "status": "CLOSED",
-      "sessions_held": 259
+      "sessions_held": 260
     },
     {
       "symbol": "MAXHEALTH",
@@ -320,16 +320,16 @@
       "weighted_entry": 1107.83,
       "risk_per_share": 37.54,
       "target_2r": 1182.91,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.27,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.96,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-24",
       "exit_date": "2025-10-27",
       "exit_price": 1177.91,
       "status": "CLOSED",
-      "sessions_held": 283
+      "sessions_held": 284
     },
     {
       "symbol": "MAXHEALTH",
@@ -357,16 +357,16 @@
       "weighted_entry": 1122.61,
       "risk_per_share": 39.94,
       "target_2r": 1202.48,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.54,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -5.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-31",
       "exit_date": "2025-08-01",
       "exit_price": 1242.79,
       "status": "CLOSED",
-      "sessions_held": 340
+      "sessions_held": 341
     },
     {
       "symbol": "MAXHEALTH",
@@ -394,16 +394,16 @@
       "weighted_entry": 1139.63,
       "risk_per_share": 51.28,
       "target_2r": 1242.19,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -5.97,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-28",
       "exit_date": "2025-04-01",
       "exit_price": 1102.77,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "MAXHEALTH",
@@ -431,16 +431,16 @@
       "weighted_entry": 1152.96,
       "risk_per_share": 54.48,
       "target_2r": 1261.93,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -7.06,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -7.72,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-06",
       "exit_price": 1122.07,
       "status": "CLOSED",
-      "sessions_held": 455
+      "sessions_held": 456
     },
     {
       "symbol": "MAXHEALTH",
@@ -468,16 +468,16 @@
       "weighted_entry": 1115.58,
       "risk_per_share": 50.89,
       "target_2r": 1217.36,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.94,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-23",
       "exit_date": "2024-12-24",
       "exit_price": 1148.08,
       "status": "CLOSED",
-      "sessions_held": 500
+      "sessions_held": 501
     },
     {
       "symbol": "MAXHEALTH",
@@ -505,16 +505,16 @@
       "weighted_entry": 1096.62,
       "risk_per_share": 35.81,
       "target_2r": 1168.25,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.28,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-11",
       "exit_date": "2024-11-12",
       "exit_price": 1026.99,
       "status": "CLOSED",
-      "sessions_held": 523
+      "sessions_held": 524
     },
     {
       "symbol": "MAXHEALTH",
@@ -542,16 +542,16 @@
       "weighted_entry": 891.11,
       "risk_per_share": 27.07,
       "target_2r": 945.26,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 20.25,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 19.4,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-09",
       "exit_price": 877.27,
       "status": "CLOSED",
-      "sessions_held": 559
+      "sessions_held": 560
     },
     {
       "symbol": "MAXHEALTH",
@@ -579,16 +579,16 @@
       "weighted_entry": 870.96,
       "risk_per_share": 44.77,
       "target_2r": 960.5,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 23.04,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 22.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-11",
       "exit_date": "2024-06-12",
       "exit_price": 807.23,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "MAXHEALTH",
@@ -616,16 +616,16 @@
       "weighted_entry": 873.08,
       "risk_per_share": 42.91,
       "target_2r": 958.9,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 22.74,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 21.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 801.81,
       "status": "CLOSED",
-      "sessions_held": 648
+      "sessions_held": 649
     },
     {
       "symbol": "MAXHEALTH",
@@ -653,16 +653,16 @@
       "weighted_entry": 871.79,
       "risk_per_share": 36.51,
       "target_2r": 944.82,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 22.92,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 22.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 819.82,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     },
     {
       "symbol": "MAXHEALTH",
@@ -690,16 +690,16 @@
       "weighted_entry": 721.73,
       "risk_per_share": 25.62,
       "target_2r": 772.96,
-      "latest_close": 1071.6,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 48.48,
+      "latest_close": 1064.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 47.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-16",
       "exit_date": "2024-01-17",
       "exit_price": 707.7,
       "status": "CLOSED",
-      "sessions_held": 724
+      "sessions_held": 725
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "MCX",
   "company": "Multi Commodity Exchange of India Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 36.39,
-      "plus_di14": 32.33,
-      "minus_di14": 11.48
-    },
     {
       "date": "2026-12-07",
       "adx14": 36.9,
@@ -30,8 +24,14 @@
     {
       "date": "2026-12-10",
       "adx14": 38.76,
-      "plus_di14": 28.05,
-      "minus_di14": 10.07
+      "plus_di14": 27.61,
+      "minus_di14": 9.91
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 39.26,
+      "plus_di14": 26.82,
+      "minus_di14": 9.99
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 3400.0,
       "risk_per_share": 140.03,
       "target_2r": 3680.05,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 20.71,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 20.59,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-04",
       "exit_price": 3259.97,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "MCX",
@@ -98,16 +98,16 @@
       "weighted_entry": 3033.0,
       "risk_per_share": 103.96,
       "target_2r": 3240.92,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 35.31,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 35.18,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-03",
       "exit_date": "2026-09-04",
       "exit_price": 3187.8,
       "status": "CLOSED",
-      "sessions_held": 81
+      "sessions_held": 82
     },
     {
       "symbol": "MCX",
@@ -135,16 +135,16 @@
       "weighted_entry": 2947.38,
       "risk_per_share": 146.2,
       "target_2r": 3239.77,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 39.24,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 39.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 2779.69,
       "status": "CLOSED",
-      "sessions_held": 168
+      "sessions_held": 169
     },
     {
       "symbol": "MCX",
@@ -172,16 +172,16 @@
       "weighted_entry": 2877.99,
       "risk_per_share": 111.3,
       "target_2r": 3100.59,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 42.6,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 42.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-13",
       "exit_date": "2026-03-16",
       "exit_price": 2467.95,
       "status": "CLOSED",
-      "sessions_held": 193
+      "sessions_held": 194
     },
     {
       "symbol": "MCX",
@@ -209,16 +209,16 @@
       "weighted_entry": 2488.15,
       "risk_per_share": 52.34,
       "target_2r": 2592.83,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 64.94,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 64.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 1595.69,
       "status": "CLOSED",
-      "sessions_held": 302
+      "sessions_held": 303
     },
     {
       "symbol": "MCX",
@@ -246,16 +246,16 @@
       "weighted_entry": 1610.69,
       "risk_per_share": 64.33,
       "target_2r": 1739.35,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 154.8,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 154.55,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-21",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-21",
       "exit_price": 1591.61,
       "status": "CLOSED",
-      "sessions_held": 325
+      "sessions_held": 326
     },
     {
       "symbol": "MCX",
@@ -283,16 +283,16 @@
       "weighted_entry": 1152.73,
       "risk_per_share": 60.73,
       "target_2r": 1274.19,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 256.02,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 255.68,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 1182.57,
       "status": "CLOSED",
-      "sessions_held": 413
+      "sessions_held": 414
     },
     {
       "symbol": "MCX",
@@ -320,16 +320,16 @@
       "weighted_entry": 1161.5,
       "risk_per_share": 47.87,
       "target_2r": 1257.25,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 253.34,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 252.99,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 1029.36,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 424
     },
     {
       "symbol": "MCX",
@@ -357,16 +357,16 @@
       "weighted_entry": 1192.6,
       "risk_per_share": 54.45,
       "target_2r": 1301.5,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 244.12,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 243.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-10",
       "exit_date": "2025-02-11",
       "exit_price": 1148.99,
       "status": "CLOSED",
-      "sessions_held": 452
+      "sessions_held": 453
     },
     {
       "symbol": "MCX",
@@ -394,16 +394,16 @@
       "weighted_entry": 1217.07,
       "risk_per_share": 45.13,
       "target_2r": 1307.32,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 237.2,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 236.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 1309.38,
       "status": "CLOSED",
-      "sessions_held": 498
+      "sessions_held": 499
     },
     {
       "symbol": "MCX",
@@ -431,16 +431,16 @@
       "weighted_entry": 1051.16,
       "risk_per_share": 32.5,
       "target_2r": 1116.16,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 290.43,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 290.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 757.32,
       "status": "CLOSED",
-      "sessions_held": 596
+      "sessions_held": 597
     },
     {
       "symbol": "MCX",
@@ -468,16 +468,16 @@
       "weighted_entry": 1069.2,
       "risk_per_share": 46.15,
       "target_2r": 1161.51,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 283.84,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 283.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-26",
       "exit_date": "2024-06-27",
       "exit_price": 755.27,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "MCX",
@@ -505,16 +505,16 @@
       "weighted_entry": 1020.66,
       "risk_per_share": 30.4,
       "target_2r": 1081.45,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 302.09,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 301.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-03",
       "exit_date": "2024-05-06",
       "exit_price": 801.5,
       "status": "CLOSED",
-      "sessions_held": 664
+      "sessions_held": 665
     },
     {
       "symbol": "MCX",
@@ -542,16 +542,16 @@
       "weighted_entry": 677.05,
       "risk_per_share": 33.88,
       "target_2r": 744.8,
-      "latest_close": 4104.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 506.16,
+      "latest_close": 4100.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 505.57,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-12",
       "exit_date": "2024-02-13",
       "exit_price": 692.5,
       "status": "CLOSED",
-      "sessions_held": 708
+      "sessions_held": 709
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "JSWSTEEL",
   "company": "JSW Steel Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 14.83,
-      "plus_di14": 19.79,
-      "minus_di14": 22.0
-    },
     {
       "date": "2026-12-07",
       "adx14": 14.58,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 14.44,
-      "plus_di14": 24.14,
-      "minus_di14": 20.23
+      "adx14": 13.94,
+      "plus_di14": 23.04,
+      "minus_di14": 23.88
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 13.18,
+      "plus_di14": 22.65,
+      "minus_di14": 24.19
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1327.78,
       "risk_per_share": 42.96,
       "target_2r": 1413.69,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.5,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-17",
       "exit_date": "2026-11-18",
       "exit_price": 1320.6,
       "status": "CLOSED",
-      "sessions_held": 28
+      "sessions_held": 29
     },
     {
       "symbol": "JSWSTEEL",
@@ -98,16 +98,16 @@
       "weighted_entry": 1275.45,
       "risk_per_share": 31.17,
       "target_2r": 1337.78,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 4.62,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 3.1,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-23",
       "exit_date": "2026-07-24",
       "exit_price": 1238.6,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "JSWSTEEL",
@@ -135,16 +135,16 @@
       "weighted_entry": 1285.48,
       "risk_per_share": 34.25,
       "target_2r": 1353.97,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.81,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.3,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-16",
       "exit_price": 1270.85,
       "status": "CLOSED",
-      "sessions_held": 123
+      "sessions_held": 124
     },
     {
       "symbol": "JSWSTEEL",
@@ -172,16 +172,16 @@
       "weighted_entry": 1223.44,
       "risk_per_share": 48.45,
       "target_2r": 1320.35,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.07,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 7.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-05",
       "exit_date": "2026-05-06",
       "exit_price": 1255.29,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "JSWSTEEL",
@@ -209,16 +209,16 @@
       "weighted_entry": 1167.48,
       "risk_per_share": 27.57,
       "target_2r": 1222.63,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 14.3,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 12.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 1153.38,
       "status": "CLOSED",
-      "sessions_held": 231
+      "sessions_held": 232
     },
     {
       "symbol": "JSWSTEEL",
@@ -246,16 +246,16 @@
       "weighted_entry": 1141.93,
       "risk_per_share": 24.81,
       "target_2r": 1191.56,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 16.85,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-29",
       "exit_date": "2025-09-30",
       "exit_price": 1122.35,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 314
     },
     {
       "symbol": "JSWSTEEL",
@@ -283,16 +283,16 @@
       "weighted_entry": 1015.8,
       "risk_per_share": 24.75,
       "target_2r": 1065.29,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 31.36,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 29.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-15",
       "exit_date": "2025-07-16",
       "exit_price": 1028.09,
       "status": "CLOSED",
-      "sessions_held": 362
+      "sessions_held": 363
     },
     {
       "symbol": "JSWSTEEL",
@@ -320,16 +320,16 @@
       "weighted_entry": 1022.32,
       "risk_per_share": 39.81,
       "target_2r": 1101.94,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 30.53,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 28.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-21",
       "exit_date": "2025-05-22",
       "exit_price": 993.6,
       "status": "CLOSED",
-      "sessions_held": 389
+      "sessions_held": 390
     },
     {
       "symbol": "JSWSTEEL",
@@ -357,16 +357,16 @@
       "weighted_entry": 1026.44,
       "risk_per_share": 40.83,
       "target_2r": 1108.1,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 30.0,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 28.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-30",
       "exit_date": "2025-05-02",
       "exit_price": 1012.64,
       "status": "CLOSED",
-      "sessions_held": 406
+      "sessions_held": 407
     },
     {
       "symbol": "JSWSTEEL",
@@ -394,16 +394,16 @@
       "weighted_entry": 941.18,
       "risk_per_share": 27.99,
       "target_2r": 997.15,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 41.78,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 39.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-24",
       "exit_date": "2025-02-25",
       "exit_price": 958.9,
       "status": "CLOSED",
-      "sessions_held": 460
+      "sessions_held": 461
     },
     {
       "symbol": "JSWSTEEL",
@@ -431,16 +431,16 @@
       "weighted_entry": 931.65,
       "risk_per_share": 24.97,
       "target_2r": 981.59,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 43.23,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 41.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-27",
       "exit_date": "2025-01-28",
       "exit_price": 915.66,
       "status": "CLOSED",
-      "sessions_held": 463
+      "sessions_held": 464
     },
     {
       "symbol": "JSWSTEEL",
@@ -468,16 +468,16 @@
       "weighted_entry": 954.95,
       "risk_per_share": 30.21,
       "target_2r": 1015.38,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 39.74,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 37.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-16",
       "exit_date": "2024-12-17",
       "exit_price": 982.05,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "JSWSTEEL",
@@ -505,16 +505,16 @@
       "weighted_entry": 991.25,
       "risk_per_share": 33.37,
       "target_2r": 1058.0,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 34.62,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 32.66,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-08",
       "exit_price": 972.13,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 518
     },
     {
       "symbol": "JSWSTEEL",
@@ -542,16 +542,16 @@
       "weighted_entry": 968.18,
       "risk_per_share": 34.86,
       "target_2r": 1037.9,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 37.83,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 35.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-03",
       "exit_date": "2024-09-04",
       "exit_price": 912.29,
       "status": "CLOSED",
-      "sessions_held": 573
+      "sessions_held": 574
     },
     {
       "symbol": "JSWSTEEL",
@@ -579,16 +579,16 @@
       "weighted_entry": 961.28,
       "risk_per_share": 38.46,
       "target_2r": 1038.2,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 38.81,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 36.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-26",
       "exit_date": "2024-06-27",
       "exit_price": 901.46,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "JSWSTEEL",
@@ -616,16 +616,16 @@
       "weighted_entry": 954.25,
       "risk_per_share": 33.02,
       "target_2r": 1020.28,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 39.84,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 37.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-30",
       "exit_date": "2024-05-31",
       "exit_price": 877.65,
       "status": "CLOSED",
-      "sessions_held": 638
+      "sessions_held": 639
     },
     {
       "symbol": "JSWSTEEL",
@@ -653,16 +653,16 @@
       "weighted_entry": 850.68,
       "risk_per_share": 27.59,
       "target_2r": 905.87,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 56.86,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 54.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 845.67,
       "status": "CLOSED",
-      "sessions_held": 668
+      "sessions_held": 669
     },
     {
       "symbol": "JSWSTEEL",
@@ -690,16 +690,16 @@
       "weighted_entry": 851.97,
       "risk_per_share": 26.11,
       "target_2r": 904.18,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 56.63,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 54.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-12",
       "exit_date": "2024-03-13",
       "exit_price": 805.23,
       "status": "CLOSED",
-      "sessions_held": 680
+      "sessions_held": 681
     },
     {
       "symbol": "JSWSTEEL",
@@ -727,16 +727,16 @@
       "weighted_entry": 848.99,
       "risk_per_share": 23.67,
       "target_2r": 896.32,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 57.17,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 54.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-06",
       "exit_date": "2024-03-07",
       "exit_price": 806.81,
       "status": "CLOSED",
-      "sessions_held": 682
+      "sessions_held": 683
     },
     {
       "symbol": "JSWSTEEL",
@@ -764,16 +764,16 @@
       "weighted_entry": 851.71,
       "risk_per_share": 24.36,
       "target_2r": 900.44,
-      "latest_close": 1334.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 56.67,
+      "latest_close": 1315.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 54.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-23",
       "exit_date": "2024-02-26",
       "exit_price": 811.92,
       "status": "CLOSED",
-      "sessions_held": 691
+      "sessions_held": 692
     }
   ]
 }

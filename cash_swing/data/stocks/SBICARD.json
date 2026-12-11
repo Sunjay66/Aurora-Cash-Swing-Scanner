@@ -1,14 +1,8 @@
 {
   "symbol": "SBICARD",
   "company": "SBI Cards and Payment Services Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 17.64,
-      "plus_di14": 18.74,
-      "minus_di14": 25.33
-    },
     {
       "date": "2026-12-07",
       "adx14": 17.39,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 14.35,
-      "plus_di14": 20.6,
-      "minus_di14": 21.49
+      "adx14": 15.04,
+      "plus_di14": 19.68,
+      "minus_di14": 24.96
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 14.9,
+      "plus_di14": 19.41,
+      "minus_di14": 25.22
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 596.0,
       "risk_per_share": 24.54,
       "target_2r": 645.07,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.91,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.57,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-16",
       "exit_price": 571.46,
       "status": "CLOSED",
-      "sessions_held": 21
+      "sessions_held": 22
     },
     {
       "symbol": "SBICARD",
@@ -98,16 +98,16 @@
       "weighted_entry": 661.0,
       "risk_per_share": 26.72,
       "target_2r": 714.45,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -14.26,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-11",
       "exit_date": "2026-09-15",
       "exit_price": 652.1,
       "status": "CLOSED",
-      "sessions_held": 65
+      "sessions_held": 66
     },
     {
       "symbol": "SBICARD",
@@ -135,16 +135,16 @@
       "weighted_entry": 647.1,
       "risk_per_share": 19.8,
       "target_2r": 686.71,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -12.42,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -13.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-27",
       "exit_date": "2026-08-28",
       "exit_price": 645.0,
       "status": "CLOSED",
-      "sessions_held": 73
+      "sessions_held": 74
     },
     {
       "symbol": "SBICARD",
@@ -172,16 +172,16 @@
       "weighted_entry": 656.4,
       "risk_per_share": 21.88,
       "target_2r": 700.17,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.66,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 626.85,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "SBICARD",
@@ -209,16 +209,16 @@
       "weighted_entry": 652.95,
       "risk_per_share": 17.99,
       "target_2r": 688.92,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.2,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.72,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-23",
       "exit_price": 612.51,
       "status": "CLOSED",
-      "sessions_held": 117
+      "sessions_held": 118
     },
     {
       "symbol": "SBICARD",
@@ -246,16 +246,16 @@
       "weighted_entry": 707.21,
       "risk_per_share": 24.5,
       "target_2r": 756.21,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -19.86,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.26,
       "target_2r_touched": true,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 873.41,
       "status": "CLOSED",
-      "sessions_held": 228
+      "sessions_held": 229
     },
     {
       "symbol": "SBICARD",
@@ -283,16 +283,16 @@
       "weighted_entry": 870.47,
       "risk_per_share": 23.48,
       "target_2r": 917.42,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -34.89,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -36.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 866.96,
       "status": "CLOSED",
-      "sessions_held": 308
+      "sessions_held": 309
     },
     {
       "symbol": "SBICARD",
@@ -320,16 +320,16 @@
       "weighted_entry": 872.21,
       "risk_per_share": 33.03,
       "target_2r": 938.27,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -35.02,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -36.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 863.03,
       "status": "CLOSED",
-      "sessions_held": 411
+      "sessions_held": 412
     },
     {
       "symbol": "SBICARD",
@@ -357,16 +357,16 @@
       "weighted_entry": 709.13,
       "risk_per_share": 23.35,
       "target_2r": 755.84,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.08,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.47,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-13",
       "exit_price": 701.93,
       "status": "CLOSED",
-      "sessions_held": 477
+      "sessions_held": 478
     },
     {
       "symbol": "SBICARD",
@@ -394,16 +394,16 @@
       "weighted_entry": 702.61,
       "risk_per_share": 17.82,
       "target_2r": 738.25,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -19.34,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -20.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 709.39,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "SBICARD",
@@ -431,16 +431,16 @@
       "weighted_entry": 741.11,
       "risk_per_share": 14.14,
       "target_2r": 769.4,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.53,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.86,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-29",
       "exit_price": 720.88,
       "status": "CLOSED",
-      "sessions_held": 567
+      "sessions_held": 568
     },
     {
       "symbol": "SBICARD",
@@ -468,16 +468,16 @@
       "weighted_entry": 726.42,
       "risk_per_share": 18.25,
       "target_2r": 762.93,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -21.98,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -23.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-28",
       "exit_date": "2024-07-01",
       "exit_price": 719.32,
       "status": "CLOSED",
-      "sessions_held": 618
+      "sessions_held": 619
     },
     {
       "symbol": "SBICARD",
@@ -505,16 +505,16 @@
       "weighted_entry": 734.38,
       "risk_per_share": 16.9,
       "target_2r": 768.19,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -22.83,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 709.39,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     },
     {
       "symbol": "SBICARD",
@@ -542,16 +542,16 @@
       "weighted_entry": 737.37,
       "risk_per_share": 17.87,
       "target_2r": 773.11,
-      "latest_close": 566.75,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.14,
+      "latest_close": 556.85,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-26",
       "exit_date": "2024-02-27",
       "exit_price": 721.68,
       "status": "CLOSED",
-      "sessions_held": 690
+      "sessions_held": 691
     }
   ]
 }

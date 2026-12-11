@@ -1,14 +1,8 @@
 {
   "symbol": "IDFCFIRSTB",
   "company": "IDFC First Bank Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 39.23,
-      "plus_di14": 24.58,
-      "minus_di14": 12.44
-    },
     {
       "date": "2026-12-07",
       "adx14": 37.66,
@@ -30,8 +24,14 @@
     {
       "date": "2026-12-10",
       "adx14": 33.09,
-      "plus_di14": 19.06,
-      "minus_di14": 14.63
+      "plus_di14": 18.66,
+      "minus_di14": 14.32
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 31.67,
+      "plus_di14": 18.31,
+      "minus_di14": 14.05
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 85.42,
       "risk_per_share": 2.7,
       "target_2r": 90.83,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.52,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-03",
       "exit_date": "2026-12-04",
       "exit_price": 86.55,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -98,16 +98,16 @@
       "weighted_entry": 70.12,
       "risk_per_share": 2.8,
       "target_2r": 75.73,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 18.75,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 19.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-05",
       "exit_date": "2026-05-06",
       "exit_price": 69.3,
       "status": "CLOSED",
-      "sessions_held": 162
+      "sessions_held": 163
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -135,16 +135,16 @@
       "weighted_entry": 74.0,
       "risk_per_share": 2.79,
       "target_2r": 79.59,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 12.53,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 12.82,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-10",
       "exit_date": "2026-02-11",
       "exit_price": 83.65,
       "status": "CLOSED",
-      "sessions_held": 208
+      "sessions_held": 209
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -172,16 +172,16 @@
       "weighted_entry": 71.2,
       "risk_per_share": 1.64,
       "target_2r": 74.48,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 16.96,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 17.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-16",
       "exit_date": "2025-10-17",
       "exit_price": 71.6,
       "status": "CLOSED",
-      "sessions_held": 289
+      "sessions_held": 290
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -209,16 +209,16 @@
       "weighted_entry": 72.22,
       "risk_per_share": 1.78,
       "target_2r": 75.79,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 15.3,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-15",
       "exit_date": "2025-09-16",
       "exit_price": 71.38,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -246,16 +246,16 @@
       "weighted_entry": 64.85,
       "risk_per_share": 2.2,
       "target_2r": 69.25,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 28.4,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 28.74,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-04",
       "exit_price": 57.93,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 417
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -283,16 +283,16 @@
       "weighted_entry": 65.74,
       "risk_per_share": 2.89,
       "target_2r": 71.53,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 26.67,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 27.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-11",
       "exit_date": "2025-02-12",
       "exit_price": 61.21,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -320,16 +320,16 @@
       "weighted_entry": 68.42,
       "risk_per_share": 1.91,
       "target_2r": 72.24,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 21.71,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 22.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-01",
       "exit_date": "2024-10-03",
       "exit_price": 72.25,
       "status": "CLOSED",
-      "sessions_held": 544
+      "sessions_held": 545
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -357,16 +357,16 @@
       "weighted_entry": 68.56,
       "risk_per_share": 1.76,
       "target_2r": 72.09,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 21.45,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 21.77,
       "target_2r_touched": true,
       "hard_stop_date": "2024-09-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-04",
       "exit_price": 72.55,
       "status": "CLOSED",
-      "sessions_held": 563
+      "sessions_held": 564
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -394,16 +394,16 @@
       "weighted_entry": 82.24,
       "risk_per_share": 3.15,
       "target_2r": 88.54,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 1.26,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-01",
       "exit_date": "2024-07-02",
       "exit_price": 80.84,
       "status": "CLOSED",
-      "sessions_held": 615
+      "sessions_held": 616
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -431,16 +431,16 @@
       "weighted_entry": 82.75,
       "risk_per_share": 2.31,
       "target_2r": 87.37,
-      "latest_close": 83.27,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.63,
+      "latest_close": 83.49,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 0.9,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-19",
       "exit_price": 80.18,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     }
   ]
 }

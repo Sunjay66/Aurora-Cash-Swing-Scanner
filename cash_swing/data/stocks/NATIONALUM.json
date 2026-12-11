@@ -1,14 +1,8 @@
 {
   "symbol": "NATIONALUM",
   "company": "National Aluminium Co. Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 18.48,
-      "plus_di14": 17.05,
-      "minus_di14": 27.28
-    },
     {
       "date": "2026-12-07",
       "adx14": 18.35,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 15.92,
-      "plus_di14": 20.04,
-      "minus_di14": 22.91
+      "adx14": 16.25,
+      "plus_di14": 19.6,
+      "minus_di14": 24.59
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 16.46,
+      "plus_di14": 18.78,
+      "minus_di14": 27.68
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 326.35,
       "risk_per_share": 14.26,
       "target_2r": 354.86,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.54,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -7.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 316.15,
       "status": "CLOSED",
-      "sessions_held": 21
+      "sessions_held": 22
     },
     {
       "symbol": "NATIONALUM",
@@ -98,16 +98,16 @@
       "weighted_entry": 396.23,
       "risk_per_share": 12.58,
       "target_2r": 421.4,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.03,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-14",
       "exit_date": "2026-08-17",
       "exit_price": 371.82,
       "status": "CLOSED",
-      "sessions_held": 87
+      "sessions_held": 88
     },
     {
       "symbol": "NATIONALUM",
@@ -135,16 +135,16 @@
       "weighted_entry": 410.34,
       "risk_per_share": 14.96,
       "target_2r": 440.25,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -25.67,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -26.62,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-29",
       "exit_price": 416.19,
       "status": "CLOSED",
-      "sessions_held": 134
+      "sessions_held": 135
     },
     {
       "symbol": "NATIONALUM",
@@ -172,16 +172,16 @@
       "weighted_entry": 399.97,
       "risk_per_share": 22.77,
       "target_2r": 445.5,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.74,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-29",
       "exit_date": "2026-04-30",
       "exit_price": 421.96,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 173
     },
     {
       "symbol": "NATIONALUM",
@@ -209,16 +209,16 @@
       "weighted_entry": 394.61,
       "risk_per_share": 14.87,
       "target_2r": 424.35,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -22.71,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -23.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-16",
       "exit_date": "2026-03-17",
       "exit_price": 368.11,
       "status": "CLOSED",
-      "sessions_held": 189
+      "sessions_held": 190
     },
     {
       "symbol": "NATIONALUM",
@@ -246,16 +246,16 @@
       "weighted_entry": 315.04,
       "risk_per_share": 5.35,
       "target_2r": 325.75,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.19,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 198.13,
       "status": "CLOSED",
-      "sessions_held": 314
+      "sessions_held": 315
     },
     {
       "symbol": "NATIONALUM",
@@ -283,16 +283,16 @@
       "weighted_entry": 308.79,
       "risk_per_share": 4.98,
       "target_2r": 318.76,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.23,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-22",
       "exit_date": "2025-08-25",
       "exit_price": 178.77,
       "status": "CLOSED",
-      "sessions_held": 322
+      "sessions_held": 323
     },
     {
       "symbol": "NATIONALUM",
@@ -320,16 +320,16 @@
       "weighted_entry": 169.66,
       "risk_per_share": 7.54,
       "target_2r": 184.74,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 79.77,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 77.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-30",
       "exit_date": "2025-06-02",
       "exit_price": 168.51,
       "status": "CLOSED",
-      "sessions_held": 391
+      "sessions_held": 392
     },
     {
       "symbol": "NATIONALUM",
@@ -357,16 +357,16 @@
       "weighted_entry": 173.73,
       "risk_per_share": 9.78,
       "target_2r": 193.29,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 75.56,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 73.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-13",
       "exit_date": "2025-03-17",
       "exit_price": 177.36,
       "status": "CLOSED",
-      "sessions_held": 431
+      "sessions_held": 432
     },
     {
       "symbol": "NATIONALUM",
@@ -394,16 +394,16 @@
       "weighted_entry": 175.49,
       "risk_per_share": 5.77,
       "target_2r": 187.03,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 73.8,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 71.58,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-18",
       "exit_price": 164.47,
       "status": "CLOSED",
-      "sessions_held": 553
+      "sessions_held": 554
     },
     {
       "symbol": "NATIONALUM",
@@ -431,16 +431,16 @@
       "weighted_entry": 173.93,
       "risk_per_share": 6.82,
       "target_2r": 187.56,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 75.36,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 73.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-02",
       "exit_date": "2024-09-03",
       "exit_price": 160.24,
       "status": "CLOSED",
-      "sessions_held": 565
+      "sessions_held": 566
     },
     {
       "symbol": "NATIONALUM",
@@ -468,16 +468,16 @@
       "weighted_entry": 176.12,
       "risk_per_share": 13.38,
       "target_2r": 202.87,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 73.18,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 70.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 165.94,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "NATIONALUM",
@@ -505,16 +505,16 @@
       "weighted_entry": 175.65,
       "risk_per_share": 8.24,
       "target_2r": 192.14,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 73.64,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 71.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-28",
       "exit_date": "2024-05-29",
       "exit_price": 172.22,
       "status": "CLOSED",
-      "sessions_held": 638
+      "sessions_held": 639
     },
     {
       "symbol": "NATIONALUM",
@@ -542,16 +542,16 @@
       "weighted_entry": 169.37,
       "risk_per_share": 9.09,
       "target_2r": 187.54,
-      "latest_close": 305.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 80.08,
+      "latest_close": 301.1,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 77.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-30",
       "exit_date": "2024-05-02",
       "exit_price": 165.76,
       "status": "CLOSED",
-      "sessions_held": 666
+      "sessions_held": 667
     }
   ]
 }

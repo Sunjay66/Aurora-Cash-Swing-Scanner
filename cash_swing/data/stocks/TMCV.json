@@ -1,14 +1,8 @@
 {
   "symbol": "TMCV",
   "company": "Tata Motors Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 19.68,
-      "plus_di14": 24.28,
-      "minus_di14": 20.4
-    },
     {
       "date": "2026-12-07",
       "adx14": 18.9,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 16.79,
-      "plus_di14": 21.41,
-      "minus_di14": 17.62
+      "adx14": 16.22,
+      "plus_di14": 19.5,
+      "minus_di14": 20.21
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 15.19,
+      "plus_di14": 19.5,
+      "minus_di14": 20.21
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 445.0,
       "risk_per_share": 20.06,
       "target_2r": 485.12,
-      "latest_close": 422.9,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.97,
+      "latest_close": 416.6,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.38,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-16",
       "exit_price": 424.94,
       "status": "CLOSED",
-      "sessions_held": 21
+      "sessions_held": 22
     },
     {
       "symbol": "TMCV",
@@ -98,16 +98,16 @@
       "weighted_entry": 443.74,
       "risk_per_share": 14.09,
       "target_2r": 471.92,
-      "latest_close": 422.9,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.7,
+      "latest_close": 416.6,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-27",
       "exit_date": "2026-08-28",
       "exit_price": 474.75,
       "status": "CLOSED",
-      "sessions_held": 89
+      "sessions_held": 90
     },
     {
       "symbol": "TMCV",
@@ -135,16 +135,16 @@
       "weighted_entry": 420.7,
       "risk_per_share": 19.19,
       "target_2r": 459.07,
-      "latest_close": 422.9,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.52,
+      "latest_close": 416.6,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 417.2,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "TMCV",
@@ -172,16 +172,16 @@
       "weighted_entry": 427.93,
       "risk_per_share": 27.59,
       "target_2r": 483.1,
-      "latest_close": 422.9,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.17,
+      "latest_close": 416.6,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 427.18,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "PREMIERENE",
   "company": "Premier Energies Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 21.1,
-      "plus_di14": 14.38,
-      "minus_di14": 22.49
-    },
     {
       "date": "2026-12-07",
       "adx14": 21.49,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 17.43,
-      "plus_di14": 18.99,
-      "minus_di14": 19.28
+      "adx14": 17.62,
+      "plus_di14": 18.64,
+      "minus_di14": 19.93
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 16.62,
+      "plus_di14": 18.29,
+      "minus_di14": 19.67
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 895.9,
       "risk_per_share": 35.87,
       "target_2r": 967.64,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.29,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.6,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-16",
       "exit_price": 860.03,
       "status": "CLOSED",
-      "sessions_held": 18
+      "sessions_held": 19
     },
     {
       "symbol": "PREMIERENE",
@@ -98,16 +98,16 @@
       "weighted_entry": 1098.38,
       "risk_per_share": 41.15,
       "target_2r": 1180.67,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.56,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -23.82,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-20",
       "exit_price": 1057.23,
       "status": "CLOSED",
-      "sessions_held": 105
+      "sessions_held": 106
     },
     {
       "symbol": "PREMIERENE",
@@ -135,16 +135,16 @@
       "weighted_entry": 861.55,
       "risk_per_share": 41.07,
       "target_2r": 943.68,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.55,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-07",
       "exit_date": "2026-05-08",
       "exit_price": 1019.42,
       "status": "CLOSED",
-      "sessions_held": 183
+      "sessions_held": 184
     },
     {
       "symbol": "PREMIERENE",
@@ -172,16 +172,16 @@
       "weighted_entry": 857.56,
       "risk_per_share": 30.44,
       "target_2r": 918.44,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.1,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.43,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-25",
       "exit_price": 698.44,
       "status": "CLOSED",
-      "sessions_held": 195
+      "sessions_held": 196
     },
     {
       "symbol": "PREMIERENE",
@@ -209,16 +209,16 @@
       "weighted_entry": 866.89,
       "risk_per_share": 42.98,
       "target_2r": 952.86,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.15,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-11",
       "exit_date": "2026-02-12",
       "exit_price": 779.39,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "PREMIERENE",
@@ -246,16 +246,16 @@
       "weighted_entry": 927.35,
       "risk_per_share": 33.47,
       "target_2r": 994.28,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.47,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.77,
       "target_2r_touched": true,
       "hard_stop_date": "2025-10-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-20",
       "exit_price": 1026.16,
       "status": "CLOSED",
-      "sessions_held": 285
+      "sessions_held": 286
     },
     {
       "symbol": "PREMIERENE",
@@ -283,16 +283,16 @@
       "weighted_entry": 1084.03,
       "risk_per_share": 41.66,
       "target_2r": 1167.35,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -22.55,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -22.81,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 1028.94,
       "status": "CLOSED",
-      "sessions_held": 307
+      "sessions_held": 308
     },
     {
       "symbol": "PREMIERENE",
@@ -320,16 +320,16 @@
       "weighted_entry": 1081.46,
       "risk_per_share": 46.93,
       "target_2r": 1175.32,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -22.37,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -22.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-07",
       "exit_date": "2025-07-08",
       "exit_price": 1039.97,
       "status": "CLOSED",
-      "sessions_held": 358
+      "sessions_held": 359
     },
     {
       "symbol": "PREMIERENE",
@@ -357,16 +357,16 @@
       "weighted_entry": 1012.12,
       "risk_per_share": 53.21,
       "target_2r": 1118.55,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -17.05,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -17.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-30",
       "exit_date": "2025-05-02",
       "exit_price": 975.71,
       "status": "CLOSED",
-      "sessions_held": 408
+      "sessions_held": 409
     },
     {
       "symbol": "PREMIERENE",
@@ -394,16 +394,16 @@
       "weighted_entry": 1038.41,
       "risk_per_share": 102.27,
       "target_2r": 1242.94,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -19.15,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -19.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-22",
       "exit_date": "2024-11-25",
       "exit_price": 1084.24,
       "status": "CLOSED",
-      "sessions_held": 509
+      "sessions_held": 510
     },
     {
       "symbol": "PREMIERENE",
@@ -431,16 +431,16 @@
       "weighted_entry": 1067.88,
       "risk_per_share": 76.88,
       "target_2r": 1221.64,
-      "latest_close": 839.55,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -21.38,
+      "latest_close": 836.75,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.64,
       "target_2r_touched": true,
       "hard_stop_date": "2024-11-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-07",
       "exit_price": 1120.08,
       "status": "CLOSED",
-      "sessions_held": 518
+      "sessions_held": 519
     }
   ]
 }

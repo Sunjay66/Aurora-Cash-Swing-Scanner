@@ -1,14 +1,8 @@
 {
   "symbol": "CUMMINSIND",
   "company": "Cummins India Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 17.32,
-      "plus_di14": 28.39,
-      "minus_di14": 22.93
-    },
     {
       "date": "2026-12-07",
       "adx14": 16.84,
@@ -30,48 +24,17 @@
     {
       "date": "2026-12-10",
       "adx14": 16.58,
-      "plus_di14": 28.45,
-      "minus_di14": 19.27
+      "plus_di14": 27.33,
+      "minus_di14": 18.51
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 16.18,
+      "plus_di14": 26.39,
+      "minus_di14": 21.19
     }
   ],
   "setups": [
-    {
-      "symbol": "CUMMINSIND",
-      "company": "Cummins India Ltd.",
-      "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.58, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.20, showing improving trend strength. +DI (28.45) is above -DI (19.27), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.09x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 16.58,
-      "plus_di14_signal": 28.45,
-      "minus_di14_signal": 19.27,
-      "adx_rising": false,
-      "relative_volume": 0.09,
-      "breakout_5d": false,
-      "di_crossover_up": false,
-      "di_crossover_down": false,
-      "signal_date": "2026-12-10",
-      "entry_date": "NEXT SESSION (PENDING)",
-      "entry_price": 4313.4,
-      "atr14": 97.46,
-      "initial_stop": 4191.58,
-      "stage2_signal_date": null,
-      "stage2_entry_date": null,
-      "stage2_entry_price": null,
-      "quantity_stage1": 11,
-      "quantity_stage2": 0,
-      "weighted_entry": 4313.4,
-      "risk_per_share": 121.82,
-      "target_2r": 4557.04,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.0,
-      "target_2r_touched": false,
-      "hard_stop_date": null,
-      "ema9_exit_signal_date": null,
-      "exit_date": null,
-      "exit_price": null,
-      "status": "OPEN",
-      "sessions_held": 0
-    },
     {
       "symbol": "CUMMINSIND",
       "company": "Cummins India Ltd.",
@@ -98,16 +61,16 @@
       "weighted_entry": 5571.0,
       "risk_per_share": 157.31,
       "target_2r": 5885.61,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -22.57,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -24.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-28",
       "exit_price": 5413.69,
       "status": "CLOSED",
-      "sessions_held": 95
+      "sessions_held": 96
     },
     {
       "symbol": "CUMMINSIND",
@@ -135,16 +98,16 @@
       "weighted_entry": 4653.4,
       "risk_per_share": 210.09,
       "target_2r": 5073.58,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -7.31,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.14,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 5221.69,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "CUMMINSIND",
@@ -172,16 +135,16 @@
       "weighted_entry": 4691.69,
       "risk_per_share": 228.83,
       "target_2r": 5149.34,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -8.06,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-27",
       "exit_date": "2026-03-30",
       "exit_price": 4513.56,
       "status": "CLOSED",
-      "sessions_held": 174
+      "sessions_held": 175
     },
     {
       "symbol": "CUMMINSIND",
@@ -209,16 +172,16 @@
       "weighted_entry": 4327.46,
       "risk_per_share": 175.06,
       "target_2r": 4677.58,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -0.32,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -2.3,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 4590.92,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "CUMMINSIND",
@@ -246,16 +209,16 @@
       "weighted_entry": 4368.23,
       "risk_per_share": 121.42,
       "target_2r": 4611.06,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.26,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.21,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-05",
       "exit_price": 4309.51,
       "status": "CLOSED",
-      "sessions_held": 230
+      "sessions_held": 231
     },
     {
       "symbol": "CUMMINSIND",
@@ -283,16 +246,16 @@
       "weighted_entry": 4251.63,
       "risk_per_share": 98.05,
       "target_2r": 4447.73,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 1.45,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-14",
       "exit_date": "2025-11-17",
       "exit_price": 4235.35,
       "status": "CLOSED",
-      "sessions_held": 281
+      "sessions_held": 282
     },
     {
       "symbol": "CUMMINSIND",
@@ -320,16 +283,16 @@
       "weighted_entry": 2933.74,
       "risk_per_share": 116.25,
       "target_2r": 3166.24,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 47.03,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 44.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-23",
       "exit_date": "2025-05-26",
       "exit_price": 2896.03,
       "status": "CLOSED",
-      "sessions_held": 389
+      "sessions_held": 390
     },
     {
       "symbol": "CUMMINSIND",
@@ -357,16 +320,16 @@
       "weighted_entry": 2881.02,
       "risk_per_share": 106.27,
       "target_2r": 3093.56,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 49.72,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 46.75,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-06",
       "exit_price": 2651.85,
       "status": "CLOSED",
-      "sessions_held": 398
+      "sessions_held": 399
     },
     {
       "symbol": "CUMMINSIND",
@@ -394,16 +357,16 @@
       "weighted_entry": 2902.68,
       "risk_per_share": 140.89,
       "target_2r": 3184.46,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 48.6,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 45.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-29",
       "exit_date": "2025-04-30",
       "exit_price": 2836.27,
       "status": "CLOSED",
-      "sessions_held": 402
+      "sessions_held": 403
     },
     {
       "symbol": "CUMMINSIND",
@@ -431,16 +394,16 @@
       "weighted_entry": 2918.5,
       "risk_per_share": 136.06,
       "target_2r": 3190.63,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 47.79,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 44.87,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 2764.76,
       "status": "CLOSED",
-      "sessions_held": 405
+      "sessions_held": 406
     },
     {
       "symbol": "CUMMINSIND",
@@ -468,16 +431,16 @@
       "weighted_entry": 2907.77,
       "risk_per_share": 111.79,
       "target_2r": 3131.35,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 48.34,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 45.4,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-12",
       "exit_price": 2746.1,
       "status": "CLOSED",
-      "sessions_held": 435
+      "sessions_held": 436
     },
     {
       "symbol": "CUMMINSIND",
@@ -505,16 +468,16 @@
       "weighted_entry": 3029.41,
       "risk_per_share": 115.66,
       "target_2r": 3260.72,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 42.38,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 39.56,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 3440.13,
       "status": "CLOSED",
-      "sessions_held": 496
+      "sessions_held": 497
     },
     {
       "symbol": "CUMMINSIND",
@@ -542,16 +505,16 @@
       "weighted_entry": 3044.67,
       "risk_per_share": 127.55,
       "target_2r": 3299.77,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 41.67,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 38.86,
       "target_2r_touched": false,
       "hard_stop_date": "2024-12-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-05",
       "exit_price": 3355.29,
       "status": "CLOSED",
-      "sessions_held": 499
+      "sessions_held": 500
     },
     {
       "symbol": "CUMMINSIND",
@@ -568,7 +531,7 @@
       "di_crossover_down": false,
       "signal_date": "2024-09-11",
       "entry_date": "2024-09-12",
-      "entry_price": 3717.04,
+      "entry_price": 3717.03,
       "atr14": 80.78,
       "initial_stop": 3616.06,
       "stage2_signal_date": "2025-05-22",
@@ -579,16 +542,16 @@
       "weighted_entry": 3085.4,
       "risk_per_share": 100.98,
       "target_2r": 3287.36,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 39.8,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 37.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 3692.74,
       "status": "CLOSED",
-      "sessions_held": 556
+      "sessions_held": 557
     },
     {
       "symbol": "CUMMINSIND",
@@ -616,16 +579,16 @@
       "weighted_entry": 3109.59,
       "risk_per_share": 167.03,
       "target_2r": 3443.66,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 38.71,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 35.96,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-27",
       "exit_date": "2024-08-28",
       "exit_price": 3673.31,
       "status": "CLOSED",
-      "sessions_held": 572
+      "sessions_held": 573
     },
     {
       "symbol": "CUMMINSIND",
@@ -653,16 +616,16 @@
       "weighted_entry": 3069.25,
       "risk_per_share": 223.92,
       "target_2r": 3517.09,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 40.54,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 37.75,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-10",
       "exit_date": "2024-06-11",
       "exit_price": 3426.12,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "CUMMINSIND",
@@ -690,16 +653,16 @@
       "weighted_entry": 1950.79,
       "risk_per_share": 63.8,
       "target_2r": 2078.39,
-      "latest_close": 4313.4,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 121.11,
+      "latest_close": 4227.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 116.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-16",
       "exit_date": "2024-01-17",
       "exit_price": 1920.07,
       "status": "CLOSED",
-      "sessions_held": 722
+      "sessions_held": 723
     }
   ]
 }

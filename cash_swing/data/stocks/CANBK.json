@@ -1,14 +1,8 @@
 {
   "symbol": "CANBK",
   "company": "Canara Bank",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 32.99,
-      "plus_di14": 21.03,
-      "minus_di14": 18.48
-    },
     {
       "date": "2026-12-07",
       "adx14": 31.89,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 31.56,
-      "plus_di14": 26.8,
-      "minus_di14": 13.68
+      "adx14": 31.76,
+      "plus_di14": 28.07,
+      "minus_di14": 13.44
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 31.91,
+      "plus_di14": 27.79,
+      "minus_di14": 13.75
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 129.41,
       "risk_per_share": 3.87,
       "target_2r": 137.14,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 5.27,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 4.94,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-26",
       "exit_date": "2026-11-27",
       "exit_price": 131.5,
       "status": "CLOSED",
-      "sessions_held": 22
+      "sessions_held": 23
     },
     {
       "symbol": "CANBK",
@@ -98,16 +98,16 @@
       "weighted_entry": 131.09,
       "risk_per_share": 3.37,
       "target_2r": 137.82,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.91,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 3.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-18",
       "exit_date": "2026-08-19",
       "exit_price": 129.1,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 87
     },
     {
       "symbol": "CANBK",
@@ -135,16 +135,16 @@
       "weighted_entry": 131.48,
       "risk_per_share": 4.37,
       "target_2r": 140.22,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.61,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 3.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-08",
       "exit_date": "2026-06-09",
       "exit_price": 127.2,
       "status": "CLOSED",
-      "sessions_held": 128
+      "sessions_held": 129
     },
     {
       "symbol": "CANBK",
@@ -172,16 +172,16 @@
       "weighted_entry": 133.15,
       "risk_per_share": 6.76,
       "target_2r": 146.67,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 2.3,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 136.82,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "CANBK",
@@ -209,16 +209,16 @@
       "weighted_entry": 135.93,
       "risk_per_share": 5.05,
       "target_2r": 146.04,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 0.21,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-02",
       "exit_date": "2026-03-04",
       "exit_price": 145.21,
       "status": "CLOSED",
-      "sessions_held": 196
+      "sessions_held": 197
     },
     {
       "symbol": "CANBK",
@@ -246,16 +246,16 @@
       "weighted_entry": 125.35,
       "risk_per_share": 2.73,
       "target_2r": 130.8,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.68,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 114.79,
       "status": "CLOSED",
-      "sessions_held": 307
+      "sessions_held": 308
     },
     {
       "symbol": "CANBK",
@@ -283,16 +283,16 @@
       "weighted_entry": 109.23,
       "risk_per_share": 2.38,
       "target_2r": 114.0,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.71,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 24.32,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-22",
       "exit_price": 106.72,
       "status": "CLOSED",
-      "sessions_held": 322
+      "sessions_held": 323
     },
     {
       "symbol": "CANBK",
@@ -320,16 +320,16 @@
       "weighted_entry": 91.6,
       "risk_per_share": 2.66,
       "target_2r": 96.92,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 48.72,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 48.26,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 83.51,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 424
     },
     {
       "symbol": "CANBK",
@@ -357,16 +357,16 @@
       "weighted_entry": 101.2,
       "risk_per_share": 3.78,
       "target_2r": 108.75,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 34.61,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 34.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 99.53,
       "status": "CLOSED",
-      "sessions_held": 500
+      "sessions_held": 501
     },
     {
       "symbol": "CANBK",
@@ -394,16 +394,16 @@
       "weighted_entry": 100.99,
       "risk_per_share": 4.26,
       "target_2r": 109.51,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 34.89,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 34.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-12",
       "exit_date": "2024-11-13",
       "exit_price": 94.39,
       "status": "CLOSED",
-      "sessions_held": 516
+      "sessions_held": 517
     },
     {
       "symbol": "CANBK",
@@ -431,16 +431,16 @@
       "weighted_entry": 102.34,
       "risk_per_share": 3.06,
       "target_2r": 108.46,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 33.11,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 32.7,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-03",
       "exit_price": 100.41,
       "status": "CLOSED",
-      "sessions_held": 545
+      "sessions_held": 546
     },
     {
       "symbol": "CANBK",
@@ -468,16 +468,16 @@
       "weighted_entry": 102.87,
       "risk_per_share": 2.5,
       "target_2r": 107.87,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 32.42,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 32.01,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-04",
       "exit_price": 100.98,
       "status": "CLOSED",
-      "sessions_held": 563
+      "sessions_held": 564
     },
     {
       "symbol": "CANBK",
@@ -505,16 +505,16 @@
       "weighted_entry": 103.64,
       "risk_per_share": 7.18,
       "target_2r": 118.0,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 31.43,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 31.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-21",
       "exit_date": "2024-06-24",
       "exit_price": 110.28,
       "status": "CLOSED",
-      "sessions_held": 622
+      "sessions_held": 623
     },
     {
       "symbol": "CANBK",
@@ -542,23 +542,23 @@
       "weighted_entry": 105.2,
       "risk_per_share": 4.72,
       "target_2r": 114.63,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 29.49,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 29.09,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 111.57,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "CANBK",
       "company": "Canara Bank",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 25.25, above 25, indicating an established trend. ADX is falling versus the previous session by 1.87, showing weakening trend strength. +DI (22.93) is below -DI (23.38); bullish directional confirmation is absent. Relative volume is only 0.58x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 25.25,
+      "assessment_reason": "ADX(14) is 25.28, above 25, indicating an established trend. ADX is falling versus the previous session by 1.87, showing weakening trend strength. +DI (22.93) is below -DI (23.38); bullish directional confirmation is absent. Relative volume is only 0.58x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 25.28,
       "plus_di14_signal": 22.93,
       "minus_di14_signal": 23.38,
       "adx_rising": false,
@@ -579,16 +579,16 @@
       "weighted_entry": 102.48,
       "risk_per_share": 4.24,
       "target_2r": 110.96,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 32.92,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 32.51,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 107.0,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "CANBK",
@@ -616,16 +616,16 @@
       "weighted_entry": 84.02,
       "risk_per_share": 2.79,
       "target_2r": 89.61,
-      "latest_close": 136.22,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 62.13,
+      "latest_close": 135.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 61.63,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-10",
       "exit_price": 81.33,
       "status": "CLOSED",
-      "sessions_held": 724
+      "sessions_held": 725
     }
   ]
 }

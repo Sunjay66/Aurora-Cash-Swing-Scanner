@@ -1,14 +1,8 @@
 {
   "symbol": "TATASTEEL",
   "company": "Tata Steel Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 29.25,
-      "plus_di14": 14.66,
-      "minus_di14": 34.25
-    },
     {
       "date": "2026-12-07",
       "adx14": 29.7,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 28.34,
-      "plus_di14": 18.63,
-      "minus_di14": 31.26
+      "adx14": 28.51,
+      "plus_di14": 18.34,
+      "minus_di14": 32.33
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 28.59,
+      "plus_di14": 17.82,
+      "minus_di14": 32.88
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 180.9,
       "risk_per_share": 5.71,
       "target_2r": 192.33,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -10.05,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -10.36,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 181.0,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "TATASTEEL",
@@ -98,16 +98,16 @@
       "weighted_entry": 188.21,
       "risk_per_share": 6.17,
       "target_2r": 200.55,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.54,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -13.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-28",
       "exit_date": "2026-09-29",
       "exit_price": 184.78,
       "status": "CLOSED",
-      "sessions_held": 52
+      "sessions_held": 53
     },
     {
       "symbol": "TATASTEEL",
@@ -135,16 +135,16 @@
       "weighted_entry": 184.0,
       "risk_per_share": 6.05,
       "target_2r": 196.11,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.57,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-11",
       "exit_date": "2026-09-15",
       "exit_price": 186.1,
       "status": "CLOSED",
-      "sessions_held": 60
+      "sessions_held": 61
     },
     {
       "symbol": "TATASTEEL",
@@ -172,16 +172,16 @@
       "weighted_entry": 193.45,
       "risk_per_share": 4.35,
       "target_2r": 202.15,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.89,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.17,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-06",
       "exit_price": 189.1,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 87
     },
     {
       "symbol": "TATASTEEL",
@@ -209,16 +209,16 @@
       "weighted_entry": 211.33,
       "risk_per_share": 6.34,
       "target_2r": 224.01,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -23.0,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -23.27,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-29",
       "exit_price": 204.99,
       "status": "CLOSED",
-      "sessions_held": 134
+      "sessions_held": 135
     },
     {
       "symbol": "TATASTEEL",
@@ -246,16 +246,16 @@
       "weighted_entry": 200.38,
       "risk_per_share": 8.27,
       "target_2r": 216.91,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -18.79,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -19.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 208.26,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "TATASTEEL",
@@ -283,16 +283,16 @@
       "weighted_entry": 174.6,
       "risk_per_share": 3.86,
       "target_2r": 182.31,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.8,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -7.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-26",
       "exit_date": "2025-12-29",
       "exit_price": 166.08,
       "status": "CLOSED",
-      "sessions_held": 237
+      "sessions_held": 238
     },
     {
       "symbol": "TATASTEEL",
@@ -320,16 +320,16 @@
       "weighted_entry": 173.97,
       "risk_per_share": 4.51,
       "target_2r": 182.99,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.47,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 164.21,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 314
     },
     {
       "symbol": "TATASTEEL",
@@ -357,16 +357,16 @@
       "weighted_entry": 171.8,
       "risk_per_share": 4.34,
       "target_2r": 180.48,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -5.28,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -5.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-22",
       "exit_date": "2025-08-25",
       "exit_price": 155.98,
       "status": "CLOSED",
-      "sessions_held": 321
+      "sessions_held": 322
     },
     {
       "symbol": "TATASTEEL",
@@ -394,16 +394,16 @@
       "weighted_entry": 170.5,
       "risk_per_share": 3.61,
       "target_2r": 177.72,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.56,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-09",
       "exit_date": "2025-07-10",
       "exit_price": 156.77,
       "status": "CLOSED",
-      "sessions_held": 361
+      "sessions_held": 362
     },
     {
       "symbol": "TATASTEEL",
@@ -431,16 +431,16 @@
       "weighted_entry": 144.06,
       "risk_per_share": 4.34,
       "target_2r": 152.73,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 12.96,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 12.57,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-09",
       "exit_price": 134.99,
       "status": "CLOSED",
-      "sessions_held": 396
+      "sessions_held": 397
     },
     {
       "symbol": "TATASTEEL",
@@ -468,16 +468,16 @@
       "weighted_entry": 137.41,
       "risk_per_share": 4.39,
       "target_2r": 146.2,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 18.42,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 18.01,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-11",
       "exit_price": 124.38,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "TATASTEEL",
@@ -505,16 +505,16 @@
       "weighted_entry": 140.9,
       "risk_per_share": 3.64,
       "target_2r": 148.18,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 15.48,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-16",
       "exit_date": "2024-12-17",
       "exit_price": 141.5,
       "status": "CLOSED",
-      "sessions_held": 497
+      "sessions_held": 498
     },
     {
       "symbol": "TATASTEEL",
@@ -542,16 +542,16 @@
       "weighted_entry": 157.49,
       "risk_per_share": 4.03,
       "target_2r": 165.54,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.32,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.97,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-08",
       "exit_price": 150.61,
       "status": "CLOSED",
-      "sessions_held": 547
+      "sessions_held": 548
     },
     {
       "symbol": "TATASTEEL",
@@ -579,16 +579,16 @@
       "weighted_entry": 149.57,
       "risk_per_share": 4.13,
       "target_2r": 157.84,
-      "latest_close": 162.72,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.79,
+      "latest_close": 162.16,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.41,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-12",
       "exit_date": "2024-02-13",
       "exit_price": 129.29,
       "status": "CLOSED",
-      "sessions_held": 706
+      "sessions_held": 707
     }
   ]
 }

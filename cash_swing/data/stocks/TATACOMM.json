@@ -1,14 +1,8 @@
 {
   "symbol": "TATACOMM",
   "company": "Tata Communications Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 18.58,
-      "plus_di14": 24.23,
-      "minus_di14": 13.92
-    },
     {
       "date": "2026-12-07",
       "adx14": 19.18,
@@ -32,6 +26,12 @@
       "adx14": 20.56,
       "plus_di14": 22.21,
       "minus_di14": 14.93
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 20.49,
+      "plus_di14": 22.07,
+      "minus_di14": 14.84
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1752.1,
       "risk_per_share": 64.95,
       "target_2r": 1881.99,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.14,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-10",
-      "exit_date": null,
-      "exit_price": null,
+      "exit_date": "2026-12-11",
+      "exit_price": 1734.9,
       "status": "CLOSED",
-      "sessions_held": 4
+      "sessions_held": 5
     },
     {
       "symbol": "TATACOMM",
@@ -98,16 +98,16 @@
       "weighted_entry": 1768.63,
       "risk_per_share": 90.09,
       "target_2r": 1948.81,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.06,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -1.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-05",
       "exit_date": "2026-11-06",
       "exit_price": 1707.0,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "TATACOMM",
@@ -135,16 +135,16 @@
       "weighted_entry": 1758.04,
       "risk_per_share": 77.25,
       "target_2r": 1912.54,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.47,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -1.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-21",
       "exit_date": "2026-10-22",
       "exit_price": 1691.7,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 37
     },
     {
       "symbol": "TATACOMM",
@@ -172,16 +172,16 @@
       "weighted_entry": 1767.68,
       "risk_per_share": 54.7,
       "target_2r": 1877.07,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -2.01,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -1.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-21",
       "exit_date": "2026-09-22",
       "exit_price": 1733.0,
       "status": "CLOSED",
-      "sessions_held": 62
+      "sessions_held": 63
     },
     {
       "symbol": "TATACOMM",
@@ -209,16 +209,16 @@
       "weighted_entry": 1563.45,
       "risk_per_share": 75.47,
       "target_2r": 1714.4,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 10.79,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 11.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 1506.9,
       "status": "CLOSED",
-      "sessions_held": 164
+      "sessions_held": 165
     },
     {
       "symbol": "TATACOMM",
@@ -246,16 +246,16 @@
       "weighted_entry": 1596.73,
       "risk_per_share": 65.12,
       "target_2r": 1726.97,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.48,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.9,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-24",
       "exit_price": 1585.47,
       "status": "CLOSED",
-      "sessions_held": 198
+      "sessions_held": 199
     },
     {
       "symbol": "TATACOMM",
@@ -283,16 +283,16 @@
       "weighted_entry": 1677.3,
       "risk_per_share": 56.76,
       "target_2r": 1790.82,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.27,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 3.67,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-23",
       "exit_date": "2025-10-24",
       "exit_price": 1848.19,
       "status": "CLOSED",
-      "sessions_held": 291
+      "sessions_held": 292
     },
     {
       "symbol": "TATACOMM",
@@ -320,16 +320,16 @@
       "weighted_entry": 1690.79,
       "risk_per_share": 46.9,
       "target_2r": 1784.59,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 2.45,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.84,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 1657.6,
       "status": "CLOSED",
-      "sessions_held": 304
+      "sessions_held": 305
     },
     {
       "symbol": "TATACOMM",
@@ -357,16 +357,16 @@
       "weighted_entry": 1657.83,
       "risk_per_share": 57.52,
       "target_2r": 1772.87,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 4.49,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 4.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-03",
       "exit_date": "2025-06-04",
       "exit_price": 1623.97,
       "status": "CLOSED",
-      "sessions_held": 390
+      "sessions_held": 391
     },
     {
       "symbol": "TATACOMM",
@@ -394,16 +394,16 @@
       "weighted_entry": 1576.56,
       "risk_per_share": 54.71,
       "target_2r": 1685.99,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.87,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 10.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 1530.38,
       "status": "CLOSED",
-      "sessions_held": 427
+      "sessions_held": 428
     },
     {
       "symbol": "TATACOMM",
@@ -431,16 +431,16 @@
       "weighted_entry": 1646.55,
       "risk_per_share": 48.59,
       "target_2r": 1743.73,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 5.2,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 5.6,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-10",
       "exit_date": "2024-12-11",
       "exit_price": 1737.92,
       "status": "CLOSED",
-      "sessions_held": 498
+      "sessions_held": 499
     },
     {
       "symbol": "TATACOMM",
@@ -468,16 +468,16 @@
       "weighted_entry": 1664.22,
       "risk_per_share": 57.32,
       "target_2r": 1778.86,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 4.08,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 4.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-06",
       "exit_date": "2024-09-09",
       "exit_price": 1878.62,
       "status": "CLOSED",
-      "sessions_held": 571
+      "sessions_held": 572
     },
     {
       "symbol": "TATACOMM",
@@ -505,16 +505,16 @@
       "weighted_entry": 1662.71,
       "risk_per_share": 63.49,
       "target_2r": 1789.69,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 4.18,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 4.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-05",
       "exit_date": "2024-08-06",
       "exit_price": 1835.95,
       "status": "CLOSED",
-      "sessions_held": 587
+      "sessions_held": 588
     },
     {
       "symbol": "TATACOMM",
@@ -542,16 +542,16 @@
       "weighted_entry": 1808.98,
       "risk_per_share": 64.45,
       "target_2r": 1937.87,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.24,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 1775.53,
       "status": "CLOSED",
-      "sessions_held": 620
+      "sessions_held": 621
     },
     {
       "symbol": "TATACOMM",
@@ -579,16 +579,16 @@
       "weighted_entry": 1802.04,
       "risk_per_share": 44.25,
       "target_2r": 1890.54,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.88,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.51,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-28",
       "exit_price": 1733.27,
       "status": "CLOSED",
-      "sessions_held": 632
+      "sessions_held": 633
     },
     {
       "symbol": "TATACOMM",
@@ -616,16 +616,16 @@
       "weighted_entry": 1677.24,
       "risk_per_share": 54.47,
       "target_2r": 1786.18,
-      "latest_close": 1732.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 3.28,
+      "latest_close": 1738.8,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 3.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-12",
       "exit_date": "2024-02-13",
       "exit_price": 1670.06,
       "status": "CLOSED",
-      "sessions_held": 699
+      "sessions_held": 700
     }
   ]
 }

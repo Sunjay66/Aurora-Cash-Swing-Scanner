@@ -1,14 +1,8 @@
 {
   "symbol": "INDUSINDBK",
   "company": "IndusInd Bank Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 39.24,
-      "plus_di14": 21.73,
-      "minus_di14": 18.65
-    },
     {
       "date": "2026-12-07",
       "adx14": 37.49,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 35.96,
-      "plus_di14": 29.21,
-      "minus_di14": 14.47
+      "adx14": 36.14,
+      "plus_di14": 30.42,
+      "minus_di14": 14.22
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 36.15,
+      "plus_di14": 30.1,
+      "minus_di14": 14.07
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 952.96,
       "risk_per_share": 34.33,
       "target_2r": 1021.61,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 2.33,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-30",
       "exit_date": "2026-12-01",
       "exit_price": 949.0,
       "status": "CLOSED",
-      "sessions_held": 22
+      "sessions_held": 23
     },
     {
       "symbol": "INDUSINDBK",
@@ -98,16 +98,16 @@
       "weighted_entry": 958.78,
       "risk_per_share": 31.06,
       "target_2r": 1020.9,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 1.71,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-22",
       "exit_date": "2026-06-23",
       "exit_price": 921.51,
       "status": "CLOSED",
-      "sessions_held": 123
+      "sessions_held": 124
     },
     {
       "symbol": "INDUSINDBK",
@@ -135,16 +135,16 @@
       "weighted_entry": 904.97,
       "risk_per_share": 38.57,
       "target_2r": 982.12,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 7.75,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 7.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 889.56,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     },
     {
       "symbol": "INDUSINDBK",
@@ -172,16 +172,16 @@
       "weighted_entry": 779.98,
       "risk_per_share": 21.55,
       "target_2r": 823.09,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 25.02,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 24.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-06",
       "exit_date": "2025-11-07",
       "exit_price": 780.89,
       "status": "CLOSED",
-      "sessions_held": 282
+      "sessions_held": 283
     },
     {
       "symbol": "INDUSINDBK",
@@ -209,16 +209,16 @@
       "weighted_entry": 784.01,
       "risk_per_share": 23.19,
       "target_2r": 830.39,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.38,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 23.71,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-15",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-15",
       "exit_price": 733.58,
       "status": "CLOSED",
-      "sessions_held": 287
+      "sessions_held": 288
     },
     {
       "symbol": "INDUSINDBK",
@@ -246,16 +246,16 @@
       "weighted_entry": 838.85,
       "risk_per_share": 37.38,
       "target_2r": 913.6,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 16.25,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-03",
       "exit_date": "2025-06-04",
       "exit_price": 806.49,
       "status": "CLOSED",
-      "sessions_held": 382
+      "sessions_held": 383
     },
     {
       "symbol": "INDUSINDBK",
@@ -283,16 +283,16 @@
       "weighted_entry": 831.4,
       "risk_per_share": 42.9,
       "target_2r": 917.2,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 17.29,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 16.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-08",
       "exit_date": "2025-05-09",
       "exit_price": 804.2,
       "status": "CLOSED",
-      "sessions_held": 407
+      "sessions_held": 408
     },
     {
       "symbol": "INDUSINDBK",
@@ -320,16 +320,16 @@
       "weighted_entry": 1019.08,
       "risk_per_share": 35.18,
       "target_2r": 1089.45,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.31,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-12",
       "exit_date": "2025-02-13",
       "exit_price": 1037.82,
       "status": "CLOSED",
-      "sessions_held": 457
+      "sessions_held": 458
     },
     {
       "symbol": "INDUSINDBK",
@@ -357,16 +357,16 @@
       "weighted_entry": 1453.35,
       "risk_per_share": 30.62,
       "target_2r": 1514.59,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -32.9,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -33.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-06",
       "exit_date": "2024-09-09",
       "exit_price": 1407.07,
       "status": "CLOSED",
-      "sessions_held": 566
+      "sessions_held": 567
     },
     {
       "symbol": "INDUSINDBK",
@@ -394,16 +394,16 @@
       "weighted_entry": 1507.72,
       "risk_per_share": 62.9,
       "target_2r": 1633.53,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -35.32,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -35.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 1475.95,
       "status": "CLOSED",
-      "sessions_held": 623
+      "sessions_held": 624
     },
     {
       "symbol": "INDUSINDBK",
@@ -431,16 +431,16 @@
       "weighted_entry": 1510.2,
       "risk_per_share": 39.93,
       "target_2r": 1590.06,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -35.43,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -35.78,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1451.03,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "INDUSINDBK",
@@ -468,16 +468,16 @@
       "weighted_entry": 1534.19,
       "risk_per_share": 43.26,
       "target_2r": 1620.71,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -36.44,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -36.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 1510.75,
       "status": "CLOSED",
-      "sessions_held": 668
+      "sessions_held": 669
     },
     {
       "symbol": "INDUSINDBK",
@@ -505,16 +505,16 @@
       "weighted_entry": 1536.08,
       "risk_per_share": 43.98,
       "target_2r": 1624.03,
-      "latest_close": 975.15,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -36.52,
+      "latest_close": 969.9,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -36.86,
       "target_2r_touched": false,
       "hard_stop_date": "2024-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-03-13",
       "exit_price": 1479.07,
       "status": "CLOSED",
-      "sessions_held": 682
+      "sessions_held": 683
     }
   ]
 }

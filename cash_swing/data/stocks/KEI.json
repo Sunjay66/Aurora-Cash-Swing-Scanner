@@ -1,14 +1,8 @@
 {
   "symbol": "KEI",
   "company": "KEI Industries Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 35.76,
-      "plus_di14": 13.09,
-      "minus_di14": 30.15
-    },
     {
       "date": "2026-12-07",
       "adx14": 36.21,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 29.92,
-      "plus_di14": 21.33,
-      "minus_di14": 23.72
+      "adx14": 30.34,
+      "plus_di14": 20.71,
+      "minus_di14": 25.93
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 29.3,
+      "plus_di14": 20.2,
+      "minus_di14": 27.76
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 5525.0,
       "risk_per_share": 188.12,
       "target_2r": 5901.23,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -30.72,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -32.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-21",
       "exit_date": "2026-08-24",
       "exit_price": 5549.0,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 87
     },
     {
       "symbol": "KEI",
@@ -98,16 +98,16 @@
       "weighted_entry": 4774.3,
       "risk_per_share": 231.94,
       "target_2r": 5238.17,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -19.82,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.43,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 4991.1,
       "status": "CLOSED",
-      "sessions_held": 164
+      "sessions_held": 165
     },
     {
       "symbol": "KEI",
@@ -135,16 +135,16 @@
       "weighted_entry": 4473.67,
       "risk_per_share": 225.5,
       "target_2r": 4924.67,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -14.44,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-09",
       "exit_date": "2026-03-10",
       "exit_price": 4854.5,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "KEI",
@@ -172,16 +172,16 @@
       "weighted_entry": 4447.65,
       "risk_per_share": 136.45,
       "target_2r": 4720.55,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.94,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 4399.19,
       "status": "CLOSED",
-      "sessions_held": 239
+      "sessions_held": 240
     },
     {
       "symbol": "KEI",
@@ -209,16 +209,16 @@
       "weighted_entry": 4395.29,
       "risk_per_share": 122.71,
       "target_2r": 4640.71,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -12.91,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-17",
       "exit_date": "2025-12-18",
       "exit_price": 4085.16,
       "status": "CLOSED",
-      "sessions_held": 242
+      "sessions_held": 243
     },
     {
       "symbol": "KEI",
@@ -246,16 +246,16 @@
       "weighted_entry": 4391.53,
       "risk_per_share": 90.67,
       "target_2r": 4572.87,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -12.84,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-21",
       "exit_date": "2025-11-24",
       "exit_price": 4075.57,
       "status": "CLOSED",
-      "sessions_held": 262
+      "sessions_held": 263
     },
     {
       "symbol": "KEI",
@@ -283,16 +283,16 @@
       "weighted_entry": 4344.68,
       "risk_per_share": 118.5,
       "target_2r": 4581.69,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.9,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -13.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 3870.22,
       "status": "CLOSED",
-      "sessions_held": 323
+      "sessions_held": 324
     },
     {
       "symbol": "KEI",
@@ -320,16 +320,16 @@
       "weighted_entry": 3315.83,
       "risk_per_share": 145.45,
       "target_2r": 3606.73,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 15.44,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 13.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-03",
       "exit_date": "2025-06-04",
       "exit_price": 3525.83,
       "status": "CLOSED",
-      "sessions_held": 403
+      "sessions_held": 404
     },
     {
       "symbol": "KEI",
@@ -357,16 +357,16 @@
       "weighted_entry": 3648.54,
       "risk_per_share": 160.54,
       "target_2r": 3969.61,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 4.91,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.81,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-03",
       "exit_date": "2025-01-06",
       "exit_price": 4340.77,
       "status": "CLOSED",
-      "sessions_held": 483
+      "sessions_held": 484
     },
     {
       "symbol": "KEI",
@@ -394,16 +394,16 @@
       "weighted_entry": 4403.89,
       "risk_per_share": 174.65,
       "target_2r": 4753.19,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.08,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 4435.12,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "KEI",
@@ -431,16 +431,16 @@
       "weighted_entry": 4574.92,
       "risk_per_share": 186.74,
       "target_2r": 4948.39,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -16.33,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -18.01,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-16",
       "exit_price": 4404.45,
       "status": "CLOSED",
-      "sessions_held": 535
+      "sessions_held": 536
     },
     {
       "symbol": "KEI",
@@ -468,16 +468,16 @@
       "weighted_entry": 4602.12,
       "risk_per_share": 190.55,
       "target_2r": 4983.22,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -16.83,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -18.49,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-27",
       "exit_price": 4499.93,
       "status": "CLOSED",
-      "sessions_held": 572
+      "sessions_held": 573
     },
     {
       "symbol": "KEI",
@@ -505,16 +505,16 @@
       "weighted_entry": 4259.71,
       "risk_per_share": 204.79,
       "target_2r": 4669.28,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -10.14,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-19",
       "exit_date": "2024-04-22",
       "exit_price": 3789.94,
       "status": "CLOSED",
-      "sessions_held": 672
+      "sessions_held": 673
     },
     {
       "symbol": "KEI",
@@ -542,16 +542,16 @@
       "weighted_entry": 4154.81,
       "risk_per_share": 140.41,
       "target_2r": 4435.64,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -7.87,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-29",
       "exit_date": "2024-03-01",
       "exit_price": 3219.6,
       "status": "CLOSED",
-      "sessions_held": 687
+      "sessions_held": 688
     },
     {
       "symbol": "KEI",
@@ -579,16 +579,16 @@
       "weighted_entry": 4225.51,
       "risk_per_share": 195.82,
       "target_2r": 4617.16,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.41,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.23,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-29",
       "exit_price": 3111.5,
       "status": "CLOSED",
-      "sessions_held": 710
+      "sessions_held": 711
     },
     {
       "symbol": "KEI",
@@ -616,16 +616,16 @@
       "weighted_entry": 4112.5,
       "risk_per_share": 165.57,
       "target_2r": 4443.64,
-      "latest_close": 3827.8,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.92,
+      "latest_close": 3751.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -8.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-19",
       "exit_date": "2024-01-23",
       "exit_price": 3019.25,
       "status": "CLOSED",
-      "sessions_held": 713
+      "sessions_held": 714
     }
   ]
 }

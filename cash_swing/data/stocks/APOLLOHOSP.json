@@ -1,14 +1,8 @@
 {
   "symbol": "APOLLOHOSP",
   "company": "Apollo Hospitals Enterprise Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 37.01,
-      "plus_di14": 31.28,
-      "minus_di14": 12.99
-    },
     {
       "date": "2026-12-07",
       "adx14": 37.09,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 38.01,
-      "plus_di14": 28.51,
-      "minus_di14": 11.73
+      "adx14": 37.84,
+      "plus_di14": 28.16,
+      "minus_di14": 12.25
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 37.89,
+      "plus_di14": 28.09,
+      "minus_di14": 12.47
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 8714.0,
       "risk_per_share": 265.58,
       "target_2r": 9245.16,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 7.22,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 6.44,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "TWO_R",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "APOLLOHOSP",
@@ -98,16 +98,16 @@
       "weighted_entry": 8819.45,
       "risk_per_share": 181.38,
       "target_2r": 9182.22,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 5.94,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 5.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-28",
       "exit_date": "2026-09-29",
       "exit_price": 8885.0,
       "status": "CLOSED",
-      "sessions_held": 55
+      "sessions_held": 56
     },
     {
       "symbol": "APOLLOHOSP",
@@ -135,16 +135,16 @@
       "weighted_entry": 8844.68,
       "risk_per_share": 169.73,
       "target_2r": 9184.15,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 5.63,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 4.87,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-11",
       "exit_price": 8806.0,
       "status": "CLOSED",
-      "sessions_held": 61
+      "sessions_held": 62
     },
     {
       "symbol": "APOLLOHOSP",
@@ -172,16 +172,16 @@
       "weighted_entry": 8811.61,
       "risk_per_share": 204.19,
       "target_2r": 9219.99,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 6.03,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 5.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-01",
       "exit_date": "2026-09-02",
       "exit_price": 8680.0,
       "status": "CLOSED",
-      "sessions_held": 68
+      "sessions_held": 69
     },
     {
       "symbol": "APOLLOHOSP",
@@ -209,16 +209,16 @@
       "weighted_entry": 8504.24,
       "risk_per_share": 245.47,
       "target_2r": 8995.18,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.86,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 9.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 7690.55,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "APOLLOHOSP",
@@ -246,16 +246,16 @@
       "weighted_entry": 7497.37,
       "risk_per_share": 191.93,
       "target_2r": 7881.23,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.62,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 23.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 7691.05,
       "status": "CLOSED",
-      "sessions_held": 205
+      "sessions_held": 206
     },
     {
       "symbol": "APOLLOHOSP",
@@ -283,16 +283,16 @@
       "weighted_entry": 7521.07,
       "risk_per_share": 153.28,
       "target_2r": 7827.62,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.22,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 23.32,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-12",
       "exit_price": 7177.44,
       "status": "CLOSED",
-      "sessions_held": 228
+      "sessions_held": 229
     },
     {
       "symbol": "APOLLOHOSP",
@@ -320,16 +320,16 @@
       "weighted_entry": 7629.04,
       "risk_per_share": 154.39,
       "target_2r": 7937.82,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 22.47,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 21.57,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-24",
       "exit_date": "2025-10-27",
       "exit_price": 7818.01,
       "status": "CLOSED",
-      "sessions_held": 285
+      "sessions_held": 286
     },
     {
       "symbol": "APOLLOHOSP",
@@ -357,16 +357,16 @@
       "weighted_entry": 7633.82,
       "risk_per_share": 222.55,
       "target_2r": 8078.93,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 22.39,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 21.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 7650.92,
       "status": "CLOSED",
-      "sessions_held": 326
+      "sessions_held": 327
     },
     {
       "symbol": "APOLLOHOSP",
@@ -394,16 +394,16 @@
       "weighted_entry": 7411.98,
       "risk_per_share": 143.88,
       "target_2r": 7699.73,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 26.05,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 25.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-18",
       "exit_date": "2025-06-19",
       "exit_price": 6910.9,
       "status": "CLOSED",
-      "sessions_held": 370
+      "sessions_held": 371
     },
     {
       "symbol": "APOLLOHOSP",
@@ -431,16 +431,16 @@
       "weighted_entry": 6755.36,
       "risk_per_share": 158.07,
       "target_2r": 7071.49,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 38.31,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 37.3,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 6466.32,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "APOLLOHOSP",
@@ -468,16 +468,16 @@
       "weighted_entry": 6878.96,
       "risk_per_share": 199.6,
       "target_2r": 7278.15,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 35.82,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 34.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 7195.86,
       "status": "CLOSED",
-      "sessions_held": 500
+      "sessions_held": 501
     },
     {
       "symbol": "APOLLOHOSP",
@@ -505,16 +505,16 @@
       "weighted_entry": 6915.92,
       "risk_per_share": 199.45,
       "target_2r": 7314.82,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 35.09,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 34.11,
       "target_2r_touched": true,
       "hard_stop_date": "2024-11-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-11",
       "exit_price": 7152.4,
       "status": "CLOSED",
-      "sessions_held": 516
+      "sessions_held": 517
     },
     {
       "symbol": "APOLLOHOSP",
@@ -542,16 +542,16 @@
       "weighted_entry": 6858.9,
       "risk_per_share": 136.51,
       "target_2r": 7131.92,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 36.22,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 35.23,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-04",
       "exit_price": 6916.84,
       "status": "CLOSED",
-      "sessions_held": 520
+      "sessions_held": 521
     },
     {
       "symbol": "APOLLOHOSP",
@@ -579,16 +579,16 @@
       "weighted_entry": 6864.9,
       "risk_per_share": 191.44,
       "target_2r": 7247.79,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 36.1,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 35.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 6947.2,
       "status": "CLOSED",
-      "sessions_held": 534
+      "sessions_held": 535
     },
     {
       "symbol": "APOLLOHOSP",
@@ -616,16 +616,16 @@
       "weighted_entry": 6093.51,
       "risk_per_share": 158.8,
       "target_2r": 6411.12,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 53.33,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 52.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-26",
       "exit_date": "2024-06-27",
       "exit_price": 6074.8,
       "status": "CLOSED",
-      "sessions_held": 620
+      "sessions_held": 621
     },
     {
       "symbol": "APOLLOHOSP",
@@ -653,16 +653,16 @@
       "weighted_entry": 6166.81,
       "risk_per_share": 201.16,
       "target_2r": 6569.13,
-      "latest_close": 9343.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 51.5,
+      "latest_close": 9275.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 50.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-08",
       "exit_date": "2024-04-09",
-      "exit_price": 6305.29,
+      "exit_price": 6305.3,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "VOLTAS",
   "company": "Voltas Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 23.52,
-      "plus_di14": 32.14,
-      "minus_di14": 19.54
-    },
     {
       "date": "2026-12-07",
       "adx14": 23.2,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 24.96,
-      "plus_di14": 33.95,
-      "minus_di14": 17.64
+      "adx14": 24.63,
+      "plus_di14": 33.33,
+      "minus_di14": 19.13
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 24.81,
+      "plus_di14": 32.33,
+      "minus_di14": 18.55
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 1197.07,
       "risk_per_share": 45.49,
       "target_2r": 1288.06,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 2.43,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 2.73,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-09",
       "exit_price": 1060.0,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "VOLTAS",
@@ -98,16 +98,16 @@
       "weighted_entry": 1355.12,
       "risk_per_share": 41.13,
       "target_2r": 1437.39,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.51,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.26,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-22",
       "exit_price": 1320.77,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "VOLTAS",
@@ -135,16 +135,16 @@
       "weighted_entry": 1346.2,
       "risk_per_share": 53.3,
       "target_2r": 1452.81,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -8.91,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -8.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-23",
       "exit_date": "2026-06-24",
       "exit_price": 1325.0,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "VOLTAS",
@@ -172,16 +172,16 @@
       "weighted_entry": 1498.7,
       "risk_per_share": 75.05,
       "target_2r": 1648.8,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -18.18,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -17.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 1440.67,
       "status": "CLOSED",
-      "sessions_held": 161
+      "sessions_held": 162
     },
     {
       "symbol": "VOLTAS",
@@ -209,16 +209,16 @@
       "weighted_entry": 1487.43,
       "risk_per_share": 67.22,
       "target_2r": 1621.87,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -17.56,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -17.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-02",
       "exit_date": "2026-03-04",
       "exit_price": 1465.5,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "VOLTAS",
@@ -246,16 +246,16 @@
       "weighted_entry": 1382.36,
       "risk_per_share": 34.6,
       "target_2r": 1451.55,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.3,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-26",
       "exit_date": "2025-12-29",
       "exit_price": 1380.16,
       "status": "CLOSED",
-      "sessions_held": 242
+      "sessions_held": 243
     },
     {
       "symbol": "VOLTAS",
@@ -283,16 +283,16 @@
       "weighted_entry": 1381.14,
       "risk_per_share": 51.09,
       "target_2r": 1483.32,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.22,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -10.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-28",
       "exit_date": "2025-12-01",
       "exit_price": 1370.69,
       "status": "CLOSED",
-      "sessions_held": 255
+      "sessions_held": 256
     },
     {
       "symbol": "VOLTAS",
@@ -320,16 +320,16 @@
       "weighted_entry": 1385.02,
       "risk_per_share": 54.05,
       "target_2r": 1493.13,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.47,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.21,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-24",
       "exit_price": 1342.56,
       "status": "CLOSED",
-      "sessions_held": 260
+      "sessions_held": 261
     },
     {
       "symbol": "VOLTAS",
@@ -357,16 +357,16 @@
       "weighted_entry": 1387.21,
       "risk_per_share": 43.47,
       "target_2r": 1474.16,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -11.61,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -11.35,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-13",
       "exit_price": 1362.11,
       "status": "CLOSED",
-      "sessions_held": 287
+      "sessions_held": 288
     },
     {
       "symbol": "VOLTAS",
@@ -394,16 +394,16 @@
       "weighted_entry": 1376.9,
       "risk_per_share": 54.19,
       "target_2r": 1485.27,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -10.94,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -10.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-10",
       "exit_date": "2025-09-11",
       "exit_price": 1394.62,
       "status": "CLOSED",
-      "sessions_held": 322
+      "sessions_held": 323
     },
     {
       "symbol": "VOLTAS",
@@ -431,16 +431,16 @@
       "weighted_entry": 1320.39,
       "risk_per_share": 27.11,
       "target_2r": 1374.61,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -7.13,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.87,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-13",
       "exit_price": 1251.06,
       "status": "CLOSED",
-      "sessions_held": 373
+      "sessions_held": 374
     },
     {
       "symbol": "VOLTAS",
@@ -468,16 +468,16 @@
       "weighted_entry": 1349.41,
       "risk_per_share": 61.79,
       "target_2r": 1473.0,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.13,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -8.87,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-21",
       "exit_date": "2025-03-24",
       "exit_price": 1425.39,
       "status": "CLOSED",
-      "sessions_held": 434
+      "sessions_held": 435
     },
     {
       "symbol": "VOLTAS",
@@ -505,16 +505,16 @@
       "weighted_entry": 1421.15,
       "risk_per_share": 62.01,
       "target_2r": 1545.17,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.72,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -13.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 1756.64,
       "status": "CLOSED",
-      "sessions_held": 481
+      "sessions_held": 482
     },
     {
       "symbol": "VOLTAS",
@@ -542,16 +542,16 @@
       "weighted_entry": 1789.49,
       "risk_per_share": 58.98,
       "target_2r": 1907.44,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -31.48,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -31.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 1731.86,
       "status": "CLOSED",
-      "sessions_held": 496
+      "sessions_held": 497
     },
     {
       "symbol": "VOLTAS",
@@ -579,16 +579,16 @@
       "weighted_entry": 1817.15,
       "risk_per_share": 65.29,
       "target_2r": 1947.72,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -32.52,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -32.33,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-21",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-21",
       "exit_price": 1793.12,
       "status": "CLOSED",
-      "sessions_held": 530
+      "sessions_held": 531
     },
     {
       "symbol": "VOLTAS",
@@ -616,16 +616,16 @@
       "weighted_entry": 1740.22,
       "risk_per_share": 65.22,
       "target_2r": 1870.67,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -29.54,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -29.34,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-23",
       "exit_date": "2024-09-24",
       "exit_price": 1878.58,
       "status": "CLOSED",
-      "sessions_held": 577
+      "sessions_held": 578
     },
     {
       "symbol": "VOLTAS",
@@ -653,25 +653,25 @@
       "weighted_entry": 1684.04,
       "risk_per_share": 61.59,
       "target_2r": 1807.22,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -27.19,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -26.98,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-30",
       "exit_price": 1337.43,
       "status": "CLOSED",
-      "sessions_held": 630
+      "sessions_held": 631
     },
     {
       "symbol": "VOLTAS",
       "company": "Voltas Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 21.53; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.91, showing weakening trend strength. +DI (19.28) is above -DI (15.87), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.07x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "assessment_reason": "ADX(14) is 21.53; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.91, showing weakening trend strength. +DI (19.28) is above -DI (15.86), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.07x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 21.53,
       "plus_di14_signal": 19.28,
-      "minus_di14_signal": 15.87,
+      "minus_di14_signal": 15.86,
       "adx_rising": false,
       "relative_volume": 1.07,
       "breakout_5d": false,
@@ -690,16 +690,16 @@
       "weighted_entry": 1547.94,
       "risk_per_share": 41.89,
       "target_2r": 1631.73,
-      "latest_close": 1226.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.79,
+      "latest_close": 1229.7,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -20.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 1264.29,
       "status": "CLOSED",
-      "sessions_held": 668
+      "sessions_held": 669
     }
   ]
 }

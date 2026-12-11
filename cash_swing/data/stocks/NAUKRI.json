@@ -1,14 +1,8 @@
 {
   "symbol": "NAUKRI",
   "company": "Info Edge (India) Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 13.72,
-      "plus_di14": 15.69,
-      "minus_di14": 17.24
-    },
     {
       "date": "2026-12-07",
       "adx14": 13.54,
@@ -30,7 +24,13 @@
     {
       "date": "2026-12-10",
       "adx14": 17.03,
-      "plus_di14": 27.73,
+      "plus_di14": 27.7,
+      "minus_di14": 11.89
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 18.61,
+      "plus_di14": 27.22,
       "minus_di14": 11.91
     }
   ],
@@ -54,23 +54,23 @@
       "atr14": 34.34,
       "initial_stop": 1182.07,
       "stage2_signal_date": "2026-12-10",
-      "stage2_entry_date": null,
-      "stage2_entry_price": null,
+      "stage2_entry_date": "2026-12-11",
+      "stage2_entry_price": 1274.3,
       "quantity_stage1": 40,
-      "quantity_stage2": 0,
-      "weighted_entry": 1225.0,
+      "quantity_stage2": 117,
+      "weighted_entry": 1261.74,
       "risk_per_share": 42.93,
-      "target_2r": 1310.85,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 5.06,
+      "target_2r": 1347.59,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 1.69,
       "target_2r_touched": false,
       "hard_stop_date": "2026-12-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-12-02",
       "exit_price": 1182.07,
       "status": "CLOSED",
-      "sessions_held": 10
+      "sessions_held": 11
     },
     {
       "symbol": "NAUKRI",
@@ -98,16 +98,16 @@
       "weighted_entry": 1118.86,
       "risk_per_share": 47.16,
       "target_2r": 1213.19,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 15.03,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 14.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-05",
       "exit_date": "2026-06-08",
       "exit_price": 971.84,
       "status": "CLOSED",
-      "sessions_held": 133
+      "sessions_held": 134
     },
     {
       "symbol": "NAUKRI",
@@ -135,16 +135,16 @@
       "weighted_entry": 1127.83,
       "risk_per_share": 45.15,
       "target_2r": 1218.14,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 14.11,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 13.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 1009.38,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "NAUKRI",
@@ -172,16 +172,16 @@
       "weighted_entry": 1207.17,
       "risk_per_share": 35.61,
       "target_2r": 1278.38,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 6.61,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 6.28,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-30",
       "exit_date": "2025-12-31",
       "exit_price": 1326.19,
       "status": "CLOSED",
-      "sessions_held": 235
+      "sessions_held": 236
     },
     {
       "symbol": "NAUKRI",
@@ -209,16 +209,16 @@
       "weighted_entry": 1372.87,
       "risk_per_share": 40.79,
       "target_2r": 1454.45,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.26,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-10",
       "exit_date": "2025-12-11",
       "exit_price": 1329.66,
       "status": "CLOSED",
-      "sessions_held": 252
+      "sessions_held": 253
     },
     {
       "symbol": "NAUKRI",
@@ -246,16 +246,16 @@
       "weighted_entry": 1372.7,
       "risk_per_share": 39.46,
       "target_2r": 1451.62,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.24,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.53,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-03",
       "exit_date": "2025-11-04",
       "exit_price": 1353.28,
       "status": "CLOSED",
-      "sessions_held": 277
+      "sessions_held": 278
     },
     {
       "symbol": "NAUKRI",
@@ -283,16 +283,16 @@
       "weighted_entry": 1375.72,
       "risk_per_share": 42.48,
       "target_2r": 1460.68,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.45,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 1345.75,
       "status": "CLOSED",
-      "sessions_held": 302
+      "sessions_held": 303
     },
     {
       "symbol": "NAUKRI",
@@ -320,16 +320,16 @@
       "weighted_entry": 1379.34,
       "risk_per_share": 54.78,
       "target_2r": 1488.9,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -6.69,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -6.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-29",
       "exit_date": "2025-09-01",
       "exit_price": 1345.25,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "NAUKRI",
@@ -357,16 +357,16 @@
       "weighted_entry": 1393.74,
       "risk_per_share": 55.18,
       "target_2r": 1504.11,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -7.66,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -7.95,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 1432.74,
       "status": "CLOSED",
-      "sessions_held": 375
+      "sessions_held": 376
     },
     {
       "symbol": "NAUKRI",
@@ -394,16 +394,16 @@
       "weighted_entry": 1468.61,
       "risk_per_share": 74.0,
       "target_2r": 1616.61,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -12.37,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -12.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 1370.98,
       "status": "CLOSED",
-      "sessions_held": 405
+      "sessions_held": 406
     },
     {
       "symbol": "NAUKRI",
@@ -431,16 +431,16 @@
       "weighted_entry": 1474.75,
       "risk_per_share": 62.71,
       "target_2r": 1600.17,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -12.73,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -13.0,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-01",
       "exit_price": 1364.1,
       "status": "CLOSED",
-      "sessions_held": 420
+      "sessions_held": 421
     },
     {
       "symbol": "NAUKRI",
@@ -468,16 +468,16 @@
       "weighted_entry": 1515.75,
       "risk_per_share": 71.44,
       "target_2r": 1658.63,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.09,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.36,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-10",
       "exit_price": 1522.47,
       "status": "CLOSED",
-      "sessions_held": 453
+      "sessions_held": 454
     },
     {
       "symbol": "NAUKRI",
@@ -502,19 +502,19 @@
       "stage2_entry_price": 1491.53,
       "quantity_stage1": 30,
       "quantity_stage2": 98,
-      "weighted_entry": 1523.33,
+      "weighted_entry": 1523.32,
       "risk_per_share": 76.35,
       "target_2r": 1676.02,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.51,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.78,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 1680.93,
       "status": "CLOSED",
-      "sessions_held": 506
+      "sessions_held": 507
     },
     {
       "symbol": "NAUKRI",
@@ -542,16 +542,16 @@
       "weighted_entry": 1419.82,
       "risk_per_share": 64.51,
       "target_2r": 1548.83,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.35,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-10",
       "exit_date": "2024-07-11",
       "exit_price": 1336.48,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "NAUKRI",
@@ -579,16 +579,16 @@
       "weighted_entry": 1341.26,
       "risk_per_share": 38.44,
       "target_2r": 1418.14,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.05,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 1144.44,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "NAUKRI",
@@ -616,16 +616,16 @@
       "weighted_entry": 1352.84,
       "risk_per_share": 39.23,
       "target_2r": 1431.3,
-      "latest_close": 1287.0,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.87,
+      "latest_close": 1283.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -5.16,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-14",
       "exit_price": 1018.54,
       "status": "CLOSED",
-      "sessions_held": 702
+      "sessions_held": 703
     }
   ]
 }

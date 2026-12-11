@@ -1,14 +1,8 @@
 {
   "symbol": "OFSS",
   "company": "Oracle Financial Services Software Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 24.74,
-      "plus_di14": 18.97,
-      "minus_di14": 22.88
-    },
     {
       "date": "2026-12-07",
       "adx14": 23.01,
@@ -32,6 +26,12 @@
       "adx14": 18.95,
       "plus_di14": 19.35,
       "minus_di14": 19.45
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 17.69,
+      "plus_di14": 19.08,
+      "minus_di14": 19.6
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 9720.0,
       "risk_per_share": 391.92,
       "target_2r": 10503.84,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -0.85,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.93,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 11299.0,
       "status": "CLOSED",
-      "sessions_held": 117
+      "sessions_held": 118
     },
     {
       "symbol": "OFSS",
@@ -98,16 +98,16 @@
       "weighted_entry": 7560.44,
       "risk_per_share": 310.05,
       "target_2r": 8180.53,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 27.47,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 27.37,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 9000.0,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 171
     },
     {
       "symbol": "OFSS",
@@ -135,16 +135,16 @@
       "weighted_entry": 7796.69,
       "risk_per_share": 249.07,
       "target_2r": 8294.83,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 23.61,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 23.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-29",
       "exit_date": "2026-01-30",
       "exit_price": 7612.41,
       "status": "CLOSED",
-      "sessions_held": 216
+      "sessions_held": 217
     },
     {
       "symbol": "OFSS",
@@ -172,16 +172,16 @@
       "weighted_entry": 7765.78,
       "risk_per_share": 208.4,
       "target_2r": 8182.59,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.1,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 24.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-21",
       "exit_date": "2026-01-22",
       "exit_price": 7626.51,
       "status": "CLOSED",
-      "sessions_held": 218
+      "sessions_held": 219
     },
     {
       "symbol": "OFSS",
@@ -200,7 +200,7 @@
       "entry_date": "2025-10-07",
       "entry_price": 8701.92,
       "atr14": 219.19,
-      "initial_stop": 8427.94,
+      "initial_stop": 8427.93,
       "stage2_signal_date": "2026-04-17",
       "stage2_entry_date": "2026-04-20",
       "stage2_entry_price": 7838.92,
@@ -209,16 +209,16 @@
       "weighted_entry": 8018.72,
       "risk_per_share": 273.99,
       "target_2r": 8566.69,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 20.19,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 20.09,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-14",
       "exit_date": "2025-10-15",
       "exit_price": 8591.35,
       "status": "CLOSED",
-      "sessions_held": 291
+      "sessions_held": 292
     },
     {
       "symbol": "OFSS",
@@ -246,16 +246,16 @@
       "weighted_entry": 8801.0,
       "risk_per_share": 296.85,
       "target_2r": 9394.7,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.5,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 9.42,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-11",
       "exit_price": 9228.36,
       "status": "CLOSED",
-      "sessions_held": 308
+      "sessions_held": 309
     },
     {
       "symbol": "OFSS",
@@ -282,17 +282,17 @@
       "quantity_stage2": 17,
       "weighted_entry": 8533.5,
       "risk_per_share": 217.32,
-      "target_2r": 8968.13,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 12.94,
+      "target_2r": 8968.14,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 12.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 8175.4,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "OFSS",
@@ -320,16 +320,16 @@
       "weighted_entry": 8164.44,
       "risk_per_share": 307.2,
       "target_2r": 8778.85,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 18.04,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 17.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 7663.14,
       "status": "CLOSED",
-      "sessions_held": 407
+      "sessions_held": 408
     },
     {
       "symbol": "OFSS",
@@ -348,7 +348,7 @@
       "entry_date": "2024-11-11",
       "entry_price": 10667.08,
       "atr14": 441.39,
-      "initial_stop": 10115.35,
+      "initial_stop": 10115.34,
       "stage2_signal_date": "2025-05-16",
       "stage2_entry_date": "2025-05-19",
       "stage2_entry_price": 8371.65,
@@ -357,16 +357,16 @@
       "weighted_entry": 8911.75,
       "risk_per_share": 551.73,
       "target_2r": 10015.21,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.14,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.06,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-18",
       "exit_date": "2024-11-19",
       "exit_price": 10458.37,
       "status": "CLOSED",
-      "sessions_held": 515
+      "sessions_held": 516
     },
     {
       "symbol": "OFSS",
@@ -394,16 +394,16 @@
       "weighted_entry": 8824.8,
       "risk_per_share": 450.65,
       "target_2r": 9726.11,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.21,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 9.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 10642.68,
       "status": "CLOSED",
-      "sessions_held": 536
+      "sessions_held": 537
     },
     {
       "symbol": "OFSS",
@@ -429,18 +429,18 @@
       "quantity_stage1": 4,
       "quantity_stage2": 15,
       "weighted_entry": 8715.57,
-      "risk_per_share": 499.49,
+      "risk_per_share": 499.48,
       "target_2r": 9714.54,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 10.58,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 10.49,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-29",
       "exit_date": "2024-08-30",
       "exit_price": 10100.14,
       "status": "CLOSED",
-      "sessions_held": 576
+      "sessions_held": 577
     },
     {
       "symbol": "OFSS",
@@ -468,16 +468,16 @@
       "weighted_entry": 8171.94,
       "risk_per_share": 261.95,
       "target_2r": 8695.84,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 17.93,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 17.84,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-11",
       "exit_date": "2024-07-12",
       "exit_price": 9544.72,
       "status": "CLOSED",
-      "sessions_held": 622
+      "sessions_held": 623
     },
     {
       "symbol": "OFSS",
@@ -505,16 +505,16 @@
       "weighted_entry": 8087.21,
       "risk_per_share": 248.72,
       "target_2r": 8584.65,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 19.17,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 19.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-21",
       "exit_date": "2024-05-22",
       "exit_price": 7114.43,
       "status": "CLOSED",
-      "sessions_held": 638
+      "sessions_held": 639
     },
     {
       "symbol": "OFSS",
@@ -542,16 +542,16 @@
       "weighted_entry": 6526.13,
       "risk_per_share": 124.65,
       "target_2r": 6775.44,
-      "latest_close": 9637.5,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 47.68,
+      "latest_close": 9630.0,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 47.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-10",
       "exit_date": "2024-01-11",
       "exit_price": 3934.04,
       "status": "CLOSED",
-      "sessions_held": 726
+      "sessions_held": 727
     }
   ]
 }

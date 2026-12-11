@@ -1,14 +1,8 @@
 {
   "symbol": "JIOFIN",
   "company": "Jio Financial Services Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 20.84,
-      "plus_di14": 19.14,
-      "minus_di14": 23.51
-    },
     {
       "date": "2026-12-07",
       "adx14": 20.08,
@@ -29,9 +23,15 @@
     },
     {
       "date": "2026-12-10",
-      "adx14": 17.29,
-      "plus_di14": 17.26,
-      "minus_di14": 19.72
+      "adx14": 17.52,
+      "plus_di14": 16.89,
+      "minus_di14": 20.6
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 17.38,
+      "plus_di14": 16.47,
+      "minus_di14": 22.56
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 226.0,
       "risk_per_share": 7.17,
       "target_2r": 240.33,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -5.02,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -5.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 223.5,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "JIOFIN",
@@ -98,16 +98,16 @@
       "weighted_entry": 256.5,
       "risk_per_share": 7.96,
       "target_2r": 272.42,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -16.31,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -17.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-10",
       "exit_date": "2026-08-11",
       "exit_price": 253.9,
       "status": "CLOSED",
-      "sessions_held": 91
+      "sessions_held": 92
     },
     {
       "symbol": "JIOFIN",
@@ -135,16 +135,16 @@
       "weighted_entry": 254.94,
       "risk_per_share": 7.22,
       "target_2r": 269.38,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.8,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.59,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-22",
       "exit_price": 235.21,
       "status": "CLOSED",
-      "sessions_held": 99
+      "sessions_held": 100
     },
     {
       "symbol": "JIOFIN",
@@ -172,16 +172,16 @@
       "weighted_entry": 254.01,
       "risk_per_share": 6.41,
       "target_2r": 266.84,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.49,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-14",
       "exit_date": "2026-07-15",
       "exit_price": 236.65,
       "status": "CLOSED",
-      "sessions_held": 103
+      "sessions_held": 104
     },
     {
       "symbol": "JIOFIN",
@@ -209,16 +209,16 @@
       "weighted_entry": 254.93,
       "risk_per_share": 7.22,
       "target_2r": 269.36,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.8,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-23",
       "exit_date": "2026-06-24",
       "exit_price": 237.2,
       "status": "CLOSED",
-      "sessions_held": 120
+      "sessions_held": 121
     },
     {
       "symbol": "JIOFIN",
@@ -246,16 +246,16 @@
       "weighted_entry": 257.36,
       "risk_per_share": 9.75,
       "target_2r": 276.85,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -16.59,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -17.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 247.42,
       "status": "CLOSED",
-      "sessions_held": 157
+      "sessions_held": 158
     },
     {
       "symbol": "JIOFIN",
@@ -283,16 +283,16 @@
       "weighted_entry": 254.66,
       "risk_per_share": 9.98,
       "target_2r": 274.63,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -15.71,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -16.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-20",
       "exit_date": "2026-04-21",
       "exit_price": 236.72,
       "status": "CLOSED",
-      "sessions_held": 162
+      "sessions_held": 163
     },
     {
       "symbol": "JIOFIN",
@@ -320,16 +320,16 @@
       "weighted_entry": 268.99,
       "risk_per_share": 5.84,
       "target_2r": 280.66,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.2,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -20.94,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 296.75,
       "status": "CLOSED",
-      "sessions_held": 227
+      "sessions_held": 228
     },
     {
       "symbol": "JIOFIN",
@@ -357,16 +357,16 @@
       "weighted_entry": 271.39,
       "risk_per_share": 6.4,
       "target_2r": 284.18,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.9,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.64,
       "target_2r_touched": true,
       "hard_stop_date": "2025-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-18",
       "exit_price": 308.87,
       "status": "CLOSED",
-      "sessions_held": 264
+      "sessions_held": 265
     },
     {
       "symbol": "JIOFIN",
@@ -394,16 +394,16 @@
       "weighted_entry": 270.28,
       "risk_per_share": 5.86,
       "target_2r": 282.0,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.58,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.32,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 305.48,
       "status": "CLOSED",
-      "sessions_held": 275
+      "sessions_held": 276
     },
     {
       "symbol": "JIOFIN",
@@ -431,16 +431,16 @@
       "weighted_entry": 270.92,
       "risk_per_share": 7.04,
       "target_2r": 285.0,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.77,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.51,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-23",
       "exit_date": "2025-10-24",
       "exit_price": 309.28,
       "status": "CLOSED",
-      "sessions_held": 283
+      "sessions_held": 284
     },
     {
       "symbol": "JIOFIN",
@@ -468,16 +468,16 @@
       "weighted_entry": 271.49,
       "risk_per_share": 8.94,
       "target_2r": 289.38,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -20.93,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -21.67,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-07",
       "exit_date": "2025-08-08",
       "exit_price": 323.84,
       "status": "CLOSED",
-      "sessions_held": 336
+      "sessions_held": 337
     },
     {
       "symbol": "JIOFIN",
@@ -505,16 +505,16 @@
       "weighted_entry": 250.58,
       "risk_per_share": 10.43,
       "target_2r": 271.44,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -14.33,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -15.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 244.1,
       "status": "CLOSED",
-      "sessions_held": 410
+      "sessions_held": 411
     },
     {
       "symbol": "JIOFIN",
@@ -542,16 +542,16 @@
       "weighted_entry": 249.18,
       "risk_per_share": 8.87,
       "target_2r": 266.93,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -13.85,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.66,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-26",
       "exit_price": 224.32,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 424
     },
     {
       "symbol": "JIOFIN",
@@ -579,16 +579,16 @@
       "weighted_entry": 331.95,
       "risk_per_share": 10.8,
       "target_2r": 353.55,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -35.33,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -35.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 334.69,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "JIOFIN",
@@ -616,16 +616,16 @@
       "weighted_entry": 349.15,
       "risk_per_share": 12.45,
       "target_2r": 374.04,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -38.52,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -39.09,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-06",
       "exit_price": 337.19,
       "status": "CLOSED",
-      "sessions_held": 563
+      "sessions_held": 564
     },
     {
       "symbol": "JIOFIN",
@@ -653,16 +653,16 @@
       "weighted_entry": 351.03,
       "risk_per_share": 16.95,
       "target_2r": 384.93,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -38.85,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -39.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 355.56,
       "status": "CLOSED",
-      "sessions_held": 616
+      "sessions_held": 617
     },
     {
       "symbol": "JIOFIN",
@@ -690,16 +690,16 @@
       "weighted_entry": 249.99,
       "risk_per_share": 7.43,
       "target_2r": 264.84,
-      "latest_close": 214.66,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -14.13,
+      "latest_close": 212.65,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -14.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-17",
       "exit_date": "2024-01-18",
       "exit_price": 242.5,
       "status": "CLOSED",
-      "sessions_held": 720
+      "sessions_held": 721
     }
   ]
 }

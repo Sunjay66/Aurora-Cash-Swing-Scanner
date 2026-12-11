@@ -1,14 +1,8 @@
 {
   "symbol": "GAIL",
   "company": "GAIL (India) Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 29.88,
-      "plus_di14": 22.47,
-      "minus_di14": 12.8
-    },
     {
       "date": "2026-12-07",
       "adx14": 30.97,
@@ -30,8 +24,14 @@
     {
       "date": "2026-12-10",
       "adx14": 35.39,
-      "plus_di14": 31.21,
-      "minus_di14": 9.24
+      "plus_di14": 30.75,
+      "minus_di14": 9.1
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 36.74,
+      "plus_di14": 30.55,
+      "minus_di14": 9.05
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 185.79,
       "risk_per_share": 5.5,
       "target_2r": 196.79,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 7.76,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 186.02,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "GAIL",
@@ -98,16 +98,16 @@
       "weighted_entry": 185.03,
       "risk_per_share": 3.86,
       "target_2r": 192.74,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.2,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-04",
       "exit_date": "2026-09-07",
       "exit_price": 173.4,
       "status": "CLOSED",
-      "sessions_held": 65
+      "sessions_held": 66
     },
     {
       "symbol": "GAIL",
@@ -135,16 +135,16 @@
       "weighted_entry": 184.63,
       "risk_per_share": 3.85,
       "target_2r": 192.33,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.43,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 9.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-01",
       "exit_date": "2026-09-02",
       "exit_price": 172.6,
       "status": "CLOSED",
-      "sessions_held": 68
+      "sessions_held": 69
     },
     {
       "symbol": "GAIL",
@@ -172,16 +172,16 @@
       "weighted_entry": 184.77,
       "risk_per_share": 4.8,
       "target_2r": 194.37,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 8.35,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-03",
       "exit_date": "2026-08-04",
       "exit_price": 173.75,
       "status": "CLOSED",
-      "sessions_held": 93
+      "sessions_held": 94
     },
     {
       "symbol": "GAIL",
@@ -209,16 +209,16 @@
       "weighted_entry": 183.01,
       "risk_per_share": 6.0,
       "target_2r": 195.01,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 9.39,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 10.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 162.52,
       "status": "CLOSED",
-      "sessions_held": 136
+      "sessions_held": 137
     },
     {
       "symbol": "GAIL",
@@ -246,16 +246,16 @@
       "weighted_entry": 161.35,
       "risk_per_share": 6.48,
       "target_2r": 174.32,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 24.08,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 24.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 160.54,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "GAIL",
@@ -283,16 +283,16 @@
       "weighted_entry": 168.28,
       "risk_per_share": 5.61,
       "target_2r": 179.51,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 18.97,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 19.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 161.21,
       "status": "CLOSED",
-      "sessions_held": 205
+      "sessions_held": 206
     },
     {
       "symbol": "GAIL",
@@ -320,16 +320,16 @@
       "weighted_entry": 175.02,
       "risk_per_share": 3.66,
       "target_2r": 182.35,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 14.39,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.06,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-13",
       "exit_price": 171.19,
       "status": "CLOSED",
-      "sessions_held": 290
+      "sessions_held": 291
     },
     {
       "symbol": "GAIL",
@@ -357,16 +357,16 @@
       "weighted_entry": 174.57,
       "risk_per_share": 4.41,
       "target_2r": 183.39,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 14.68,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 15.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 172.8,
       "status": "CLOSED",
-      "sessions_held": 306
+      "sessions_held": 307
     },
     {
       "symbol": "GAIL",
@@ -394,16 +394,16 @@
       "weighted_entry": 177.52,
       "risk_per_share": 4.88,
       "target_2r": 187.27,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 12.78,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 13.44,
       "target_2r_touched": true,
       "hard_stop_date": "2025-07-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-09",
       "exit_price": 180.43,
       "status": "CLOSED",
-      "sessions_held": 355
+      "sessions_held": 356
     },
     {
       "symbol": "GAIL",
@@ -431,16 +431,16 @@
       "weighted_entry": 172.95,
       "risk_per_share": 5.63,
       "target_2r": 184.21,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 15.76,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 16.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 153.63,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "GAIL",
@@ -468,16 +468,16 @@
       "weighted_entry": 180.81,
       "risk_per_share": 6.21,
       "target_2r": 193.24,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 10.72,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 11.38,
       "target_2r_touched": true,
       "hard_stop_date": "2024-12-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-13",
       "exit_price": 187.28,
       "status": "CLOSED",
-      "sessions_held": 498
+      "sessions_held": 499
     },
     {
       "symbol": "GAIL",
@@ -505,16 +505,16 @@
       "weighted_entry": 185.45,
       "risk_per_share": 6.31,
       "target_2r": 198.07,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": 7.95,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": 8.59,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-04",
       "exit_date": "2024-10-07",
       "exit_price": 214.92,
       "status": "CLOSED",
-      "sessions_held": 544
+      "sessions_held": 545
     },
     {
       "symbol": "GAIL",
@@ -542,16 +542,16 @@
       "weighted_entry": 210.4,
       "risk_per_share": 8.84,
       "target_2r": 228.09,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -4.85,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -4.29,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-22",
       "exit_price": 184.5,
       "status": "CLOSED",
-      "sessions_held": 635
+      "sessions_held": 636
     },
     {
       "symbol": "GAIL",
@@ -579,16 +579,16 @@
       "weighted_entry": 202.67,
       "risk_per_share": 7.41,
       "target_2r": 217.5,
-      "latest_close": 200.2,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -1.22,
+      "latest_close": 201.38,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -0.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-22",
       "exit_date": "2024-04-23",
       "exit_price": 186.2,
       "status": "CLOSED",
-      "sessions_held": 666
+      "sessions_held": 667
     }
   ]
 }

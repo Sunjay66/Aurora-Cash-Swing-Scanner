@@ -1,14 +1,8 @@
 {
   "symbol": "IRFC",
   "company": "Indian Railway Finance Corporation Ltd.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-04",
-      "adx14": 20.79,
-      "plus_di14": 20.84,
-      "minus_di14": 23.44
-    },
     {
       "date": "2026-12-07",
       "adx14": 19.65,
@@ -30,8 +24,14 @@
     {
       "date": "2026-12-10",
       "adx14": 16.48,
-      "plus_di14": 20.85,
-      "minus_di14": 18.7
+      "plus_di14": 20.83,
+      "minus_di14": 18.67
+    },
+    {
+      "date": "2026-12-11",
+      "adx14": 15.54,
+      "plus_di14": 20.42,
+      "minus_di14": 19.1
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 82.38,
       "risk_per_share": 3.02,
       "target_2r": 88.41,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -3.45,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -3.44,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 80.75,
       "status": "CLOSED",
-      "sessions_held": 23
+      "sessions_held": 24
     },
     {
       "symbol": "IRFC",
@@ -98,16 +98,16 @@
       "weighted_entry": 86.56,
       "risk_per_share": 2.71,
       "target_2r": 91.98,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -8.12,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -8.1,
       "target_2r_touched": true,
       "hard_stop_date": "2026-06-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-24",
       "exit_price": 92.6,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "IRFC",
@@ -135,16 +135,16 @@
       "weighted_entry": 87.74,
       "risk_per_share": 4.95,
       "target_2r": 97.65,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -9.35,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -9.34,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 100.93,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "IRFC",
@@ -163,7 +163,7 @@
       "entry_date": "2025-12-26",
       "entry_price": 119.05,
       "atr14": 2.95,
-      "initial_stop": 115.37,
+      "initial_stop": 115.36,
       "stage2_signal_date": "2026-01-01",
       "stage2_entry_date": "2026-01-02",
       "stage2_entry_price": 123.25,
@@ -172,16 +172,16 @@
       "weighted_entry": 122.18,
       "risk_per_share": 3.69,
       "target_2r": 129.55,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -34.9,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -34.89,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 121.09,
       "status": "CLOSED",
-      "sessions_held": 236
+      "sessions_held": 237
     },
     {
       "symbol": "IRFC",
@@ -209,16 +209,16 @@
       "weighted_entry": 123.48,
       "risk_per_share": 3.27,
       "target_2r": 130.02,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -35.58,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -35.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 123.04,
       "status": "CLOSED",
-      "sessions_held": 305
+      "sessions_held": 306
     },
     {
       "symbol": "IRFC",
@@ -246,8 +246,8 @@
       "weighted_entry": 126.1,
       "risk_per_share": 4.51,
       "target_2r": 135.11,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
       "unrealised_return_pct": -36.92,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -255,7 +255,7 @@
       "exit_date": "2025-07-04",
       "exit_price": 135.07,
       "status": "CLOSED",
-      "sessions_held": 359
+      "sessions_held": 360
     },
     {
       "symbol": "IRFC",
@@ -283,16 +283,16 @@
       "weighted_entry": 134.37,
       "risk_per_share": 5.56,
       "target_2r": 145.5,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -40.81,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -40.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 131.46,
       "status": "CLOSED",
-      "sessions_held": 390
+      "sessions_held": 391
     },
     {
       "symbol": "IRFC",
@@ -320,8 +320,8 @@
       "weighted_entry": 134.35,
       "risk_per_share": 5.33,
       "target_2r": 145.01,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
       "unrealised_return_pct": -40.79,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
@@ -329,7 +329,7 @@
       "exit_date": "2025-03-27",
       "exit_price": 121.0,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "IRFC",
@@ -357,8 +357,8 @@
       "weighted_entry": 139.33,
       "risk_per_share": 6.96,
       "target_2r": 153.25,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
       "unrealised_return_pct": -42.91,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-01",
@@ -366,7 +366,7 @@
       "exit_date": "2025-02-01",
       "exit_price": 138.94,
       "status": "CLOSED",
-      "sessions_held": 458
+      "sessions_held": 459
     },
     {
       "symbol": "IRFC",
@@ -394,16 +394,16 @@
       "weighted_entry": 151.94,
       "risk_per_share": 6.41,
       "target_2r": 164.77,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -47.65,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -47.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-02",
       "exit_date": "2024-12-03",
       "exit_price": 142.16,
       "status": "CLOSED",
-      "sessions_held": 503
+      "sessions_held": 504
     },
     {
       "symbol": "IRFC",
@@ -431,8 +431,8 @@
       "weighted_entry": 151.81,
       "risk_per_share": 8.04,
       "target_2r": 167.89,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
       "unrealised_return_pct": -47.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -440,7 +440,7 @@
       "exit_date": "2024-11-11",
       "exit_price": 140.92,
       "status": "CLOSED",
-      "sessions_held": 519
+      "sessions_held": 520
     },
     {
       "symbol": "IRFC",
@@ -468,16 +468,16 @@
       "weighted_entry": 150.53,
       "risk_per_share": 5.46,
       "target_2r": 161.45,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -47.16,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -47.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 141.79,
       "status": "CLOSED",
-      "sessions_held": 652
+      "sessions_held": 653
     },
     {
       "symbol": "IRFC",
@@ -505,16 +505,16 @@
       "weighted_entry": 149.77,
       "risk_per_share": 10.51,
       "target_2r": 170.78,
-      "latest_close": 79.54,
-      "latest_date": "2026-12-10",
-      "unrealised_return_pct": -46.89,
+      "latest_close": 79.55,
+      "latest_date": "2026-12-11",
+      "unrealised_return_pct": -46.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 131.42,
       "status": "CLOSED",
-      "sessions_held": 665
+      "sessions_held": 666
     }
   ]
 }
