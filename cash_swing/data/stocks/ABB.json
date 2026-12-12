@@ -660,7 +660,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-23",
       "exit_date": "2024-01-24",
-      "exit_price": 4630.12,
+      "exit_price": 4630.11,
       "status": "CLOSED",
       "sessions_held": 713
     },

@@ -522,7 +522,7 @@
       "entry_assessment": "AVOID / DEFER",
       "assessment_reason": "ADX(14) is 17.46, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.96, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is only 0.86x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 17.46,
-      "plus_di14_signal": 19.98,
+      "plus_di14_signal": 19.97,
       "minus_di14_signal": 18.09,
       "adx_rising": false,
       "relative_volume": 0.86,
