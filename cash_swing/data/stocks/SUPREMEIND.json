@@ -208,7 +208,7 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2025-09-12",
       "entry_date": "2025-09-15",
-      "entry_price": 4468.54,
+      "entry_price": 4468.55,
       "atr14": 113.19,
       "initial_stop": 4327.06,
       "stage2_signal_date": "2026-02-09",
@@ -325,7 +325,7 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2025-07-29",
       "entry_date": "2025-07-30",
-      "entry_price": 4279.05,
+      "entry_price": 4279.06,
       "atr14": 122.48,
       "initial_stop": 4125.96,
       "stage2_signal_date": "2026-02-09",
@@ -616,7 +616,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-04",
       "exit_date": "2024-03-05",
-      "exit_price": 3940.58,
+      "exit_price": 3940.57,
       "status": "CLOSED",
       "sessions_held": 687
     }
