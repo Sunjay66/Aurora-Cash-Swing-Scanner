@@ -260,8 +260,16 @@ def main():
                     state="CLOSED"
                 elif target_hit: state="TWO_R"
                 else: state="OPEN"
-                assessment=entry_assessment(d,ix)
-                row={"symbol":sym,"company":company,**assessment,"signal_date":pd.Timestamp(sig.name).strftime("%Y-%m-%d"),
+                # Active opportunities must show a live assessment based on the
+                # latest completed session. Completed/archived trades retain the
+                # assessment that applied on their original signal date.
+                assessment_ix=(len(d)-1) if state=="OPEN" else ix
+                assessment=entry_assessment(d,assessment_ix)
+                assessment_updated_date=pd.Timestamp(d.index[assessment_ix]).strftime("%Y-%m-%d")
+                row={"symbol":sym,"company":company,**assessment,
+                     "assessment_updated_date":assessment_updated_date,
+                     "assessment_basis":"latest_completed_session" if state=="OPEN" else "original_signal_date",
+                     "signal_date":pd.Timestamp(sig.name).strftime("%Y-%m-%d"),
                      "entry_date":"NEXT SESSION (PENDING)" if pending_entry else pd.Timestamp(ent.name).strftime("%Y-%m-%d"),"entry_price":round(entry,2),
                      "atr14":round(atr,2),"initial_stop":round(stop,2),"stage2_signal_date":pd.Timestamp(d.index[stage2_ix]).strftime("%Y-%m-%d") if stage2_ix is not None else None,
                      "stage2_entry_date":pd.Timestamp(d.index[stage2_ix+1]).strftime("%Y-%m-%d") if stage2_ix is not None and stage2_ix+1<len(d) else None,
