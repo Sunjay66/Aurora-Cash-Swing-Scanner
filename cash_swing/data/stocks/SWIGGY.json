@@ -1,14 +1,8 @@
 {
   "symbol": "SWIGGY",
   "company": "Swiggy Ltd.",
-  "market_date": "2026-12-11",
+  "market_date": "2026-12-14",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-07",
-      "adx14": 33.39,
-      "plus_di14": 14.66,
-      "minus_di14": 26.65
-    },
     {
       "date": "2026-12-08",
       "adx14": 33.24,
@@ -32,6 +26,12 @@
       "adx14": 29.61,
       "plus_di14": 33.35,
       "minus_di14": 16.05
+    },
+    {
+      "date": "2026-12-14",
+      "adx14": 30.1,
+      "plus_di14": 29.95,
+      "minus_di14": 13.97
     }
   ],
   "setups": [
@@ -49,28 +49,28 @@
       "di_crossover_up": false,
       "di_crossover_down": false,
       "signal_date": "2026-12-11",
-      "entry_date": "NEXT SESSION (PENDING)",
-      "entry_price": 217.23,
+      "entry_date": "2026-12-14",
+      "entry_price": 219.0,
       "atr14": 10.86,
-      "initial_stop": 203.66,
+      "initial_stop": 205.43,
       "stage2_signal_date": null,
       "stage2_entry_date": null,
       "stage2_entry_price": null,
       "quantity_stage1": 184,
       "quantity_stage2": 0,
-      "weighted_entry": 217.23,
+      "weighted_entry": 219.0,
       "risk_per_share": 13.57,
-      "target_2r": 244.37,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 0.0,
+      "target_2r": 246.14,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -6.75,
       "target_2r_touched": false,
-      "hard_stop_date": null,
+      "hard_stop_date": "2026-12-14",
       "ema9_exit_signal_date": null,
-      "exit_date": null,
-      "exit_price": null,
-      "status": "OPEN",
-      "sessions_held": 0
+      "exit_date": "2026-12-14",
+      "exit_price": 205.43,
+      "status": "CLOSED",
+      "sessions_held": 1
     },
     {
       "symbol": "SWIGGY",
@@ -98,16 +98,16 @@
       "weighted_entry": 280.45,
       "risk_per_share": 10.23,
       "target_2r": 300.91,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -22.54,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -27.18,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-14",
       "exit_date": "2026-07-15",
       "exit_price": 259.05,
       "status": "CLOSED",
-      "sessions_held": 108
+      "sessions_held": 109
     },
     {
       "symbol": "SWIGGY",
@@ -135,16 +135,16 @@
       "weighted_entry": 287.48,
       "risk_per_share": 14.56,
       "target_2r": 316.6,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -24.44,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -28.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-28",
       "exit_date": "2026-04-29",
       "exit_price": 288.0,
       "status": "CLOSED",
-      "sessions_held": 159
+      "sessions_held": 160
     },
     {
       "symbol": "SWIGGY",
@@ -172,16 +172,16 @@
       "weighted_entry": 313.11,
       "risk_per_share": 16.29,
       "target_2r": 345.69,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -30.62,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -34.78,
       "target_2r_touched": true,
       "hard_stop_date": "2025-12-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-16",
       "exit_price": 401.66,
       "status": "CLOSED",
-      "sessions_held": 245
+      "sessions_held": 246
     },
     {
       "symbol": "SWIGGY",
@@ -209,16 +209,16 @@
       "weighted_entry": 312.69,
       "risk_per_share": 14.32,
       "target_2r": 341.34,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -30.53,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -34.69,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-17",
       "exit_date": "2025-10-20",
       "exit_price": 435.0,
       "status": "CLOSED",
-      "sessions_held": 287
+      "sessions_held": 288
     },
     {
       "symbol": "SWIGGY",
@@ -246,16 +246,16 @@
       "weighted_entry": 314.29,
       "risk_per_share": 19.71,
       "target_2r": 353.7,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -30.88,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -35.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-29",
       "exit_date": "2025-09-01",
       "exit_price": 416.95,
       "status": "CLOSED",
-      "sessions_held": 327
+      "sessions_held": 328
     },
     {
       "symbol": "SWIGGY",
@@ -283,16 +283,16 @@
       "weighted_entry": 315.24,
       "risk_per_share": 20.44,
       "target_2r": 356.13,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -31.09,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -35.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-12",
       "exit_date": "2025-08-13",
       "exit_price": 396.45,
       "status": "CLOSED",
-      "sessions_held": 329
+      "sessions_held": 330
     },
     {
       "symbol": "SWIGGY",
@@ -320,16 +320,16 @@
       "weighted_entry": 348.64,
       "risk_per_share": 13.73,
       "target_2r": 376.09,
-      "latest_close": 217.23,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": -37.69,
+      "latest_close": 204.21,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": -41.43,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-02",
       "exit_date": "2025-07-03",
       "exit_price": 383.25,
       "status": "CLOSED",
-      "sessions_held": 380
+      "sessions_held": 381
     }
   ]
 }

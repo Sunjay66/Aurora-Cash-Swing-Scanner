@@ -1,14 +1,8 @@
 {
   "symbol": "DIVISLAB",
   "company": "Divi's Laboratories Ltd.",
-  "market_date": "2026-12-11",
+  "market_date": "2026-12-14",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-07",
-      "adx14": 54.29,
-      "plus_di14": 46.07,
-      "minus_di14": 7.08
-    },
     {
       "date": "2026-12-08",
       "adx14": 55.74,
@@ -32,6 +26,12 @@
       "adx14": 56.18,
       "plus_di14": 36.57,
       "minus_di14": 12.95
+    },
+    {
+      "date": "2026-12-14",
+      "adx14": 55.77,
+      "plus_di14": 36.96,
+      "minus_di14": 12.18
     }
   ],
   "setups": [
@@ -61,16 +61,16 @@
       "weighted_entry": 9563.0,
       "risk_per_share": 334.69,
       "target_2r": 10232.38,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 33.02,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 34.84,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "TWO_R",
-      "sessions_held": 30
+      "sessions_held": 31
     },
     {
       "symbol": "DIVISLAB",
@@ -98,16 +98,16 @@
       "weighted_entry": 6869.67,
       "risk_per_share": 160.63,
       "target_2r": 7190.94,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 85.18,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 87.71,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 6709.04,
       "status": "CLOSED",
-      "sessions_held": 109
+      "sessions_held": 110
     },
     {
       "symbol": "DIVISLAB",
@@ -135,16 +135,16 @@
       "weighted_entry": 6634.14,
       "risk_per_share": 193.44,
       "target_2r": 7021.03,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 91.75,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 94.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-25",
       "exit_date": "2026-06-29",
       "exit_price": 6672.48,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "DIVISLAB",
@@ -172,16 +172,16 @@
       "weighted_entry": 6431.93,
       "risk_per_share": 202.11,
       "target_2r": 6836.15,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 97.78,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 100.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-25",
       "exit_date": "2026-05-26",
       "exit_price": 6727.26,
       "status": "CLOSED",
-      "sessions_held": 163
+      "sessions_held": 164
     },
     {
       "symbol": "DIVISLAB",
@@ -209,16 +209,16 @@
       "weighted_entry": 6292.12,
       "risk_per_share": 276.67,
       "target_2r": 6845.46,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 102.17,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 104.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 6290.56,
       "status": "CLOSED",
-      "sessions_held": 199
+      "sessions_held": 200
     },
     {
       "symbol": "DIVISLAB",
@@ -246,16 +246,16 @@
       "weighted_entry": 6392.97,
       "risk_per_share": 171.44,
       "target_2r": 6735.84,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 98.98,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 101.71,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-12",
       "exit_price": 6481.13,
       "status": "CLOSED",
-      "sessions_held": 229
+      "sessions_held": 230
     },
     {
       "symbol": "DIVISLAB",
@@ -283,16 +283,16 @@
       "weighted_entry": 6609.3,
       "risk_per_share": 158.05,
       "target_2r": 6925.4,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 92.47,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 95.1,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-26",
       "exit_date": "2025-12-29",
       "exit_price": 6423.51,
       "status": "CLOSED",
-      "sessions_held": 238
+      "sessions_held": 239
     },
     {
       "symbol": "DIVISLAB",
@@ -320,16 +320,16 @@
       "weighted_entry": 6525.45,
       "risk_per_share": 198.82,
       "target_2r": 6923.1,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 94.94,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 97.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-27",
       "exit_date": "2025-10-28",
       "exit_price": 6468.33,
       "status": "CLOSED",
-      "sessions_held": 288
+      "sessions_held": 289
     },
     {
       "symbol": "DIVISLAB",
@@ -357,16 +357,16 @@
       "weighted_entry": 6098.1,
       "risk_per_share": 301.04,
       "target_2r": 6700.18,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 108.61,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 111.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-08",
       "exit_date": "2025-05-09",
       "exit_price": 5791.14,
       "status": "CLOSED",
-      "sessions_held": 408
+      "sessions_held": 409
     },
     {
       "symbol": "DIVISLAB",
@@ -394,16 +394,16 @@
       "weighted_entry": 6067.24,
       "risk_per_share": 187.62,
       "target_2r": 6442.49,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 109.67,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 112.53,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-04",
       "exit_price": 5522.72,
       "status": "CLOSED",
-      "sessions_held": 417
+      "sessions_held": 418
     },
     {
       "symbol": "DIVISLAB",
@@ -431,16 +431,16 @@
       "weighted_entry": 6089.05,
       "risk_per_share": 167.91,
       "target_2r": 6424.87,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 108.92,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 111.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-28",
       "exit_date": "2025-04-01",
       "exit_price": 5699.93,
       "status": "CLOSED",
-      "sessions_held": 426
+      "sessions_held": 427
     },
     {
       "symbol": "DIVISLAB",
@@ -468,16 +468,16 @@
       "weighted_entry": 6071.69,
       "risk_per_share": 279.82,
       "target_2r": 6631.32,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 109.51,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 112.38,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-10",
       "exit_date": "2025-02-11",
       "exit_price": 5898.66,
       "status": "CLOSED",
-      "sessions_held": 455
+      "sessions_held": 456
     },
     {
       "symbol": "DIVISLAB",
@@ -505,16 +505,16 @@
       "weighted_entry": 6057.24,
       "risk_per_share": 160.07,
       "target_2r": 6377.38,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 110.01,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 112.89,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-06",
       "exit_price": 5877.43,
       "status": "CLOSED",
-      "sessions_held": 482
+      "sessions_held": 483
     },
     {
       "symbol": "DIVISLAB",
@@ -542,25 +542,25 @@
       "weighted_entry": 6005.22,
       "risk_per_share": 197.45,
       "target_2r": 6400.11,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 111.83,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 114.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-28",
       "exit_date": "2024-11-29",
       "exit_price": 5972.12,
       "status": "CLOSED",
-      "sessions_held": 510
+      "sessions_held": 511
     },
     {
       "symbol": "DIVISLAB",
       "company": "Divi's Laboratories Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 23.46; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.08, showing improving trend strength. +DI (33.62) is above -DI (20.40), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.62x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 23.46,
-      "plus_di14_signal": 33.62,
-      "minus_di14_signal": 20.4,
+      "assessment_reason": "ADX(14) is 23.64; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.06, showing improving trend strength. +DI (33.59) is above -DI (20.38), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.62x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 23.64,
+      "plus_di14_signal": 33.59,
+      "minus_di14_signal": 20.38,
       "adx_rising": false,
       "relative_volume": 1.62,
       "breakout_5d": true,
@@ -579,16 +579,16 @@
       "weighted_entry": 3699.72,
       "risk_per_share": 101.4,
       "target_2r": 3902.52,
-      "latest_close": 12721.0,
-      "latest_date": "2026-12-11",
-      "unrealised_return_pct": 243.84,
+      "latest_close": 12895.0,
+      "latest_date": "2026-12-14",
+      "unrealised_return_pct": 248.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-18",
       "exit_date": "2024-04-19",
       "exit_price": 3607.3,
       "status": "CLOSED",
-      "sessions_held": 665
+      "sessions_held": 666
     }
   ]
 }
