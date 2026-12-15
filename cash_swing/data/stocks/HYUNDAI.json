@@ -1,14 +1,8 @@
 {
   "symbol": "HYUNDAI",
   "company": "Hyundai Motor India Ltd.",
-  "market_date": "2026-12-14",
+  "market_date": "2026-12-15",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-08",
-      "adx14": 23.7,
-      "plus_di14": 18.42,
-      "minus_di14": 26.7
-    },
     {
       "date": "2026-12-09",
       "adx14": 22.74,
@@ -32,6 +26,12 @@
       "adx14": 20.48,
       "plus_di14": 19.47,
       "minus_di14": 23.83
+    },
+    {
+      "date": "2026-12-15",
+      "adx14": 19.6,
+      "plus_di14": 19.11,
+      "minus_di14": 22.54
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2113.67,
       "risk_per_share": 77.47,
       "target_2r": 2268.62,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": -7.07,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": -6.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-25",
       "exit_date": "2026-11-26",
       "exit_price": 2118.6,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "HYUNDAI",
@@ -102,16 +102,16 @@
       "weighted_entry": 1934.48,
       "risk_per_share": 66.99,
       "target_2r": 2068.45,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 1.54,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 1.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-02",
       "exit_date": "2026-06-03",
       "exit_price": 1853.99,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 139
     },
     {
       "symbol": "HYUNDAI",
@@ -141,16 +141,16 @@
       "weighted_entry": 1941.95,
       "risk_per_share": 60.26,
       "target_2r": 2062.48,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 1.15,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 1.35,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-13",
       "exit_price": 1806.75,
       "status": "CLOSED",
-      "sessions_held": 148
+      "sessions_held": 149
     },
     {
       "symbol": "HYUNDAI",
@@ -180,16 +180,16 @@
       "weighted_entry": 2023.98,
       "risk_per_share": 71.75,
       "target_2r": 2167.48,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": -2.95,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": -2.76,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-24",
       "exit_price": 2168.85,
       "status": "CLOSED",
-      "sessions_held": 197
+      "sessions_held": 198
     },
     {
       "symbol": "HYUNDAI",
@@ -219,16 +219,16 @@
       "weighted_entry": 2035.25,
       "risk_per_share": 55.16,
       "target_2r": 2145.58,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": -3.49,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": -3.29,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-20",
       "exit_date": "2026-01-21",
       "exit_price": 2278.24,
       "status": "CLOSED",
-      "sessions_held": 222
+      "sessions_held": 223
     },
     {
       "symbol": "HYUNDAI",
@@ -258,16 +258,16 @@
       "weighted_entry": 2036.35,
       "risk_per_share": 42.78,
       "target_2r": 2121.91,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": -3.54,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": -3.35,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-09",
       "exit_price": 2265.28,
       "status": "CLOSED",
-      "sessions_held": 228
+      "sessions_held": 229
     },
     {
       "symbol": "HYUNDAI",
@@ -297,16 +297,16 @@
       "weighted_entry": 1726.03,
       "risk_per_share": 53.58,
       "target_2r": 1833.18,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 13.8,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 14.03,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 1635.77,
       "status": "CLOSED",
-      "sessions_held": 407
+      "sessions_held": 408
     },
     {
       "symbol": "HYUNDAI",
@@ -330,22 +330,22 @@
       "initial_stop": 1722.64,
       "stage2_signal_date": "2025-02-14",
       "stage2_entry_date": "2025-02-17",
-      "stage2_entry_price": 1770.78,
+      "stage2_entry_price": 1770.77,
       "quantity_stage1": 27,
       "quantity_stage2": 84,
       "weighted_entry": 1776.74,
       "risk_per_share": 72.66,
       "target_2r": 1922.07,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 10.55,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 10.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-12",
       "exit_date": "2025-02-13",
       "exit_price": 1788.43,
       "status": "CLOSED",
-      "sessions_held": 456
+      "sessions_held": 457
     },
     {
       "symbol": "HYUNDAI",
@@ -369,22 +369,22 @@
       "initial_stop": 1740.77,
       "stage2_signal_date": "2025-02-14",
       "stage2_entry_date": "2025-02-17",
-      "stage2_entry_price": 1770.78,
+      "stage2_entry_price": 1770.77,
       "quantity_stage1": 28,
       "quantity_stage2": 84,
       "weighted_entry": 1774.45,
       "risk_per_share": 44.72,
       "target_2r": 1863.89,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 10.69,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 10.92,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-09",
       "exit_price": 1740.77,
       "status": "CLOSED",
-      "sessions_held": 478
+      "sessions_held": 479
     },
     {
       "symbol": "HYUNDAI",
@@ -414,16 +414,16 @@
       "weighted_entry": 1856.7,
       "risk_per_share": 69.23,
       "target_2r": 1995.15,
-      "latest_close": 1964.2,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 5.79,
+      "latest_close": 1968.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 6.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-03",
       "exit_date": "2024-12-04",
       "exit_price": 1805.36,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     }
   ]
 }

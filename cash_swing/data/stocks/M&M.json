@@ -1,14 +1,8 @@
 {
   "symbol": "M&M",
   "company": "Mahindra & Mahindra Ltd.",
-  "market_date": "2026-12-14",
+  "market_date": "2026-12-15",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-08",
-      "adx14": 40.22,
-      "plus_di14": 25.75,
-      "minus_di14": 15.49
-    },
     {
       "date": "2026-12-09",
       "adx14": 39.0,
@@ -32,6 +26,12 @@
       "adx14": 38.49,
       "plus_di14": 29.16,
       "minus_di14": 12.08
+    },
+    {
+      "date": "2026-12-15",
+      "adx14": 38.8,
+      "plus_di14": 28.44,
+      "minus_di14": 11.39
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 3334.21,
       "risk_per_share": 89.36,
       "target_2r": 3512.93,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 5.72,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 5.67,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 3380.0,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "M&M",
@@ -102,16 +102,16 @@
       "weighted_entry": 3161.81,
       "risk_per_share": 94.68,
       "target_2r": 3351.16,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 11.49,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 11.43,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-30",
       "exit_date": "2026-07-01",
       "exit_price": 3055.91,
       "status": "CLOSED",
-      "sessions_held": 116
+      "sessions_held": 117
     },
     {
       "symbol": "M&M",
@@ -141,16 +141,16 @@
       "weighted_entry": 3160.2,
       "risk_per_share": 104.74,
       "target_2r": 3369.68,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 11.54,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 11.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-19",
       "exit_date": "2026-06-22",
       "exit_price": 3052.94,
       "status": "CLOSED",
-      "sessions_held": 122
+      "sessions_held": 123
     },
     {
       "symbol": "M&M",
@@ -180,16 +180,16 @@
       "weighted_entry": 3202.98,
       "risk_per_share": 110.19,
       "target_2r": 3423.36,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 10.05,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 10.0,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-12",
       "exit_price": 3167.29,
       "status": "CLOSED",
-      "sessions_held": 151
+      "sessions_held": 152
     },
     {
       "symbol": "M&M",
@@ -219,16 +219,16 @@
       "weighted_entry": 3188.16,
       "risk_per_share": 129.89,
       "target_2r": 3447.95,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 10.57,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 10.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 3072.73,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "M&M",
@@ -258,16 +258,16 @@
       "weighted_entry": 3284.72,
       "risk_per_share": 134.82,
       "target_2r": 3554.35,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 7.32,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 7.26,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-12",
       "exit_date": "2026-02-13",
       "exit_price": 3493.31,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "M&M",
@@ -297,16 +297,16 @@
       "weighted_entry": 3296.55,
       "risk_per_share": 70.39,
       "target_2r": 3437.34,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 6.93,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 6.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 3673.52,
       "status": "CLOSED",
-      "sessions_held": 233
+      "sessions_held": 234
     },
     {
       "symbol": "M&M",
@@ -336,16 +336,16 @@
       "weighted_entry": 3258.33,
       "risk_per_share": 87.72,
       "target_2r": 3433.78,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 8.18,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 8.13,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-28",
       "exit_date": "2025-10-29",
       "exit_price": 3542.8,
       "status": "CLOSED",
-      "sessions_held": 285
+      "sessions_held": 286
     },
     {
       "symbol": "M&M",
@@ -375,16 +375,16 @@
       "weighted_entry": 2865.81,
       "risk_per_share": 103.97,
       "target_2r": 3073.75,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 23.0,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 22.94,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-20",
       "exit_date": "2025-05-21",
       "exit_price": 3007.01,
       "status": "CLOSED",
-      "sessions_held": 408
+      "sessions_held": 409
     },
     {
       "symbol": "M&M",
@@ -414,16 +414,16 @@
       "weighted_entry": 2956.6,
       "risk_per_share": 111.85,
       "target_2r": 3180.29,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 19.22,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 19.16,
       "target_2r_touched": true,
       "hard_stop_date": "2025-02-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-07",
       "exit_price": 3054.2,
       "status": "CLOSED",
-      "sessions_held": 458
+      "sessions_held": 459
     },
     {
       "symbol": "M&M",
@@ -453,16 +453,16 @@
       "weighted_entry": 3134.88,
       "risk_per_share": 83.87,
       "target_2r": 3302.62,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 12.44,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 12.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-08",
       "exit_date": "2025-01-09",
       "exit_price": 3047.06,
       "status": "CLOSED",
-      "sessions_held": 482
+      "sessions_held": 483
     },
     {
       "symbol": "M&M",
@@ -492,16 +492,16 @@
       "weighted_entry": 3128.65,
       "risk_per_share": 135.59,
       "target_2r": 3399.83,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 12.67,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 12.61,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-28",
       "exit_price": 2883.2,
       "status": "CLOSED",
-      "sessions_held": 509
+      "sessions_held": 510
     },
     {
       "symbol": "M&M",
@@ -531,16 +531,16 @@
       "weighted_entry": 3053.77,
       "risk_per_share": 72.94,
       "target_2r": 3199.65,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 15.43,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 15.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-04",
       "exit_date": "2024-10-07",
       "exit_price": 2972.65,
       "status": "CLOSED",
-      "sessions_held": 553
+      "sessions_held": 554
     },
     {
       "symbol": "M&M",
@@ -570,16 +570,16 @@
       "weighted_entry": 3047.61,
       "risk_per_share": 66.22,
       "target_2r": 3180.05,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 15.66,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 15.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-29",
       "exit_date": "2024-08-30",
       "exit_price": 2729.18,
       "status": "CLOSED",
-      "sessions_held": 568
+      "sessions_held": 569
     },
     {
       "symbol": "M&M",
@@ -609,25 +609,25 @@
       "weighted_entry": 3056.76,
       "risk_per_share": 93.77,
       "target_2r": 3244.31,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 15.32,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 15.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-01",
       "exit_date": "2024-08-02",
       "exit_price": 2758.93,
       "status": "CLOSED",
-      "sessions_held": 593
+      "sessions_held": 594
     },
     {
       "symbol": "M&M",
       "company": "Mahindra & Mahindra Ltd.",
-      "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.89, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.09, showing improving trend strength. +DI (22.37) is above -DI (15.54), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.39x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 16.89,
-      "plus_di14_signal": 22.37,
-      "minus_di14_signal": 15.54,
+      "entry_assessment": "WAIT FOR CONFIRMATION",
+      "assessment_reason": "ADX(14) is 21.47; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.34, showing weakening trend strength. +DI (21.79) is above -DI (15.45), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.39x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 21.47,
+      "plus_di14_signal": 21.79,
+      "minus_di14_signal": 15.45,
       "adx_rising": false,
       "relative_volume": 1.39,
       "breakout_5d": true,
@@ -648,16 +648,16 @@
       "weighted_entry": 1757.82,
       "risk_per_share": 50.9,
       "target_2r": 1859.62,
-      "latest_close": 3525.0,
-      "latest_date": "2026-12-14",
-      "unrealised_return_pct": 100.53,
+      "latest_close": 3523.2,
+      "latest_date": "2026-12-15",
+      "unrealised_return_pct": 100.43,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-09",
       "exit_price": 1616.56,
       "status": "CLOSED",
-      "sessions_held": 705
+      "sessions_held": 706
     }
   ]
 }
