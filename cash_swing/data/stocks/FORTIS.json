@@ -1,14 +1,8 @@
 {
   "symbol": "FORTIS",
   "company": "Fortis Healthcare Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 25.85,
-      "plus_di14": 33.01,
-      "minus_di14": 11.74
-    },
     {
       "date": "2026-12-10",
       "adx14": 27.4,
@@ -32,6 +26,12 @@
       "adx14": 30.65,
       "plus_di14": 29.71,
       "minus_di14": 11.05
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 31.73,
+      "plus_di14": 28.04,
+      "minus_di14": 10.43
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 870.35,
       "risk_per_share": 31.45,
       "target_2r": 933.24,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 1.34,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 2.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-02",
       "exit_date": "2026-12-03",
       "exit_price": 810.0,
       "status": "CLOSED",
-      "sessions_held": 20
+      "sessions_held": 21
     },
     {
       "symbol": "FORTIS",
@@ -102,16 +102,16 @@
       "weighted_entry": 870.43,
       "risk_per_share": 26.93,
       "target_2r": 924.29,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 1.33,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 2.27,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 777.87,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "FORTIS",
@@ -141,16 +141,16 @@
       "weighted_entry": 914.21,
       "risk_per_share": 27.21,
       "target_2r": 968.62,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -3.52,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -2.63,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-16",
       "exit_date": "2026-07-17",
       "exit_price": 962.08,
       "status": "CLOSED",
-      "sessions_held": 105
+      "sessions_held": 106
     },
     {
       "symbol": "FORTIS",
@@ -180,16 +180,16 @@
       "weighted_entry": 913.32,
       "risk_per_share": 28.26,
       "target_2r": 969.85,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -3.43,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -2.54,
       "target_2r_touched": true,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 945.7,
       "status": "CLOSED",
-      "sessions_held": 112
+      "sessions_held": 113
     },
     {
       "symbol": "FORTIS",
@@ -219,16 +219,16 @@
       "weighted_entry": 909.0,
       "risk_per_share": 31.69,
       "target_2r": 972.37,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -2.97,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -2.07,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-16",
       "exit_date": "2026-06-17",
       "exit_price": 971.77,
       "status": "CLOSED",
-      "sessions_held": 131
+      "sessions_held": 132
     },
     {
       "symbol": "FORTIS",
@@ -258,16 +258,16 @@
       "weighted_entry": 923.69,
       "risk_per_share": 36.72,
       "target_2r": 997.13,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -4.51,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -3.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-22",
       "exit_date": "2026-05-25",
       "exit_price": 967.97,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "FORTIS",
@@ -297,16 +297,16 @@
       "weighted_entry": 931.52,
       "risk_per_share": 30.53,
       "target_2r": 992.58,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -5.32,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -4.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 915.83,
       "status": "CLOSED",
-      "sessions_held": 206
+      "sessions_held": 207
     },
     {
       "symbol": "FORTIS",
@@ -336,16 +336,16 @@
       "weighted_entry": 929.19,
       "risk_per_share": 23.04,
       "target_2r": 975.27,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -5.08,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -4.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-09",
       "exit_date": "2026-01-12",
       "exit_price": 902.09,
       "status": "CLOSED",
-      "sessions_held": 232
+      "sessions_held": 233
     },
     {
       "symbol": "FORTIS",
@@ -375,16 +375,16 @@
       "weighted_entry": 687.93,
       "risk_per_share": 29.02,
       "target_2r": 745.97,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 28.21,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 29.4,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 629.5,
       "status": "CLOSED",
-      "sessions_held": 426
+      "sessions_held": 427
     },
     {
       "symbol": "FORTIS",
@@ -414,16 +414,16 @@
       "weighted_entry": 689.48,
       "risk_per_share": 30.94,
       "target_2r": 751.36,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 27.92,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 29.1,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-07",
       "exit_price": 633.57,
       "status": "CLOSED",
-      "sessions_held": 438
+      "sessions_held": 439
     },
     {
       "symbol": "FORTIS",
@@ -453,16 +453,16 @@
       "weighted_entry": 672.93,
       "risk_per_share": 23.72,
       "target_2r": 720.37,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 31.07,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 32.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-05",
       "exit_date": "2024-11-06",
       "exit_price": 613.47,
       "status": "CLOSED",
-      "sessions_held": 527
+      "sessions_held": 528
     },
     {
       "symbol": "FORTIS",
@@ -492,23 +492,23 @@
       "weighted_entry": 628.92,
       "risk_per_share": 19.51,
       "target_2r": 667.93,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 40.24,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 41.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-06",
       "exit_date": "2024-08-07",
       "exit_price": 514.84,
       "status": "CLOSED",
-      "sessions_held": 599
+      "sessions_held": 600
     },
     {
       "symbol": "FORTIS",
       "company": "Fortis Healthcare Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 23.63; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.65, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.12x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 23.63,
+      "assessment_reason": "ADX(14) is 23.64; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.65, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.12x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 23.64,
       "plus_di14_signal": 21.65,
       "minus_di14_signal": 20.74,
       "adx_rising": false,
@@ -531,25 +531,25 @@
       "weighted_entry": 630.13,
       "risk_per_share": 27.36,
       "target_2r": 684.84,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 39.97,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 41.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-26",
       "exit_date": "2024-06-27",
       "exit_price": 481.03,
       "status": "CLOSED",
-      "sessions_held": 624
+      "sessions_held": 625
     },
     {
       "symbol": "FORTIS",
       "company": "Fortis Healthcare Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 18.91, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.06, showing improving trend strength. +DI (23.06) is above -DI (15.48), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.38x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 18.91,
-      "plus_di14_signal": 23.06,
-      "minus_di14_signal": 15.48,
+      "assessment_reason": "ADX(14) is 19.00, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.05, showing improving trend strength. +DI (23.09) is above -DI (15.50), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.38x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 19.0,
+      "plus_di14_signal": 23.09,
+      "minus_di14_signal": 15.5,
       "adx_rising": false,
       "relative_volume": 0.38,
       "breakout_5d": true,
@@ -570,16 +570,16 @@
       "weighted_entry": 436.09,
       "risk_per_share": 19.16,
       "target_2r": 474.41,
-      "latest_close": 882.0,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 102.25,
+      "latest_close": 890.15,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 104.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-19",
       "exit_date": "2024-04-22",
       "exit_price": 428.36,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     }
   ]
 }

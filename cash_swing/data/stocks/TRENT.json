@@ -1,14 +1,8 @@
 {
   "symbol": "TRENT",
   "company": "Trent Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 42.86,
-      "plus_di14": 25.08,
-      "minus_di14": 12.36
-    },
     {
       "date": "2026-12-10",
       "adx14": 41.13,
@@ -32,6 +26,12 @@
       "adx14": 34.46,
       "plus_di14": 18.86,
       "minus_di14": 20.19
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 32.5,
+      "plus_di14": 17.28,
+      "minus_di14": 19.91
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 3006.17,
       "risk_per_share": 98.92,
       "target_2r": 3204.01,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 6.59,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 4.07,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-07",
       "exit_date": "2026-12-08",
       "exit_price": 3323.7,
       "status": "CLOSED",
-      "sessions_held": 32
+      "sessions_held": 33
     },
     {
       "symbol": "TRENT",
@@ -102,16 +102,16 @@
       "weighted_entry": 3000.06,
       "risk_per_share": 95.68,
       "target_2r": 3191.42,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 6.8,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 4.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-19",
       "exit_date": "2026-10-21",
       "exit_price": 2880.0,
       "status": "CLOSED",
-      "sessions_held": 45
+      "sessions_held": 46
     },
     {
       "symbol": "TRENT",
@@ -141,16 +141,16 @@
       "weighted_entry": 3046.69,
       "risk_per_share": 72.06,
       "target_2r": 3190.82,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 5.17,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 2.69,
       "target_2r_touched": true,
       "hard_stop_date": "2026-08-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-07",
       "exit_price": 2985.94,
       "status": "CLOSED",
-      "sessions_held": 91
+      "sessions_held": 92
     },
     {
       "symbol": "TRENT",
@@ -180,16 +180,16 @@
       "weighted_entry": 3010.16,
       "risk_per_share": 113.44,
       "target_2r": 3237.04,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 6.45,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 3.93,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-07",
       "exit_date": "2026-07-08",
       "exit_price": 2921.0,
       "status": "CLOSED",
-      "sessions_held": 125
+      "sessions_held": 126
     },
     {
       "symbol": "TRENT",
@@ -219,16 +219,16 @@
       "weighted_entry": 2977.46,
       "risk_per_share": 91.15,
       "target_2r": 3159.75,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 7.62,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 5.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 2699.61,
       "status": "CLOSED",
-      "sessions_held": 141
+      "sessions_held": 142
     },
     {
       "symbol": "TRENT",
@@ -258,16 +258,16 @@
       "weighted_entry": 2726.25,
       "risk_per_share": 134.77,
       "target_2r": 2995.78,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 17.53,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 14.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 2752.6,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 171
     },
     {
       "symbol": "TRENT",
@@ -297,16 +297,16 @@
       "weighted_entry": 2776.94,
       "risk_per_share": 110.02,
       "target_2r": 2996.99,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 15.39,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 12.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 2705.87,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "TRENT",
@@ -336,16 +336,16 @@
       "weighted_entry": 2787.15,
       "risk_per_share": 109.81,
       "target_2r": 3006.77,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 14.96,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 12.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-01",
       "exit_date": "2026-01-02",
       "exit_price": 2862.44,
       "status": "CLOSED",
-      "sessions_held": 235
+      "sessions_held": 236
     },
     {
       "symbol": "TRENT",
@@ -375,16 +375,16 @@
       "weighted_entry": 3190.07,
       "risk_per_share": 154.77,
       "target_2r": 3499.61,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 0.44,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -1.93,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-08",
       "exit_date": "2025-09-09",
       "exit_price": 5322.14,
       "status": "CLOSED",
-      "sessions_held": 318
+      "sessions_held": 319
     },
     {
       "symbol": "TRENT",
@@ -414,16 +414,16 @@
       "weighted_entry": 3235.16,
       "risk_per_share": 174.65,
       "target_2r": 3584.47,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -0.96,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -3.3,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 5287.19,
       "status": "CLOSED",
-      "sessions_held": 329
+      "sessions_held": 330
     },
     {
       "symbol": "TRENT",
@@ -453,16 +453,16 @@
       "weighted_entry": 5399.57,
       "risk_per_share": 322.35,
       "target_2r": 6044.27,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -40.66,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -42.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 5113.99,
       "status": "CLOSED",
-      "sessions_held": 408
+      "sessions_held": 409
     },
     {
       "symbol": "TRENT",
@@ -481,7 +481,7 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2025-03-26",
       "entry_date": "2025-03-27",
-      "entry_price": 5348.01,
+      "entry_price": 5348.0,
       "atr14": 166.47,
       "initial_stop": 5139.92,
       "stage2_signal_date": "2025-05-21",
@@ -492,16 +492,16 @@
       "weighted_entry": 5409.38,
       "risk_per_share": 208.09,
       "target_2r": 5825.55,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -40.77,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -42.17,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 4996.33,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "TRENT",
@@ -531,16 +531,16 @@
       "weighted_entry": 7057.49,
       "risk_per_share": 254.45,
       "target_2r": 7566.4,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -54.6,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -55.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 6921.52,
       "status": "CLOSED",
-      "sessions_held": 500
+      "sessions_held": 501
     },
     {
       "symbol": "TRENT",
@@ -570,25 +570,25 @@
       "weighted_entry": 6622.09,
       "risk_per_share": 200.82,
       "target_2r": 7023.73,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -51.61,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -52.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-02",
       "exit_date": "2024-08-05",
       "exit_price": 5349.0,
       "status": "CLOSED",
-      "sessions_held": 590
+      "sessions_held": 591
     },
     {
       "symbol": "TRENT",
       "company": "Trent Ltd.",
-      "entry_assessment": "FAVOURABLE",
-      "assessment_reason": "ADX(14) is 25.21, above 25, indicating an established trend. ADX is rising versus the previous session by 1.17, showing improving trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 9.57x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 25.21,
-      "plus_di14_signal": 38.34,
-      "minus_di14_signal": 16.28,
+      "entry_assessment": "WAIT FOR CONFIRMATION",
+      "assessment_reason": "ADX(14) is 24.96; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 1.20, showing improving trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 9.57x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 24.96,
+      "plus_di14_signal": 38.43,
+      "minus_di14_signal": 16.24,
       "adx_rising": true,
       "relative_volume": 9.57,
       "breakout_5d": true,
@@ -609,16 +609,16 @@
       "weighted_entry": 5801.55,
       "risk_per_share": 183.06,
       "target_2r": 6167.68,
-      "latest_close": 3204.2,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -44.77,
+      "latest_close": 3128.5,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -46.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-26",
       "exit_date": "2024-02-27",
       "exit_price": 3855.11,
       "status": "CLOSED",
-      "sessions_held": 704
+      "sessions_held": 705
     }
   ]
 }

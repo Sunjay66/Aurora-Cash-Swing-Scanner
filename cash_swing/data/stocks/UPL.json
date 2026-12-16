@@ -1,14 +1,8 @@
 {
   "symbol": "UPL",
   "company": "UPL Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 11.44,
-      "plus_di14": 14.83,
-      "minus_di14": 21.08
-    },
     {
       "date": "2026-12-10",
       "adx14": 11.87,
@@ -32,6 +26,12 @@
       "adx14": 16.43,
       "plus_di14": 11.29,
       "minus_di14": 29.41
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 18.61,
+      "plus_di14": 10.81,
+      "minus_di14": 29.91
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 552.06,
       "risk_per_share": 24.88,
       "target_2r": 601.82,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -6.81,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -7.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-25",
       "exit_date": "2026-11-26",
       "exit_price": 558.4,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "UPL",
@@ -102,16 +102,16 @@
       "weighted_entry": 571.19,
       "risk_per_share": 21.57,
       "target_2r": 614.32,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -9.93,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -10.57,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-24",
       "exit_date": "2026-07-27",
       "exit_price": 605.45,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "UPL",
@@ -141,16 +141,16 @@
       "weighted_entry": 578.99,
       "risk_per_share": 23.31,
       "target_2r": 625.6,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -11.15,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -11.78,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-02",
       "exit_date": "2026-06-03",
       "exit_price": 635.15,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 139
     },
     {
       "symbol": "UPL",
@@ -180,16 +180,16 @@
       "weighted_entry": 579.31,
       "risk_per_share": 29.69,
       "target_2r": 638.7,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -11.2,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -11.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 637.43,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "UPL",
@@ -219,16 +219,16 @@
       "weighted_entry": 597.88,
       "risk_per_share": 28.91,
       "target_2r": 655.7,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -13.95,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -14.56,
       "target_2r_touched": true,
       "hard_stop_date": "2026-02-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-23",
       "exit_price": 707.9,
       "status": "CLOSED",
-      "sessions_held": 200
+      "sessions_held": 201
     },
     {
       "symbol": "UPL",
@@ -258,16 +258,16 @@
       "weighted_entry": 710.14,
       "risk_per_share": 16.42,
       "target_2r": 742.99,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -27.56,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -28.07,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-19",
       "exit_date": "2025-11-20",
       "exit_price": 750.73,
       "status": "CLOSED",
-      "sessions_held": 279
+      "sessions_held": 280
     },
     {
       "symbol": "UPL",
@@ -297,16 +297,16 @@
       "weighted_entry": 710.22,
       "risk_per_share": 27.83,
       "target_2r": 765.89,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -27.56,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -28.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-02",
       "exit_date": "2025-09-03",
       "exit_price": 711.12,
       "status": "CLOSED",
-      "sessions_held": 326
+      "sessions_held": 327
     },
     {
       "symbol": "UPL",
@@ -336,16 +336,16 @@
       "weighted_entry": 635.52,
       "risk_per_share": 13.77,
       "target_2r": 663.06,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -19.05,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -19.62,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-26",
       "exit_price": 624.85,
       "status": "CLOSED",
-      "sessions_held": 364
+      "sessions_held": 365
     },
     {
       "symbol": "UPL",
@@ -375,16 +375,16 @@
       "weighted_entry": 640.88,
       "risk_per_share": 27.55,
       "target_2r": 695.99,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -19.73,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -20.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 649.71,
       "status": "CLOSED",
-      "sessions_held": 413
+      "sessions_held": 414
     },
     {
       "symbol": "UPL",
@@ -414,16 +414,16 @@
       "weighted_entry": 638.19,
       "risk_per_share": 22.22,
       "target_2r": 682.63,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -19.39,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -19.96,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-28",
       "exit_price": 614.68,
       "status": "CLOSED",
-      "sessions_held": 429
+      "sessions_held": 430
     },
     {
       "symbol": "UPL",
@@ -453,16 +453,16 @@
       "weighted_entry": 543.16,
       "risk_per_share": 19.34,
       "target_2r": 581.83,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -5.29,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -5.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-22",
       "exit_date": "2025-01-23",
       "exit_price": 532.43,
       "status": "CLOSED",
-      "sessions_held": 477
+      "sessions_held": 478
     },
     {
       "symbol": "UPL",
@@ -492,16 +492,16 @@
       "weighted_entry": 545.68,
       "risk_per_share": 28.4,
       "target_2r": 602.48,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -5.72,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -6.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-09",
       "exit_date": "2024-12-10",
       "exit_price": 544.55,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "UPL",
@@ -531,16 +531,16 @@
       "weighted_entry": 546.79,
       "risk_per_share": 21.86,
       "target_2r": 590.52,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -5.91,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -6.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 593.86,
       "status": "CLOSED",
-      "sessions_held": 576
+      "sessions_held": 577
     },
     {
       "symbol": "UPL",
@@ -570,16 +570,16 @@
       "weighted_entry": 548.1,
       "risk_per_share": 22.1,
       "target_2r": 592.31,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -6.14,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -6.81,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-14",
       "exit_price": 533.39,
       "status": "CLOSED",
-      "sessions_held": 580
+      "sessions_held": 581
     },
     {
       "symbol": "UPL",
@@ -609,24 +609,24 @@
       "weighted_entry": 549.97,
       "risk_per_share": 18.6,
       "target_2r": 587.18,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -6.46,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -7.12,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-02",
       "exit_price": 543.75,
       "status": "CLOSED",
-      "sessions_held": 588
+      "sessions_held": 589
     },
     {
       "symbol": "UPL",
       "company": "UPL Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 15.75, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.78, showing improving trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 7.56x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 15.75,
-      "plus_di14_signal": 35.16,
+      "assessment_reason": "ADX(14) is 15.78, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.78, showing improving trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 7.56x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 15.78,
+      "plus_di14_signal": 35.17,
       "minus_di14_signal": 20.7,
       "adx_rising": true,
       "relative_volume": 7.56,
@@ -648,25 +648,25 @@
       "weighted_entry": 509.42,
       "risk_per_share": 19.09,
       "target_2r": 547.59,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 0.99,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 0.27,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-14",
       "exit_price": 501.94,
       "status": "CLOSED",
-      "sessions_held": 642
+      "sessions_held": 643
     },
     {
       "symbol": "UPL",
       "company": "UPL Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 21.88; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.22, showing weakening trend strength. +DI (30.32) is above -DI (20.65), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.86x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 21.88,
-      "plus_di14_signal": 30.32,
-      "minus_di14_signal": 20.65,
+      "assessment_reason": "ADX(14) is 22.09; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.24, showing weakening trend strength. +DI (30.33) is above -DI (20.66), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.86x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 22.09,
+      "plus_di14_signal": 30.33,
+      "minus_di14_signal": 20.66,
       "adx_rising": false,
       "relative_volume": 1.86,
       "breakout_5d": true,
@@ -687,16 +687,16 @@
       "weighted_entry": 501.51,
       "risk_per_share": 17.04,
       "target_2r": 535.59,
-      "latest_close": 514.45,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 2.58,
+      "latest_close": 510.8,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 1.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 478.4,
       "status": "CLOSED",
-      "sessions_held": 666
+      "sessions_held": 667
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "AUBANK",
   "company": "AU Small Finance Bank Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 19.17,
-      "plus_di14": 20.6,
-      "minus_di14": 17.82
-    },
     {
       "date": "2026-12-10",
       "adx14": 17.82,
@@ -32,6 +26,12 @@
       "adx14": 15.6,
       "plus_di14": 18.59,
       "minus_di14": 17.01
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 14.51,
+      "plus_di14": 17.8,
+      "minus_di14": 17.67
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 967.0,
       "risk_per_share": 42.85,
       "target_2r": 1052.7,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -1.07,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -0.93,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 977.8,
       "status": "CLOSED",
-      "sessions_held": 21
+      "sessions_held": 22
     },
     {
       "symbol": "AUBANK",
@@ -102,16 +102,16 @@
       "weighted_entry": 1035.0,
       "risk_per_share": 34.99,
       "target_2r": 1104.99,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -7.57,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -7.44,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-17",
       "exit_date": "2026-08-18",
       "exit_price": 1071.0,
       "status": "CLOSED",
-      "sessions_held": 93
+      "sessions_held": 94
     },
     {
       "symbol": "AUBANK",
@@ -141,16 +141,16 @@
       "weighted_entry": 1037.99,
       "risk_per_share": 37.19,
       "target_2r": 1112.37,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -7.83,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -7.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 1037.79,
       "status": "CLOSED",
-      "sessions_held": 125
+      "sessions_held": 126
     },
     {
       "symbol": "AUBANK",
@@ -180,16 +180,16 @@
       "weighted_entry": 988.03,
       "risk_per_share": 49.39,
       "target_2r": 1086.82,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -3.17,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -3.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-28",
       "exit_date": "2026-04-29",
       "exit_price": 1029.5,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "AUBANK",
@@ -219,16 +219,16 @@
       "weighted_entry": 1000.19,
       "risk_per_share": 39.68,
       "target_2r": 1079.54,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": -4.35,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": -4.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-11",
       "exit_date": "2026-02-12",
       "exit_price": 989.29,
       "status": "CLOSED",
-      "sessions_held": 208
+      "sessions_held": 209
     },
     {
       "symbol": "AUBANK",
@@ -258,16 +258,16 @@
       "weighted_entry": 760.36,
       "risk_per_share": 17.57,
       "target_2r": 795.49,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 25.82,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 25.99,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-29",
       "exit_price": 731.21,
       "status": "CLOSED",
-      "sessions_held": 300
+      "sessions_held": 301
     },
     {
       "symbol": "AUBANK",
@@ -297,16 +297,16 @@
       "weighted_entry": 608.03,
       "risk_per_share": 22.21,
       "target_2r": 652.45,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 57.35,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 57.56,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 546.09,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 425
     },
     {
       "symbol": "AUBANK",
@@ -336,16 +336,16 @@
       "weighted_entry": 613.89,
       "risk_per_share": 24.64,
       "target_2r": 663.17,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 55.84,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 56.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-23",
       "exit_date": "2025-01-24",
       "exit_price": 577.18,
       "status": "CLOSED",
-      "sessions_held": 473
+      "sessions_held": 474
     },
     {
       "symbol": "AUBANK",
@@ -375,23 +375,23 @@
       "weighted_entry": 667.74,
       "risk_per_share": 16.0,
       "target_2r": 699.74,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 43.27,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 43.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 725.4,
       "status": "CLOSED",
-      "sessions_held": 568
+      "sessions_held": 569
     },
     {
       "symbol": "AUBANK",
       "company": "AU Small Finance Bank Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 19.48, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.10, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.60x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 19.48,
+      "assessment_reason": "ADX(14) is 19.49, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.10, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.60x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 19.49,
       "plus_di14_signal": 20.93,
       "minus_di14_signal": 18.84,
       "adx_rising": false,
@@ -414,24 +414,24 @@
       "weighted_entry": 666.69,
       "risk_per_share": 19.39,
       "target_2r": 705.47,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 43.5,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 43.7,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 616.65,
       "status": "CLOSED",
-      "sessions_held": 633
+      "sessions_held": 634
     },
     {
       "symbol": "AUBANK",
       "company": "AU Small Finance Bank Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 29.38, above 25, indicating an established trend. ADX is falling versus the previous session by 0.89, showing weakening trend strength. +DI (23.62) is above -DI (16.49), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 3.49x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 29.38,
-      "plus_di14_signal": 23.62,
+      "assessment_reason": "ADX(14) is 29.45, above 25, indicating an established trend. ADX is falling versus the previous session by 0.89, showing weakening trend strength. +DI (23.65) is above -DI (16.49), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 3.49x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 29.45,
+      "plus_di14_signal": 23.65,
       "minus_di14_signal": 16.49,
       "adx_rising": false,
       "relative_volume": 3.49,
@@ -445,24 +445,24 @@
       "entry_price": 617.66,
       "atr14": 15.67,
       "initial_stop": 598.08,
-      "stage2_signal_date": "2024-05-09",
-      "stage2_entry_date": "2024-05-10",
-      "stage2_entry_price": 627.62,
+      "stage2_signal_date": "2024-05-08",
+      "stage2_entry_date": "2024-05-09",
+      "stage2_entry_price": 624.63,
       "quantity_stage1": 80,
-      "quantity_stage2": 238,
-      "weighted_entry": 625.11,
+      "quantity_stage2": 240,
+      "weighted_entry": 622.89,
       "risk_per_share": 19.58,
-      "target_2r": 664.28,
-      "latest_close": 956.7,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 53.04,
+      "target_2r": 662.05,
+      "latest_close": 958.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 53.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 618.16,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     }
   ]
 }

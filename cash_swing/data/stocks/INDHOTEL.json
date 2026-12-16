@@ -1,14 +1,8 @@
 {
   "symbol": "INDHOTEL",
   "company": "Indian Hotels Co. Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 47.03,
-      "plus_di14": 32.08,
-      "minus_di14": 11.05
-    },
     {
       "date": "2026-12-10",
       "adx14": 47.02,
@@ -32,6 +26,12 @@
       "adx14": 44.22,
       "plus_di14": 23.84,
       "minus_di14": 11.82
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 43.34,
+      "plus_di14": 22.69,
+      "minus_di14": 11.73
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 746.5,
       "risk_per_share": 21.43,
       "target_2r": 789.37,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 22.09,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 21.23,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 875.05,
       "status": "CLOSED",
-      "sessions_held": 40
+      "sessions_held": 41
     },
     {
       "symbol": "INDHOTEL",
@@ -102,16 +102,16 @@
       "weighted_entry": 736.65,
       "risk_per_share": 20.67,
       "target_2r": 777.98,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 23.72,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 22.85,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 715.98,
       "status": "CLOSED",
-      "sessions_held": 47
+      "sessions_held": 48
     },
     {
       "symbol": "INDHOTEL",
@@ -141,16 +141,16 @@
       "weighted_entry": 749.4,
       "risk_per_share": 20.57,
       "target_2r": 790.54,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 21.62,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 20.76,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-24",
       "exit_price": 728.83,
       "status": "CLOSED",
-      "sessions_held": 57
+      "sessions_held": 58
     },
     {
       "symbol": "INDHOTEL",
@@ -180,16 +180,16 @@
       "weighted_entry": 662.62,
       "risk_per_share": 30.08,
       "target_2r": 722.79,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 37.54,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 36.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 634.03,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "INDHOTEL",
@@ -219,16 +219,16 @@
       "weighted_entry": 678.21,
       "risk_per_share": 22.49,
       "target_2r": 723.19,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 34.38,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 33.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-16",
       "exit_date": "2026-02-17",
       "exit_price": 687.94,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "INDHOTEL",
@@ -258,16 +258,16 @@
       "weighted_entry": 743.61,
       "risk_per_share": 18.05,
       "target_2r": 779.71,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 22.56,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 21.7,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-30",
       "exit_price": 722.35,
       "status": "CLOSED",
-      "sessions_held": 241
+      "sessions_held": 242
     },
     {
       "symbol": "INDHOTEL",
@@ -297,16 +297,16 @@
       "weighted_entry": 741.41,
       "risk_per_share": 17.76,
       "target_2r": 776.93,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 22.93,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 22.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-16",
       "exit_date": "2025-12-17",
       "exit_price": 718.35,
       "status": "CLOSED",
-      "sessions_held": 247
+      "sessions_held": 248
     },
     {
       "symbol": "INDHOTEL",
@@ -336,16 +336,16 @@
       "weighted_entry": 742.17,
       "risk_per_share": 17.05,
       "target_2r": 776.26,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 22.8,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 21.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-03",
       "exit_date": "2025-12-04",
       "exit_price": 730.75,
       "status": "CLOSED",
-      "sessions_held": 258
+      "sessions_held": 259
     },
     {
       "symbol": "INDHOTEL",
@@ -375,16 +375,16 @@
       "weighted_entry": 744.37,
       "risk_per_share": 13.67,
       "target_2r": 771.71,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 22.44,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 21.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 738.51,
       "status": "CLOSED",
-      "sessions_held": 278
+      "sessions_held": 279
     },
     {
       "symbol": "INDHOTEL",
@@ -414,16 +414,16 @@
       "weighted_entry": 795.84,
       "risk_per_share": 17.18,
       "target_2r": 830.19,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 14.52,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 777.74,
       "status": "CLOSED",
-      "sessions_held": 329
+      "sessions_held": 330
     },
     {
       "symbol": "INDHOTEL",
@@ -453,16 +453,16 @@
       "weighted_entry": 798.0,
       "risk_per_share": 16.86,
       "target_2r": 831.72,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 14.21,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.41,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-22",
       "exit_price": 756.69,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "INDHOTEL",
@@ -492,16 +492,16 @@
       "weighted_entry": 797.42,
       "risk_per_share": 22.46,
       "target_2r": 842.34,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 14.29,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-27",
       "exit_date": "2025-06-30",
       "exit_price": 765.49,
       "status": "CLOSED",
-      "sessions_held": 363
+      "sessions_held": 364
     },
     {
       "symbol": "INDHOTEL",
@@ -531,16 +531,16 @@
       "weighted_entry": 798.94,
       "risk_per_share": 18.82,
       "target_2r": 836.58,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 14.08,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.27,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-11",
       "exit_price": 758.42,
       "status": "CLOSED",
-      "sessions_held": 376
+      "sessions_held": 377
     },
     {
       "symbol": "INDHOTEL",
@@ -570,16 +570,16 @@
       "weighted_entry": 827.61,
       "risk_per_share": 24.05,
       "target_2r": 875.7,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 10.12,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 9.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-27",
       "exit_date": "2025-03-28",
       "exit_price": 787.72,
       "status": "CLOSED",
-      "sessions_held": 430
+      "sessions_held": 431
     },
     {
       "symbol": "INDHOTEL",
@@ -609,16 +609,16 @@
       "weighted_entry": 835.09,
       "risk_per_share": 38.26,
       "target_2r": 911.61,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 9.14,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 8.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-06",
       "exit_date": "2025-02-07",
       "exit_price": 789.06,
       "status": "CLOSED",
-      "sessions_held": 457
+      "sessions_held": 458
     },
     {
       "symbol": "INDHOTEL",
@@ -648,16 +648,16 @@
       "weighted_entry": 812.92,
       "risk_per_share": 29.72,
       "target_2r": 872.36,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 12.12,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 11.33,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 850.7,
       "status": "CLOSED",
-      "sessions_held": 518
+      "sessions_held": 519
     },
     {
       "symbol": "INDHOTEL",
@@ -687,16 +687,16 @@
       "weighted_entry": 800.5,
       "risk_per_share": 25.69,
       "target_2r": 851.89,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 13.85,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 680.76,
       "status": "CLOSED",
-      "sessions_held": 540
+      "sessions_held": 541
     },
     {
       "symbol": "INDHOTEL",
@@ -726,16 +726,16 @@
       "weighted_entry": 782.47,
       "risk_per_share": 21.98,
       "target_2r": 826.42,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 16.48,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 15.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 680.96,
       "status": "CLOSED",
-      "sessions_held": 573
+      "sessions_held": 574
     },
     {
       "symbol": "INDHOTEL",
@@ -765,16 +765,16 @@
       "weighted_entry": 776.35,
       "risk_per_share": 22.54,
       "target_2r": 821.42,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 17.4,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 16.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-02",
       "exit_date": "2024-08-05",
       "exit_price": 606.71,
       "status": "CLOSED",
-      "sessions_held": 593
+      "sessions_held": 594
     },
     {
       "symbol": "INDHOTEL",
@@ -804,25 +804,25 @@
       "weighted_entry": 760.37,
       "risk_per_share": 26.4,
       "target_2r": 813.18,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 19.86,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 19.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-27",
       "exit_date": "2024-06-28",
       "exit_price": 624.87,
       "status": "CLOSED",
-      "sessions_held": 624
+      "sessions_held": 625
     },
     {
       "symbol": "INDHOTEL",
       "company": "Indian Hotels Co. Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 35.40, above 25, indicating an established trend. ADX is falling versus the previous session by 1.40, showing weakening trend strength. +DI (15.32) is below -DI (21.69); bullish directional confirmation is absent. Relative volume is only 0.38x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 35.4,
-      "plus_di14_signal": 15.32,
-      "minus_di14_signal": 21.69,
+      "assessment_reason": "ADX(14) is 35.31, above 25, indicating an established trend. ADX is falling versus the previous session by 1.39, showing weakening trend strength. +DI (15.25) is below -DI (21.62); bullish directional confirmation is absent. Relative volume is only 0.38x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 35.31,
+      "plus_di14_signal": 15.25,
+      "minus_di14_signal": 21.62,
       "adx_rising": false,
       "relative_volume": 0.38,
       "breakout_5d": false,
@@ -843,16 +843,16 @@
       "weighted_entry": 747.87,
       "risk_per_share": 22.11,
       "target_2r": 792.09,
-      "latest_close": 911.4,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 21.87,
+      "latest_close": 905.0,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 21.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-22",
       "exit_date": "2024-03-26",
       "exit_price": 543.38,
       "status": "CLOSED",
-      "sessions_held": 674
+      "sessions_held": 675
     }
   ]
 }

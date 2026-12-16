@@ -1,14 +1,8 @@
 {
   "symbol": "GROWW",
   "company": "Billionbrains Garage Ventures Ltd.",
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-09",
-      "adx14": 40.61,
-      "plus_di14": 32.39,
-      "minus_di14": 8.28
-    },
     {
       "date": "2026-12-10",
       "adx14": 41.23,
@@ -32,6 +26,12 @@
       "adx14": 41.61,
       "plus_di14": 25.34,
       "minus_di14": 10.74
+    },
+    {
+      "date": "2026-12-16",
+      "adx14": 41.91,
+      "plus_di14": 27.05,
+      "minus_di14": 10.08
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 207.34,
       "risk_per_share": 8.27,
       "target_2r": 223.88,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 12.95,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.84,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 220.0,
       "status": "CLOSED",
-      "sessions_held": 29
+      "sessions_held": 30
     },
     {
       "symbol": "GROWW",
@@ -102,16 +102,16 @@
       "weighted_entry": 206.53,
       "risk_per_share": 6.92,
       "target_2r": 220.37,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 13.39,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 14.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-21",
       "exit_date": "2026-10-22",
       "exit_price": 190.0,
       "status": "CLOSED",
-      "sessions_held": 44
+      "sessions_held": 45
     },
     {
       "symbol": "GROWW",
@@ -141,16 +141,16 @@
       "weighted_entry": 208.21,
       "risk_per_share": 6.64,
       "target_2r": 221.5,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 12.47,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.37,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-16",
       "exit_price": 193.56,
       "status": "CLOSED",
-      "sessions_held": 62
+      "sessions_held": 63
     },
     {
       "symbol": "GROWW",
@@ -180,16 +180,16 @@
       "weighted_entry": 208.15,
       "risk_per_share": 6.55,
       "target_2r": 221.25,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 12.51,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 13.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-26",
       "exit_date": "2026-08-27",
       "exit_price": 195.9,
       "status": "CLOSED",
-      "sessions_held": 75
+      "sessions_held": 76
     },
     {
       "symbol": "GROWW",
@@ -219,16 +219,16 @@
       "weighted_entry": 208.93,
       "risk_per_share": 7.76,
       "target_2r": 224.45,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 12.09,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 12.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-22",
       "exit_date": "2026-06-23",
       "exit_price": 198.0,
       "status": "CLOSED",
-      "sessions_held": 126
+      "sessions_held": 127
     },
     {
       "symbol": "GROWW",
@@ -258,16 +258,16 @@
       "weighted_entry": 198.19,
       "risk_per_share": 8.46,
       "target_2r": 215.1,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 18.16,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 19.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-06",
       "exit_date": "2026-05-07",
       "exit_price": 212.0,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 173
     },
     {
       "symbol": "GROWW",
@@ -297,16 +297,16 @@
       "weighted_entry": 166.29,
       "risk_per_share": 9.13,
       "target_2r": 184.55,
-      "latest_close": 234.18,
-      "latest_date": "2026-12-15",
-      "unrealised_return_pct": 40.82,
+      "latest_close": 236.04,
+      "latest_date": "2026-12-16",
+      "unrealised_return_pct": 41.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-31",
       "exit_date": "2026-01-01",
       "exit_price": 156.23,
       "status": "CLOSED",
-      "sessions_held": 241
+      "sessions_held": 242
     }
   ]
 }
