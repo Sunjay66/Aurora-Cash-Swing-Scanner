@@ -1,14 +1,8 @@
 {
   "symbol": "AUROPHARMA",
   "company": "Aurobindo Pharma Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 38.94,
-      "plus_di14": 28.16,
-      "minus_di14": 12.54
-    },
     {
       "date": "2026-12-11",
       "adx14": 38.9,
@@ -32,6 +26,12 @@
       "adx14": 39.28,
       "plus_di14": 25.69,
       "minus_di14": 13.54
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 38.54,
+      "plus_di14": 23.45,
+      "minus_di14": 12.92
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1691.59,
       "risk_per_share": 55.25,
       "target_2r": 1802.09,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 11.26,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.27,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-27",
       "exit_date": "2026-11-30",
       "exit_price": 1799.8,
       "status": "CLOSED",
-      "sessions_held": 29
+      "sessions_held": 30
     },
     {
       "symbol": "AUROPHARMA",
@@ -102,16 +102,16 @@
       "weighted_entry": 1686.11,
       "risk_per_share": 44.27,
       "target_2r": 1774.65,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 11.62,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-13",
       "exit_date": "2026-10-14",
       "exit_price": 1677.65,
       "status": "CLOSED",
-      "sessions_held": 45
+      "sessions_held": 46
     },
     {
       "symbol": "AUROPHARMA",
@@ -141,16 +141,16 @@
       "weighted_entry": 1486.57,
       "risk_per_share": 46.84,
       "target_2r": 1580.25,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 26.6,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 28.89,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 1549.13,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "AUROPHARMA",
@@ -180,16 +180,16 @@
       "weighted_entry": 1473.42,
       "risk_per_share": 48.77,
       "target_2r": 1570.96,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 27.73,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 30.04,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-15",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-15",
       "exit_price": 1424.65,
       "status": "CLOSED",
-      "sessions_held": 128
+      "sessions_held": 129
     },
     {
       "symbol": "AUROPHARMA",
@@ -219,16 +219,16 @@
       "weighted_entry": 1218.62,
       "risk_per_share": 54.88,
       "target_2r": 1328.39,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 54.44,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 57.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-18",
       "exit_date": "2026-03-19",
       "exit_price": 1250.26,
       "status": "CLOSED",
-      "sessions_held": 197
+      "sessions_held": 198
     },
     {
       "symbol": "AUROPHARMA",
@@ -258,16 +258,16 @@
       "weighted_entry": 1211.38,
       "risk_per_share": 45.44,
       "target_2r": 1302.27,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 55.36,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 58.17,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-04",
       "exit_price": 1176.03,
       "status": "CLOSED",
-      "sessions_held": 213
+      "sessions_held": 214
     },
     {
       "symbol": "AUROPHARMA",
@@ -297,16 +297,16 @@
       "weighted_entry": 1209.93,
       "risk_per_share": 28.71,
       "target_2r": 1267.36,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 55.55,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 58.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 1201.45,
       "status": "CLOSED",
-      "sessions_held": 233
+      "sessions_held": 234
     },
     {
       "symbol": "AUROPHARMA",
@@ -336,16 +336,16 @@
       "weighted_entry": 1208.45,
       "risk_per_share": 28.79,
       "target_2r": 1266.03,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 55.74,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 58.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-26",
       "exit_date": "2025-12-29",
       "exit_price": 1201.65,
       "status": "CLOSED",
-      "sessions_held": 243
+      "sessions_held": 244
     },
     {
       "symbol": "AUROPHARMA",
@@ -375,16 +375,16 @@
       "weighted_entry": 1179.29,
       "risk_per_share": 30.63,
       "target_2r": 1240.54,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 59.59,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 62.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-07",
       "exit_date": "2025-11-10",
       "exit_price": 1121.85,
       "status": "CLOSED",
-      "sessions_held": 279
+      "sessions_held": 280
     },
     {
       "symbol": "AUROPHARMA",
@@ -414,16 +414,16 @@
       "weighted_entry": 1113.79,
       "risk_per_share": 31.36,
       "target_2r": 1176.52,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 68.97,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 72.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 1087.98,
       "status": "CLOSED",
-      "sessions_held": 309
+      "sessions_held": 310
     },
     {
       "symbol": "AUROPHARMA",
@@ -453,16 +453,16 @@
       "weighted_entry": 1127.83,
       "risk_per_share": 27.76,
       "target_2r": 1183.35,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 66.87,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 69.89,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-01",
       "exit_price": 1113.61,
       "status": "CLOSED",
-      "sessions_held": 339
+      "sessions_held": 340
     },
     {
       "symbol": "AUROPHARMA",
@@ -492,16 +492,16 @@
       "weighted_entry": 1128.26,
       "risk_per_share": 35.42,
       "target_2r": 1199.1,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 66.81,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 69.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-18",
       "exit_date": "2025-07-21",
       "exit_price": 1130.46,
       "status": "CLOSED",
-      "sessions_held": 350
+      "sessions_held": 351
     },
     {
       "symbol": "AUROPHARMA",
@@ -531,16 +531,16 @@
       "weighted_entry": 1136.8,
       "risk_per_share": 34.68,
       "target_2r": 1206.17,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 65.55,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 68.55,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-08",
       "exit_price": 1144.41,
       "status": "CLOSED",
-      "sessions_held": 357
+      "sessions_held": 358
     },
     {
       "symbol": "AUROPHARMA",
@@ -570,16 +570,16 @@
       "weighted_entry": 1234.4,
       "risk_per_share": 72.82,
       "target_2r": 1380.05,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 52.46,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 55.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-02",
       "exit_date": "2025-05-05",
       "exit_price": 1210.85,
       "status": "CLOSED",
-      "sessions_held": 410
+      "sessions_held": 411
     },
     {
       "symbol": "AUROPHARMA",
@@ -609,16 +609,16 @@
       "weighted_entry": 1227.91,
       "risk_per_share": 36.58,
       "target_2r": 1301.06,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 53.27,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 56.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-26",
       "exit_date": "2025-03-27",
       "exit_price": 1141.38,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "AUROPHARMA",
@@ -648,16 +648,16 @@
       "weighted_entry": 1258.99,
       "risk_per_share": 40.35,
       "target_2r": 1339.69,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 49.48,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 52.19,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-07",
       "exit_date": "2025-01-08",
       "exit_price": 1292.29,
       "status": "CLOSED",
-      "sessions_held": 485
+      "sessions_held": 486
     },
     {
       "symbol": "AUROPHARMA",
@@ -687,16 +687,16 @@
       "weighted_entry": 1247.75,
       "risk_per_share": 38.66,
       "target_2r": 1325.07,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 50.83,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 53.56,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-06",
       "exit_date": "2024-08-07",
       "exit_price": 1405.98,
       "status": "CLOSED",
-      "sessions_held": 606
+      "sessions_held": 607
     },
     {
       "symbol": "AUROPHARMA",
@@ -726,16 +726,16 @@
       "weighted_entry": 1097.18,
       "risk_per_share": 46.03,
       "target_2r": 1189.24,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 71.53,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 74.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 1066.94,
       "status": "CLOSED",
-      "sessions_held": 670
+      "sessions_held": 671
     },
     {
       "symbol": "AUROPHARMA",
@@ -765,16 +765,16 @@
       "weighted_entry": 1089.3,
       "risk_per_share": 36.26,
       "target_2r": 1161.81,
-      "latest_close": 1882.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 72.77,
+      "latest_close": 1916.1,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 75.9,
       "target_2r_touched": false,
       "hard_stop_date": "2024-03-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-03-06",
       "exit_price": 1036.89,
       "status": "CLOSED",
-      "sessions_held": 685
+      "sessions_held": 686
     }
   ]
 }

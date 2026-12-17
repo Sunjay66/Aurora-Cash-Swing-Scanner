@@ -1,14 +1,8 @@
 {
   "symbol": "KOTAKBANK",
   "company": "Kotak Mahindra Bank Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 65.46,
-      "plus_di14": 28.77,
-      "minus_di14": 8.49
-    },
     {
       "date": "2026-12-11",
       "adx14": 63.79,
@@ -32,6 +26,12 @@
       "adx14": 59.69,
       "plus_di14": 23.55,
       "minus_di14": 9.79
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 58.37,
+      "plus_di14": 22.4,
+      "minus_di14": 9.31
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 418.0,
       "risk_per_share": 11.91,
       "target_2r": 441.81,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 23.68,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 24.14,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-21",
       "exit_date": "2026-10-22",
       "exit_price": 435.2,
       "status": "CLOSED",
-      "sessions_held": 50
+      "sessions_held": 51
     },
     {
       "symbol": "KOTAKBANK",
@@ -102,16 +102,16 @@
       "weighted_entry": 394.16,
       "risk_per_share": 10.15,
       "target_2r": 414.47,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 31.16,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 31.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-07",
       "exit_date": "2026-08-10",
       "exit_price": 388.0,
       "status": "CLOSED",
-      "sessions_held": 94
+      "sessions_held": 95
     },
     {
       "symbol": "KOTAKBANK",
@@ -141,16 +141,16 @@
       "weighted_entry": 401.6,
       "risk_per_share": 10.21,
       "target_2r": 422.01,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 28.74,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 29.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-29",
       "exit_date": "2026-06-30",
       "exit_price": 394.82,
       "status": "CLOSED",
-      "sessions_held": 129
+      "sessions_held": 130
     },
     {
       "symbol": "KOTAKBANK",
@@ -180,16 +180,16 @@
       "weighted_entry": 399.65,
       "risk_per_share": 11.83,
       "target_2r": 423.31,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 29.36,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 29.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 377.25,
       "status": "CLOSED",
-      "sessions_held": 152
+      "sessions_held": 153
     },
     {
       "symbol": "KOTAKBANK",
@@ -219,16 +219,16 @@
       "weighted_entry": 399.39,
       "risk_per_share": 11.36,
       "target_2r": 422.12,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 29.45,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 29.92,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-04",
       "exit_price": 365.98,
       "status": "CLOSED",
-      "sessions_held": 158
+      "sessions_held": 159
     },
     {
       "symbol": "KOTAKBANK",
@@ -258,16 +258,16 @@
       "weighted_entry": 401.07,
       "risk_per_share": 13.76,
       "target_2r": 428.58,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 28.91,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 29.38,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 369.41,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "KOTAKBANK",
@@ -297,16 +297,16 @@
       "weighted_entry": 412.42,
       "risk_per_share": 12.69,
       "target_2r": 437.79,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.36,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 25.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 418.28,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "KOTAKBANK",
@@ -336,16 +336,16 @@
       "weighted_entry": 412.11,
       "risk_per_share": 7.51,
       "target_2r": 427.14,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.45,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 25.91,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-09",
       "exit_date": "2025-12-10",
       "exit_price": 425.27,
       "status": "CLOSED",
-      "sessions_held": 257
+      "sessions_held": 258
     },
     {
       "symbol": "KOTAKBANK",
@@ -375,16 +375,16 @@
       "weighted_entry": 420.64,
       "risk_per_share": 7.22,
       "target_2r": 435.08,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 22.91,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 23.36,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-23",
       "exit_price": 402.08,
       "status": "CLOSED",
-      "sessions_held": 307
+      "sessions_held": 308
     },
     {
       "symbol": "KOTAKBANK",
@@ -414,16 +414,16 @@
       "weighted_entry": 425.56,
       "risk_per_share": 8.52,
       "target_2r": 442.6,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 21.49,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 21.93,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-13",
       "exit_price": 413.21,
       "status": "CLOSED",
-      "sessions_held": 376
+      "sessions_held": 377
     },
     {
       "symbol": "KOTAKBANK",
@@ -453,16 +453,16 @@
       "weighted_entry": 413.4,
       "risk_per_share": 12.0,
       "target_2r": 437.41,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.06,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 25.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-03",
       "exit_date": "2025-02-04",
       "exit_price": 377.12,
       "status": "CLOSED",
-      "sessions_held": 471
+      "sessions_held": 472
     },
     {
       "symbol": "KOTAKBANK",
@@ -492,16 +492,16 @@
       "weighted_entry": 376.6,
       "risk_per_share": 9.88,
       "target_2r": 396.36,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 37.28,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 37.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-17",
       "exit_date": "2025-01-20",
       "exit_price": 376.91,
       "status": "CLOSED",
-      "sessions_held": 473
+      "sessions_held": 474
     },
     {
       "symbol": "KOTAKBANK",
@@ -531,16 +531,16 @@
       "weighted_entry": 362.1,
       "risk_per_share": 8.03,
       "target_2r": 378.16,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 42.78,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 356.37,
       "status": "CLOSED",
-      "sessions_held": 484
+      "sessions_held": 485
     },
     {
       "symbol": "KOTAKBANK",
@@ -570,16 +570,16 @@
       "weighted_entry": 360.76,
       "risk_per_share": 7.08,
       "target_2r": 374.92,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 43.31,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 350.66,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "KOTAKBANK",
@@ -609,16 +609,16 @@
       "weighted_entry": 361.25,
       "risk_per_share": 7.56,
       "target_2r": 376.38,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 43.12,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-28",
       "exit_date": "2024-11-29",
       "exit_price": 350.39,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "KOTAKBANK",
@@ -648,16 +648,16 @@
       "weighted_entry": 366.27,
       "risk_per_share": 10.81,
       "target_2r": 387.88,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 41.15,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 41.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 372.53,
       "status": "CLOSED",
-      "sessions_held": 539
+      "sessions_held": 540
     },
     {
       "symbol": "KOTAKBANK",
@@ -687,16 +687,16 @@
       "weighted_entry": 363.94,
       "risk_per_share": 5.87,
       "target_2r": 375.69,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 42.05,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 42.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-27",
       "exit_date": "2024-09-30",
       "exit_price": 370.27,
       "status": "CLOSED",
-      "sessions_held": 559
+      "sessions_held": 560
     },
     {
       "symbol": "KOTAKBANK",
@@ -726,16 +726,16 @@
       "weighted_entry": 362.8,
       "risk_per_share": 7.63,
       "target_2r": 378.05,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 42.5,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-28",
       "exit_date": "2024-08-29",
       "exit_price": 355.63,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "KOTAKBANK",
@@ -765,16 +765,16 @@
       "weighted_entry": 360.58,
       "risk_per_share": 10.79,
       "target_2r": 382.15,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 43.38,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-05",
       "exit_date": "2024-08-06",
       "exit_price": 355.97,
       "status": "CLOSED",
-      "sessions_held": 587
+      "sessions_held": 588
     },
     {
       "symbol": "KOTAKBANK",
@@ -804,16 +804,16 @@
       "weighted_entry": 350.11,
       "risk_per_share": 9.8,
       "target_2r": 369.72,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 47.67,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 48.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-12",
       "exit_date": "2024-06-13",
       "exit_price": 344.91,
       "status": "CLOSED",
-      "sessions_held": 627
+      "sessions_held": 628
     },
     {
       "symbol": "KOTAKBANK",
@@ -843,16 +843,16 @@
       "weighted_entry": 349.59,
       "risk_per_share": 7.81,
       "target_2r": 365.21,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 47.89,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 48.43,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-29",
       "exit_date": "2024-05-30",
       "exit_price": 335.53,
       "status": "CLOSED",
-      "sessions_held": 636
+      "sessions_held": 637
     },
     {
       "symbol": "KOTAKBANK",
@@ -882,16 +882,16 @@
       "weighted_entry": 355.68,
       "risk_per_share": 8.31,
       "target_2r": 372.3,
-      "latest_close": 517.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 45.36,
+      "latest_close": 518.9,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 45.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-26",
       "exit_date": "2024-03-27",
       "exit_price": 350.21,
       "status": "CLOSED",
-      "sessions_held": 676
+      "sessions_held": 677
     }
   ]
 }

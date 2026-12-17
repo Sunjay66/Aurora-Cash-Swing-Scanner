@@ -1,14 +1,8 @@
 {
   "symbol": "FEDERALBNK",
   "company": "Federal Bank Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 23.95,
-      "plus_di14": 21.59,
-      "minus_di14": 18.44
-    },
     {
       "date": "2026-12-11",
       "adx14": 23.09,
@@ -32,6 +26,12 @@
       "adx14": 19.97,
       "plus_di14": 19.65,
       "minus_di14": 23.74
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 19.38,
+      "plus_di14": 18.51,
+      "minus_di14": 23.41
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 342.63,
       "risk_per_share": 10.42,
       "target_2r": 363.46,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 0.55,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 0.98,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-19",
       "exit_price": 324.58,
       "status": "CLOSED",
-      "sessions_held": 40
+      "sessions_held": 41
     },
     {
       "symbol": "FEDERALBNK",
@@ -102,16 +102,16 @@
       "weighted_entry": 329.08,
       "risk_per_share": 8.54,
       "target_2r": 346.16,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 4.69,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 5.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-08",
       "exit_date": "2026-07-09",
       "exit_price": 325.44,
       "status": "CLOSED",
-      "sessions_held": 139
+      "sessions_held": 140
     },
     {
       "symbol": "FEDERALBNK",
@@ -141,16 +141,16 @@
       "weighted_entry": 283.56,
       "risk_per_share": 12.37,
       "target_2r": 308.3,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 21.49,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 22.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-28",
       "exit_date": "2026-04-29",
       "exit_price": 294.99,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 171
     },
     {
       "symbol": "FEDERALBNK",
@@ -180,16 +180,16 @@
       "weighted_entry": 282.03,
       "risk_per_share": 9.33,
       "target_2r": 300.68,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 22.15,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 22.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-10",
       "exit_date": "2026-02-11",
       "exit_price": 280.94,
       "status": "CLOSED",
-      "sessions_held": 223
+      "sessions_held": 224
     },
     {
       "symbol": "FEDERALBNK",
@@ -219,16 +219,16 @@
       "weighted_entry": 209.78,
       "risk_per_share": 4.28,
       "target_2r": 218.34,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 64.22,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 64.93,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-13",
       "exit_date": "2025-11-14",
       "exit_price": 234.6,
       "status": "CLOSED",
-      "sessions_held": 293
+      "sessions_held": 294
     },
     {
       "symbol": "FEDERALBNK",
@@ -258,16 +258,16 @@
       "weighted_entry": 208.84,
       "risk_per_share": 3.68,
       "target_2r": 216.2,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 64.96,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 65.67,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 195.64,
       "status": "CLOSED",
-      "sessions_held": 307
+      "sessions_held": 308
     },
     {
       "symbol": "FEDERALBNK",
@@ -297,16 +297,16 @@
       "weighted_entry": 208.24,
       "risk_per_share": 7.52,
       "target_2r": 223.27,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 65.44,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 66.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-11",
       "exit_date": "2025-06-12",
       "exit_price": 206.64,
       "status": "CLOSED",
-      "sessions_held": 395
+      "sessions_held": 396
     },
     {
       "symbol": "FEDERALBNK",
@@ -336,16 +336,16 @@
       "weighted_entry": 187.77,
       "risk_per_share": 4.93,
       "target_2r": 197.64,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 83.47,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 84.26,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 192.12,
       "status": "CLOSED",
-      "sessions_held": 429
+      "sessions_held": 430
     },
     {
       "symbol": "FEDERALBNK",
@@ -375,16 +375,16 @@
       "weighted_entry": 190.73,
       "risk_per_share": 7.6,
       "target_2r": 205.93,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 80.62,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 81.41,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-13",
       "exit_date": "2024-11-14",
       "exit_price": 197.33,
       "status": "CLOSED",
-      "sessions_held": 527
+      "sessions_held": 528
     },
     {
       "symbol": "FEDERALBNK",
@@ -414,16 +414,16 @@
       "weighted_entry": 190.45,
       "risk_per_share": 7.18,
       "target_2r": 204.81,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 80.89,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 81.68,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-18",
       "exit_price": 188.96,
       "status": "CLOSED",
-      "sessions_held": 538
+      "sessions_held": 539
     },
     {
       "symbol": "FEDERALBNK",
@@ -453,16 +453,16 @@
       "weighted_entry": 189.45,
       "risk_per_share": 4.91,
       "target_2r": 199.28,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 81.84,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 82.63,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-07",
       "exit_price": 187.07,
       "status": "CLOSED",
-      "sessions_held": 548
+      "sessions_held": 549
     },
     {
       "symbol": "FEDERALBNK",
@@ -492,16 +492,16 @@
       "weighted_entry": 182.16,
       "risk_per_share": 5.98,
       "target_2r": 194.12,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 89.12,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 89.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-02",
       "exit_date": "2024-07-03",
       "exit_price": 175.29,
       "status": "CLOSED",
-      "sessions_held": 627
+      "sessions_held": 628
     },
     {
       "symbol": "FEDERALBNK",
@@ -531,16 +531,16 @@
       "weighted_entry": 152.79,
       "risk_per_share": 4.84,
       "target_2r": 162.47,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 125.47,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 126.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 150.08,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "FEDERALBNK",
@@ -570,16 +570,16 @@
       "weighted_entry": 153.11,
       "risk_per_share": 4.81,
       "target_2r": 162.72,
-      "latest_close": 344.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 125.0,
+      "latest_close": 346.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 125.98,
       "target_2r_touched": true,
       "hard_stop_date": "2024-02-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-20",
       "exit_price": 150.05,
       "status": "CLOSED",
-      "sessions_held": 699
+      "sessions_held": 700
     }
   ]
 }

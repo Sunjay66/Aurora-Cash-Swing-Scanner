@@ -1,14 +1,8 @@
 {
   "symbol": "PAYTM",
   "company": "One 97 Communications Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 16.76,
-      "plus_di14": 18.06,
-      "minus_di14": 24.11
-    },
     {
       "date": "2026-12-11",
       "adx14": 16.71,
@@ -32,6 +26,12 @@
       "adx14": 19.15,
       "plus_di14": 14.92,
       "minus_di14": 27.31
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 20.05,
+      "plus_di14": 14.24,
+      "minus_di14": 27.47
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1754.1,
       "risk_per_share": 70.19,
       "target_2r": 1894.47,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -5.91,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -5.32,
       "target_2r_touched": true,
       "hard_stop_date": "2026-11-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-19",
       "exit_price": 1683.91,
       "status": "CLOSED",
-      "sessions_held": 28
+      "sessions_held": 29
     },
     {
       "symbol": "PAYTM",
@@ -102,16 +102,16 @@
       "weighted_entry": 1712.3,
       "risk_per_share": 86.84,
       "target_2r": 1885.98,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -3.62,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -3.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-16",
       "exit_date": "2026-10-19",
       "exit_price": 1693.5,
       "status": "CLOSED",
-      "sessions_held": 41
+      "sessions_held": 42
     },
     {
       "symbol": "PAYTM",
@@ -141,16 +141,16 @@
       "weighted_entry": 1671.0,
       "risk_per_share": 73.33,
       "target_2r": 1817.66,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -1.23,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -0.61,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 1597.67,
       "status": "CLOSED",
-      "sessions_held": 47
+      "sessions_held": 48
     },
     {
       "symbol": "PAYTM",
@@ -180,16 +180,16 @@
       "weighted_entry": 1188.34,
       "risk_per_share": 48.63,
       "target_2r": 1285.6,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 38.88,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 39.76,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-21",
       "exit_date": "2026-07-22",
       "exit_price": 1301.0,
       "status": "CLOSED",
-      "sessions_held": 118
+      "sessions_held": 119
     },
     {
       "symbol": "PAYTM",
@@ -219,16 +219,16 @@
       "weighted_entry": 1166.52,
       "risk_per_share": 66.08,
       "target_2r": 1298.67,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 41.48,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 42.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-27",
       "exit_date": "2026-04-28",
       "exit_price": 1125.65,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 171
     },
     {
       "symbol": "PAYTM",
@@ -258,16 +258,16 @@
       "weighted_entry": 1220.61,
       "risk_per_share": 38.22,
       "target_2r": 1297.06,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.21,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.06,
       "target_2r_touched": true,
       "hard_stop_date": "2026-01-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-20",
       "exit_price": 1297.88,
       "status": "CLOSED",
-      "sessions_held": 224
+      "sessions_held": 225
     },
     {
       "symbol": "PAYTM",
@@ -297,16 +297,16 @@
       "weighted_entry": 1221.63,
       "risk_per_share": 38.19,
       "target_2r": 1298.01,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.1,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 35.95,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-07",
       "exit_date": "2026-01-08",
       "exit_price": 1318.2,
       "status": "CLOSED",
-      "sessions_held": 234
+      "sessions_held": 235
     },
     {
       "symbol": "PAYTM",
@@ -336,16 +336,16 @@
       "weighted_entry": 1219.46,
       "risk_per_share": 46.72,
       "target_2r": 1312.9,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.34,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.19,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-26",
       "exit_date": "2025-12-29",
       "exit_price": 1316.0,
       "status": "CLOSED",
-      "sessions_held": 242
+      "sessions_held": 243
     },
     {
       "symbol": "PAYTM",
@@ -375,16 +375,16 @@
       "weighted_entry": 1213.67,
       "risk_per_share": 46.2,
       "target_2r": 1306.06,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.98,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.84,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-16",
       "exit_date": "2025-12-17",
       "exit_price": 1282.0,
       "status": "CLOSED",
-      "sessions_held": 247
+      "sessions_held": 248
     },
     {
       "symbol": "PAYTM",
@@ -414,16 +414,16 @@
       "weighted_entry": 1220.36,
       "risk_per_share": 42.66,
       "target_2r": 1305.68,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.24,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.09,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-08",
       "exit_date": "2025-12-09",
       "exit_price": 1314.8,
       "status": "CLOSED",
-      "sessions_held": 258
+      "sessions_held": 259
     },
     {
       "symbol": "PAYTM",
@@ -453,16 +453,16 @@
       "weighted_entry": 1195.93,
       "risk_per_share": 45.74,
       "target_2r": 1287.41,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 38.0,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 38.87,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-03",
       "exit_date": "2025-11-04",
       "exit_price": 1275.0,
       "status": "CLOSED",
-      "sessions_held": 293
+      "sessions_held": 294
     },
     {
       "symbol": "PAYTM",
@@ -492,16 +492,16 @@
       "weighted_entry": 1106.07,
       "risk_per_share": 39.36,
       "target_2r": 1184.8,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 49.21,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 50.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-08",
       "exit_date": "2025-07-09",
       "exit_price": 911.05,
       "status": "CLOSED",
-      "sessions_held": 364
+      "sessions_held": 365
     },
     {
       "symbol": "PAYTM",
@@ -531,16 +531,16 @@
       "weighted_entry": 1088.21,
       "risk_per_share": 42.83,
       "target_2r": 1173.87,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 51.66,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 52.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-28",
       "exit_date": "2025-05-29",
       "exit_price": 852.6,
       "status": "CLOSED",
-      "sessions_held": 387
+      "sessions_held": 388
     },
     {
       "symbol": "PAYTM",
@@ -570,16 +570,16 @@
       "weighted_entry": 812.55,
       "risk_per_share": 45.19,
       "target_2r": 902.93,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 103.11,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 104.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 800.0,
       "status": "CLOSED",
-      "sessions_held": 427
+      "sessions_held": 428
     },
     {
       "symbol": "PAYTM",
@@ -609,16 +609,16 @@
       "weighted_entry": 406.79,
       "risk_per_share": 25.81,
       "target_2r": 458.41,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 305.71,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 308.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-27",
       "exit_date": "2024-06-28",
       "exit_price": 405.0,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "PAYTM",
@@ -648,16 +648,16 @@
       "weighted_entry": 404.52,
       "risk_per_share": 22.61,
       "target_2r": 449.74,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 307.99,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 310.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-04",
       "exit_date": "2024-06-05",
       "exit_price": 351.25,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 630
     },
     {
       "symbol": "PAYTM",
@@ -687,16 +687,16 @@
       "weighted_entry": 413.85,
       "risk_per_share": 21.36,
       "target_2r": 456.57,
-      "latest_close": 1650.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 298.79,
+      "latest_close": 1660.8,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 301.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-09",
       "exit_date": "2024-04-10",
       "exit_price": 400.0,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     }
   ]
 }

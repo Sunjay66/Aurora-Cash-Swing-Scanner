@@ -1,14 +1,8 @@
 {
   "symbol": "TCS",
   "company": "Tata Consultancy Services Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 27.41,
-      "plus_di14": 30.4,
-      "minus_di14": 16.35
-    },
     {
       "date": "2026-12-11",
       "adx14": 27.6,
@@ -32,6 +26,12 @@
       "adx14": 26.25,
       "plus_di14": 26.3,
       "minus_di14": 18.99
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 24.5,
+      "plus_di14": 24.3,
+      "minus_di14": 25.17
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2510.0,
       "risk_per_share": 84.13,
       "target_2r": 2678.25,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 2.08,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -0.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-02",
       "exit_date": "2026-12-03",
       "exit_price": 2549.0,
       "status": "CLOSED",
-      "sessions_held": 16
+      "sessions_held": 17
     },
     {
       "symbol": "TCS",
@@ -102,16 +102,16 @@
       "weighted_entry": 2448.53,
       "risk_per_share": 84.06,
       "target_2r": 2616.66,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 4.64,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 1.9,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-04",
       "exit_date": "2026-11-05",
       "exit_price": 2479.0,
       "status": "CLOSED",
-      "sessions_held": 42
+      "sessions_held": 43
     },
     {
       "symbol": "TCS",
@@ -141,16 +141,16 @@
       "weighted_entry": 2447.33,
       "risk_per_share": 73.7,
       "target_2r": 2594.72,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 4.69,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 1.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-03",
       "exit_date": "2026-09-04",
       "exit_price": 2317.68,
       "status": "CLOSED",
-      "sessions_held": 72
+      "sessions_held": 73
     },
     {
       "symbol": "TCS",
@@ -180,16 +180,16 @@
       "weighted_entry": 2326.3,
       "risk_per_share": 84.35,
       "target_2r": 2495.0,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 10.14,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-06",
       "exit_date": "2026-08-07",
       "exit_price": 2362.44,
       "status": "CLOSED",
-      "sessions_held": 105
+      "sessions_held": 106
     },
     {
       "symbol": "TCS",
@@ -219,16 +219,16 @@
       "weighted_entry": 2402.97,
       "risk_per_share": 82.65,
       "target_2r": 2568.27,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.62,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 3.83,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-13",
       "exit_price": 2421.71,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 171
     },
     {
       "symbol": "TCS",
@@ -258,16 +258,16 @@
       "weighted_entry": 2508.67,
       "risk_per_share": 80.37,
       "target_2r": 2669.4,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 2.13,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -0.54,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-04",
       "exit_price": 2964.92,
       "status": "CLOSED",
-      "sessions_held": 213
+      "sessions_held": 214
     },
     {
       "symbol": "TCS",
@@ -297,16 +297,16 @@
       "weighted_entry": 2522.11,
       "risk_per_share": 69.74,
       "target_2r": 2661.59,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 1.59,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -1.08,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-19",
       "exit_date": "2026-01-20",
       "exit_price": 3076.13,
       "status": "CLOSED",
-      "sessions_held": 224
+      "sessions_held": 225
     },
     {
       "symbol": "TCS",
@@ -336,16 +336,16 @@
       "weighted_entry": 2992.32,
       "risk_per_share": 55.51,
       "target_2r": 3103.35,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.38,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -16.62,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-10",
       "exit_date": "2025-12-11",
       "exit_price": 3072.4,
       "status": "CLOSED",
-      "sessions_held": 272
+      "sessions_held": 273
     },
     {
       "symbol": "TCS",
@@ -375,16 +375,16 @@
       "weighted_entry": 3001.71,
       "risk_per_share": 64.61,
       "target_2r": 3130.93,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.65,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -16.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-30",
       "exit_date": "2025-10-31",
       "exit_price": 2909.43,
       "status": "CLOSED",
-      "sessions_held": 283
+      "sessions_held": 284
     },
     {
       "symbol": "TCS",
@@ -404,7 +404,7 @@
       "signal_date": "2025-09-12",
       "entry_date": "2025-09-15",
       "entry_price": 2993.17,
-      "atr14": 49.3,
+      "atr14": 49.29,
       "initial_stop": 2931.55,
       "stage2_signal_date": "2025-11-19",
       "stage2_entry_date": "2025-11-20",
@@ -414,16 +414,16 @@
       "weighted_entry": 3011.71,
       "risk_per_share": 61.62,
       "target_2r": 3134.94,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.93,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -17.16,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 2931.55,
       "status": "CLOSED",
-      "sessions_held": 310
+      "sessions_held": 311
     },
     {
       "symbol": "TCS",
@@ -453,16 +453,16 @@
       "weighted_entry": 3008.67,
       "risk_per_share": 59.44,
       "target_2r": 3127.56,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.84,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -17.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-03",
       "exit_date": "2025-09-04",
       "exit_price": 2975.98,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "TCS",
@@ -492,16 +492,16 @@
       "weighted_entry": 3089.57,
       "risk_per_share": 59.38,
       "target_2r": 3208.33,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -17.07,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -19.24,
       "target_2r_touched": true,
       "hard_stop_date": "2025-06-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-18",
       "exit_price": 3281.56,
       "status": "CLOSED",
-      "sessions_held": 372
+      "sessions_held": 373
     },
     {
       "symbol": "TCS",
@@ -531,16 +531,16 @@
       "weighted_entry": 3075.55,
       "risk_per_share": 87.07,
       "target_2r": 3249.69,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -16.69,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -18.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-19",
       "exit_date": "2025-05-20",
       "exit_price": 3332.07,
       "status": "CLOSED",
-      "sessions_held": 402
+      "sessions_held": 403
     },
     {
       "symbol": "TCS",
@@ -570,16 +570,16 @@
       "weighted_entry": 3185.42,
       "risk_per_share": 118.26,
       "target_2r": 3421.94,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -19.57,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -21.67,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-27",
       "exit_date": "2025-01-28",
       "exit_price": 3840.59,
       "status": "CLOSED",
-      "sessions_held": 467
+      "sessions_held": 468
     },
     {
       "symbol": "TCS",
@@ -609,16 +609,16 @@
       "weighted_entry": 3193.55,
       "risk_per_share": 119.37,
       "target_2r": 3432.28,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -19.77,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -21.87,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-20",
       "exit_date": "2025-01-21",
       "exit_price": 3863.71,
       "status": "CLOSED",
-      "sessions_held": 472
+      "sessions_held": 473
     },
     {
       "symbol": "TCS",
@@ -648,16 +648,16 @@
       "weighted_entry": 3958.01,
       "risk_per_share": 115.45,
       "target_2r": 4188.91,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -35.27,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -36.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 3994.37,
       "status": "CLOSED",
-      "sessions_held": 511
+      "sessions_held": 512
     },
     {
       "symbol": "TCS",
@@ -686,17 +686,17 @@
       "quantity_stage2": 37,
       "weighted_entry": 3934.89,
       "risk_per_share": 91.64,
-      "target_2r": 4118.17,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -34.89,
+      "target_2r": 4118.18,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -36.59,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-18",
       "exit_price": 3778.96,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 518
     },
     {
       "symbol": "TCS",
@@ -726,16 +726,16 @@
       "weighted_entry": 3661.29,
       "risk_per_share": 68.21,
       "target_2r": 3797.71,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -30.02,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -31.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-10",
       "exit_date": "2024-07-11",
       "exit_price": 3624.41,
       "status": "CLOSED",
-      "sessions_held": 613
+      "sessions_held": 614
     },
     {
       "symbol": "TCS",
@@ -765,16 +765,16 @@
       "weighted_entry": 3676.84,
       "risk_per_share": 87.95,
       "target_2r": 3852.75,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -30.32,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -32.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-14",
       "exit_date": "2024-06-18",
       "exit_price": 3527.64,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "TCS",
@@ -804,16 +804,16 @@
       "weighted_entry": 3683.62,
       "risk_per_share": 83.66,
       "target_2r": 3850.95,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -30.45,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -32.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-17",
       "exit_date": "2024-05-21",
       "exit_price": 3531.84,
       "status": "CLOSED",
-      "sessions_held": 640
+      "sessions_held": 641
     },
     {
       "symbol": "TCS",
@@ -843,16 +843,16 @@
       "weighted_entry": 3686.88,
       "risk_per_share": 81.25,
       "target_2r": 3849.37,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -30.51,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -32.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-10",
       "exit_date": "2024-05-13",
       "exit_price": 3555.69,
       "status": "CLOSED",
-      "sessions_held": 646
+      "sessions_held": 647
     },
     {
       "symbol": "TCS",
@@ -882,16 +882,16 @@
       "weighted_entry": 3549.75,
       "risk_per_share": 81.31,
       "target_2r": 3712.36,
-      "latest_close": 2562.1,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -27.82,
+      "latest_close": 2495.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -29.71,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-25",
       "exit_price": 3462.96,
       "status": "CLOSED",
-      "sessions_held": 720
+      "sessions_held": 721
     }
   ]
 }

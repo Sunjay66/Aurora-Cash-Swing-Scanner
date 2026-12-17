@@ -1,14 +1,8 @@
 {
   "symbol": "TORNTPHARM",
   "company": "Torrent Pharmaceuticals Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 31.3,
-      "plus_di14": 21.1,
-      "minus_di14": 11.86
-    },
     {
       "date": "2026-12-11",
       "adx14": 30.85,
@@ -32,6 +26,12 @@
       "adx14": 33.47,
       "plus_di14": 31.32,
       "minus_di14": 9.51
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 34.89,
+      "plus_di14": 28.88,
+      "minus_di14": 8.77
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 4977.44,
       "risk_per_share": 113.68,
       "target_2r": 5204.79,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 4.16,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 4.0,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-08",
       "exit_date": "2026-12-09",
       "exit_price": 4930.0,
       "status": "CLOSED",
-      "sessions_held": 16
+      "sessions_held": 17
     },
     {
       "symbol": "TORNTPHARM",
@@ -102,16 +102,16 @@
       "weighted_entry": 4974.23,
       "risk_per_share": 144.42,
       "target_2r": 5263.07,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 4.23,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 4.07,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-12",
       "exit_price": 4668.08,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "TORNTPHARM",
@@ -141,16 +141,16 @@
       "weighted_entry": 5017.18,
       "risk_per_share": 124.73,
       "target_2r": 5266.64,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 3.33,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 3.18,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-28",
       "exit_price": 4855.27,
       "status": "CLOSED",
-      "sessions_held": 54
+      "sessions_held": 55
     },
     {
       "symbol": "TORNTPHARM",
@@ -180,16 +180,16 @@
       "weighted_entry": 5022.31,
       "risk_per_share": 118.62,
       "target_2r": 5259.54,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 3.23,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 3.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-01",
       "exit_date": "2026-09-02",
       "exit_price": 4945.0,
       "status": "CLOSED",
-      "sessions_held": 74
+      "sessions_held": 75
     },
     {
       "symbol": "TORNTPHARM",
@@ -219,16 +219,16 @@
       "weighted_entry": 5017.05,
       "risk_per_share": 148.52,
       "target_2r": 5314.09,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 3.34,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 3.18,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-21",
       "exit_date": "2026-08-24",
       "exit_price": 4896.5,
       "status": "CLOSED",
-      "sessions_held": 81
+      "sessions_held": 82
     },
     {
       "symbol": "TORNTPHARM",
@@ -258,16 +258,16 @@
       "weighted_entry": 4808.16,
       "risk_per_share": 107.17,
       "target_2r": 5022.5,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 7.83,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-13",
       "exit_date": "2026-05-14",
       "exit_price": 4339.58,
       "status": "CLOSED",
-      "sessions_held": 157
+      "sessions_held": 158
     },
     {
       "symbol": "TORNTPHARM",
@@ -297,16 +297,16 @@
       "weighted_entry": 4588.21,
       "risk_per_share": 78.76,
       "target_2r": 4745.73,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 13.0,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.82,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-28",
       "exit_price": 3523.93,
       "status": "CLOSED",
-      "sessions_held": 283
+      "sessions_held": 284
     },
     {
       "symbol": "TORNTPHARM",
@@ -336,16 +336,16 @@
       "weighted_entry": 4601.77,
       "risk_per_share": 75.54,
       "target_2r": 4752.85,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.66,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.49,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-25",
       "exit_price": 3570.96,
       "status": "CLOSED",
-      "sessions_held": 304
+      "sessions_held": 305
     },
     {
       "symbol": "TORNTPHARM",
@@ -375,16 +375,16 @@
       "weighted_entry": 4591.37,
       "risk_per_share": 77.67,
       "target_2r": 4746.71,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.92,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-10",
       "exit_date": "2025-09-11",
       "exit_price": 3583.16,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 314
     },
     {
       "symbol": "TORNTPHARM",
@@ -414,16 +414,16 @@
       "weighted_entry": 3369.38,
       "risk_per_share": 71.48,
       "target_2r": 3512.33,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 53.87,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 53.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-08",
       "exit_date": "2025-07-09",
       "exit_price": 3289.17,
       "status": "CLOSED",
-      "sessions_held": 364
+      "sessions_held": 365
     },
     {
       "symbol": "TORNTPHARM",
@@ -453,16 +453,16 @@
       "weighted_entry": 3234.6,
       "risk_per_share": 64.38,
       "target_2r": 3363.36,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 60.28,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 60.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-18",
       "exit_date": "2025-06-19",
       "exit_price": 3210.41,
       "status": "CLOSED",
-      "sessions_held": 373
+      "sessions_held": 374
     },
     {
       "symbol": "TORNTPHARM",
@@ -492,16 +492,16 @@
       "weighted_entry": 3240.64,
       "risk_per_share": 119.45,
       "target_2r": 3479.53,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 59.98,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 59.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-20",
       "exit_date": "2025-05-21",
       "exit_price": 3210.41,
       "status": "CLOSED",
-      "sessions_held": 394
+      "sessions_held": 395
     },
     {
       "symbol": "TORNTPHARM",
@@ -531,16 +531,16 @@
       "weighted_entry": 3162.65,
       "risk_per_share": 92.36,
       "target_2r": 3347.36,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 63.93,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 63.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 3153.72,
       "status": "CLOSED",
-      "sessions_held": 430
+      "sessions_held": 431
     },
     {
       "symbol": "TORNTPHARM",
@@ -570,16 +570,16 @@
       "weighted_entry": 3190.11,
       "risk_per_share": 94.88,
       "target_2r": 3379.88,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 62.52,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 62.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-31",
       "exit_date": "2025-02-01",
       "exit_price": 3240.09,
       "status": "CLOSED",
-      "sessions_held": 463
+      "sessions_held": 464
     },
     {
       "symbol": "TORNTPHARM",
@@ -609,16 +609,16 @@
       "weighted_entry": 3284.08,
       "risk_per_share": 95.74,
       "target_2r": 3475.56,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 57.87,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 57.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 3260.16,
       "status": "CLOSED",
-      "sessions_held": 506
+      "sessions_held": 507
     },
     {
       "symbol": "TORNTPHARM",
@@ -648,16 +648,16 @@
       "weighted_entry": 3089.7,
       "risk_per_share": 79.7,
       "target_2r": 3249.1,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 67.8,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 67.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-24",
       "exit_date": "2024-05-27",
       "exit_price": 2738.04,
       "status": "CLOSED",
-      "sessions_held": 641
+      "sessions_held": 642
     },
     {
       "symbol": "TORNTPHARM",
@@ -687,16 +687,16 @@
       "weighted_entry": 3109.58,
       "risk_per_share": 75.83,
       "target_2r": 3261.24,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 66.73,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 66.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-30",
       "exit_date": "2024-05-02",
       "exit_price": 2598.74,
       "status": "CLOSED",
-      "sessions_held": 655
+      "sessions_held": 656
     },
     {
       "symbol": "TORNTPHARM",
@@ -726,16 +726,16 @@
       "weighted_entry": 3094.72,
       "risk_per_share": 88.47,
       "target_2r": 3271.66,
-      "latest_close": 5184.5,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 67.53,
+      "latest_close": 5176.5,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 67.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-03",
       "exit_date": "2024-04-04",
       "exit_price": 2555.78,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     }
   ]
 }

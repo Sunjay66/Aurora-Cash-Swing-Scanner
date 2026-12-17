@@ -1,14 +1,8 @@
 {
   "symbol": "360ONE",
   "company": "360 ONE WAM Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 38.47,
-      "plus_di14": 29.86,
-      "minus_di14": 10.73
-    },
     {
       "date": "2026-12-11",
       "adx14": 38.23,
@@ -32,6 +26,12 @@
       "adx14": 37.82,
       "plus_di14": 26.33,
       "minus_di14": 15.69
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 36.76,
+      "plus_di14": 24.0,
+      "minus_di14": 15.02
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1166.59,
       "risk_per_share": 50.58,
       "target_2r": 1267.76,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.58,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-25",
       "exit_date": "2026-11-26",
       "exit_price": 1172.15,
       "status": "CLOSED",
-      "sessions_held": 27
+      "sessions_held": 28
     },
     {
       "symbol": "360ONE",
@@ -102,16 +102,16 @@
       "weighted_entry": 1168.22,
       "risk_per_share": 43.81,
       "target_2r": 1255.84,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.44,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 1149.7,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "360ONE",
@@ -141,16 +141,16 @@
       "weighted_entry": 1159.05,
       "risk_per_share": 44.08,
       "target_2r": 1247.21,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 7.28,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 1072.26,
       "status": "CLOSED",
-      "sessions_held": 103
+      "sessions_held": 104
     },
     {
       "symbol": "360ONE",
@@ -180,16 +180,16 @@
       "weighted_entry": 1168.35,
       "risk_per_share": 36.79,
       "target_2r": 1241.93,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.42,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.1,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 1095.05,
       "status": "CLOSED",
-      "sessions_held": 112
+      "sessions_held": 113
     },
     {
       "symbol": "360ONE",
@@ -219,16 +219,16 @@
       "weighted_entry": 1169.17,
       "risk_per_share": 42.31,
       "target_2r": 1253.79,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.35,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-23",
       "exit_date": "2026-06-24",
       "exit_price": 1101.75,
       "status": "CLOSED",
-      "sessions_held": 126
+      "sessions_held": 127
     },
     {
       "symbol": "360ONE",
@@ -258,16 +258,16 @@
       "weighted_entry": 1097.61,
       "risk_per_share": 45.49,
       "target_2r": 1188.59,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 13.28,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 15.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 1035.47,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "360ONE",
@@ -297,16 +297,16 @@
       "weighted_entry": 1123.98,
       "risk_per_share": 47.76,
       "target_2r": 1219.5,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 10.62,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.37,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-20",
       "exit_price": 1130.75,
       "status": "CLOSED",
-      "sessions_held": 224
+      "sessions_held": 225
     },
     {
       "symbol": "360ONE",
@@ -336,16 +336,16 @@
       "weighted_entry": 1112.02,
       "risk_per_share": 36.63,
       "target_2r": 1185.28,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 11.81,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-03",
       "exit_date": "2025-12-04",
       "exit_price": 1137.05,
       "status": "CLOSED",
-      "sessions_held": 263
+      "sessions_held": 264
     },
     {
       "symbol": "360ONE",
@@ -375,16 +375,16 @@
       "weighted_entry": 1101.48,
       "risk_per_share": 34.08,
       "target_2r": 1169.63,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.88,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 14.66,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-29",
       "exit_date": "2025-10-30",
       "exit_price": 1120.27,
       "status": "CLOSED",
-      "sessions_held": 292
+      "sessions_held": 293
     },
     {
       "symbol": "360ONE",
@@ -414,16 +414,16 @@
       "weighted_entry": 1097.58,
       "risk_per_share": 34.75,
       "target_2r": 1167.08,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 13.29,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 15.07,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-22",
       "exit_price": 1024.95,
       "status": "CLOSED",
-      "sessions_held": 308
+      "sessions_held": 309
     },
     {
       "symbol": "360ONE",
@@ -453,16 +453,16 @@
       "weighted_entry": 994.08,
       "risk_per_share": 55.44,
       "target_2r": 1104.96,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.08,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 27.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-30",
       "exit_date": "2025-06-02",
       "exit_price": 987.02,
       "status": "CLOSED",
-      "sessions_held": 395
+      "sessions_held": 396
     },
     {
       "symbol": "360ONE",
@@ -492,16 +492,16 @@
       "weighted_entry": 992.47,
       "risk_per_share": 70.34,
       "target_2r": 1133.16,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.28,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 27.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 948.79,
       "status": "CLOSED",
-      "sessions_held": 410
+      "sessions_held": 411
     },
     {
       "symbol": "360ONE",
@@ -531,16 +531,16 @@
       "weighted_entry": 992.93,
       "risk_per_share": 52.21,
       "target_2r": 1097.36,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 25.23,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 27.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-28",
       "exit_date": "2025-04-01",
       "exit_price": 926.34,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 424
     },
     {
       "symbol": "360ONE",
@@ -570,16 +570,16 @@
       "weighted_entry": 1016.09,
       "risk_per_share": 48.61,
       "target_2r": 1113.32,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 22.37,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 24.3,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 1205.51,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "360ONE",
@@ -609,16 +609,16 @@
       "weighted_entry": 1013.13,
       "risk_per_share": 61.09,
       "target_2r": 1135.3,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 22.73,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 24.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-07",
       "exit_date": "2024-11-08",
       "exit_price": 1021.02,
       "status": "CLOSED",
-      "sessions_held": 520
+      "sessions_held": 521
     },
     {
       "symbol": "360ONE",
@@ -648,16 +648,16 @@
       "weighted_entry": 1021.67,
       "risk_per_share": 60.87,
       "target_2r": 1143.41,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 21.7,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 23.62,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-04",
       "exit_price": 1008.03,
       "status": "CLOSED",
-      "sessions_held": 524
+      "sessions_held": 525
     },
     {
       "symbol": "360ONE",
@@ -687,16 +687,16 @@
       "weighted_entry": 1028.43,
       "risk_per_share": 68.84,
       "target_2r": 1166.12,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 20.9,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 22.81,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-18",
       "exit_price": 1027.1,
       "status": "CLOSED",
-      "sessions_held": 536
+      "sessions_held": 537
     },
     {
       "symbol": "360ONE",
@@ -726,16 +726,16 @@
       "weighted_entry": 939.6,
       "risk_per_share": 42.6,
       "target_2r": 1024.8,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 32.33,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 34.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-11",
       "exit_date": "2024-06-12",
       "exit_price": 769.2,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "360ONE",
@@ -765,16 +765,16 @@
       "weighted_entry": 907.55,
       "risk_per_share": 30.06,
       "target_2r": 967.67,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 37.01,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 39.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-30",
       "exit_date": "2024-05-02",
       "exit_price": 763.36,
       "status": "CLOSED",
-      "sessions_held": 667
+      "sessions_held": 668
     },
     {
       "symbol": "360ONE",
@@ -804,16 +804,16 @@
       "weighted_entry": 675.06,
       "risk_per_share": 28.7,
       "target_2r": 732.46,
-      "latest_close": 1243.4,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 84.19,
+      "latest_close": 1263.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 87.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 701.26,
       "status": "CLOSED",
-      "sessions_held": 701
+      "sessions_held": 702
     }
   ]
 }

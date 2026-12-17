@@ -1,14 +1,8 @@
 {
   "symbol": "DIXON",
   "company": "Dixon Technologies (India) Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 17.48,
-      "plus_di14": 20.78,
-      "minus_di14": 26.85
-    },
     {
       "date": "2026-12-11",
       "adx14": 17.75,
@@ -32,6 +26,12 @@
       "adx14": 17.03,
       "plus_di14": 21.74,
       "minus_di14": 27.62
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 16.97,
+      "plus_di14": 20.23,
+      "minus_di14": 28.0
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 13184.29,
       "risk_per_share": 566.79,
       "target_2r": 14317.86,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -5.14,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -3.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 12665.0,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 26
     },
     {
       "symbol": "DIXON",
@@ -102,16 +102,16 @@
       "weighted_entry": 11596.08,
       "risk_per_share": 580.58,
       "target_2r": 12757.24,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 7.86,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 9.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-03",
       "exit_date": "2026-06-04",
       "exit_price": 11193.39,
       "status": "CLOSED",
-      "sessions_held": 144
+      "sessions_held": 145
     },
     {
       "symbol": "DIXON",
@@ -141,16 +141,16 @@
       "weighted_entry": 11654.28,
       "risk_per_share": 580.67,
       "target_2r": 12815.62,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 7.32,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 8.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-18",
       "exit_date": "2026-05-19",
       "exit_price": 10811.68,
       "status": "CLOSED",
-      "sessions_held": 147
+      "sessions_held": 148
     },
     {
       "symbol": "DIXON",
@@ -180,16 +180,16 @@
       "weighted_entry": 11156.12,
       "risk_per_share": 546.5,
       "target_2r": 12249.12,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.11,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 10848.65,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "DIXON",
@@ -219,16 +219,16 @@
       "weighted_entry": 11451.19,
       "risk_per_share": 615.24,
       "target_2r": 12681.67,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 9.22,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 10.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 11531.13,
       "status": "CLOSED",
-      "sessions_held": 208
+      "sessions_held": 209
     },
     {
       "symbol": "DIXON",
@@ -258,16 +258,16 @@
       "weighted_entry": 12113.15,
       "risk_per_share": 554.95,
       "target_2r": 13223.05,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 3.25,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 4.68,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 16669.75,
       "status": "CLOSED",
-      "sessions_held": 328
+      "sessions_held": 329
     },
     {
       "symbol": "DIXON",
@@ -297,16 +297,16 @@
       "weighted_entry": 15563.59,
       "risk_per_share": 660.98,
       "target_2r": 16885.56,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -19.64,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -18.53,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-06",
       "exit_date": "2025-08-07",
       "exit_price": 16230.28,
       "status": "CLOSED",
-      "sessions_held": 360
+      "sessions_held": 361
     },
     {
       "symbol": "DIXON",
@@ -336,16 +336,16 @@
       "weighted_entry": 16261.84,
       "risk_per_share": 858.43,
       "target_2r": 17978.69,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -23.09,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -22.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-06",
       "exit_date": "2025-05-07",
       "exit_price": 15910.67,
       "status": "CLOSED",
-      "sessions_held": 414
+      "sessions_held": 415
     },
     {
       "symbol": "DIXON",
@@ -375,16 +375,16 @@
       "weighted_entry": 16396.1,
       "risk_per_share": 1013.14,
       "target_2r": 18422.38,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -23.72,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -22.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-12",
       "exit_date": "2024-11-13",
       "exit_price": 14971.81,
       "status": "CLOSED",
-      "sessions_held": 521
+      "sessions_held": 522
     },
     {
       "symbol": "DIXON",
@@ -414,16 +414,16 @@
       "weighted_entry": 15194.24,
       "risk_per_share": 585.04,
       "target_2r": 16364.31,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -17.69,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -16.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-02",
       "exit_date": "2024-09-03",
       "exit_price": 12630.13,
       "status": "CLOSED",
-      "sessions_held": 580
+      "sessions_held": 581
     },
     {
       "symbol": "DIXON",
@@ -453,16 +453,16 @@
       "weighted_entry": 6635.55,
       "risk_per_share": 258.63,
       "target_2r": 7152.81,
-      "latest_close": 12507.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 88.48,
+      "latest_close": 12680.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 91.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 6539.71,
       "status": "CLOSED",
-      "sessions_held": 704
+      "sessions_held": 705
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "SAIL",
   "company": "Steel Authority of India Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 20.98,
-      "plus_di14": 14.13,
-      "minus_di14": 31.03
-    },
     {
       "date": "2026-12-11",
       "adx14": 22.15,
@@ -32,6 +26,12 @@
       "adx14": 25.98,
       "plus_di14": 11.63,
       "minus_di14": 29.65
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 27.24,
+      "plus_di14": 11.2,
+      "minus_di14": 28.56
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 177.0,
       "risk_per_share": 7.66,
       "target_2r": 192.33,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -12.72,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -13.02,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-16",
       "exit_price": 169.34,
       "status": "CLOSED",
-      "sessions_held": 24
+      "sessions_held": 25
     },
     {
       "symbol": "SAIL",
@@ -102,16 +102,16 @@
       "weighted_entry": 180.17,
       "risk_per_share": 6.7,
       "target_2r": 193.56,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.25,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -14.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-29",
       "exit_date": "2026-09-30",
       "exit_price": 181.85,
       "status": "CLOSED",
-      "sessions_held": 53
+      "sessions_held": 54
     },
     {
       "symbol": "SAIL",
@@ -141,16 +141,16 @@
       "weighted_entry": 180.71,
       "risk_per_share": 6.43,
       "target_2r": 193.57,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.51,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -14.81,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-13",
       "exit_price": 166.26,
       "status": "CLOSED",
-      "sessions_held": 91
+      "sessions_held": 92
     },
     {
       "symbol": "SAIL",
@@ -180,16 +180,16 @@
       "weighted_entry": 177.0,
       "risk_per_share": 9.32,
       "target_2r": 195.64,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -12.72,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -13.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 177.57,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 174
     },
     {
       "symbol": "SAIL",
@@ -219,16 +219,16 @@
       "weighted_entry": 144.7,
       "risk_per_share": 4.57,
       "target_2r": 153.84,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.77,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 6.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-20",
       "exit_date": "2026-01-21",
       "exit_price": 143.13,
       "status": "CLOSED",
-      "sessions_held": 237
+      "sessions_held": 238
     },
     {
       "symbol": "SAIL",
@@ -258,16 +258,16 @@
       "weighted_entry": 143.03,
       "risk_per_share": 5.13,
       "target_2r": 153.29,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 8.01,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-17",
       "exit_date": "2025-11-18",
       "exit_price": 138.79,
       "status": "CLOSED",
-      "sessions_held": 279
+      "sessions_held": 280
     },
     {
       "symbol": "SAIL",
@@ -297,16 +297,16 @@
       "weighted_entry": 127.37,
       "risk_per_share": 3.78,
       "target_2r": 134.92,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 21.3,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 20.87,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 129.7,
       "status": "CLOSED",
-      "sessions_held": 316
+      "sessions_held": 317
     },
     {
       "symbol": "SAIL",
@@ -336,16 +336,16 @@
       "weighted_entry": 124.79,
       "risk_per_share": 5.24,
       "target_2r": 135.28,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 23.8,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 23.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 123.37,
       "status": "CLOSED",
-      "sessions_held": 397
+      "sessions_held": 398
     },
     {
       "symbol": "SAIL",
@@ -375,16 +375,16 @@
       "weighted_entry": 123.79,
       "risk_per_share": 5.74,
       "target_2r": 135.26,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 24.8,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 24.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 112.11,
       "status": "CLOSED",
-      "sessions_held": 413
+      "sessions_held": 414
     },
     {
       "symbol": "SAIL",
@@ -414,16 +414,16 @@
       "weighted_entry": 111.66,
       "risk_per_share": 5.04,
       "target_2r": 121.74,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 38.36,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 37.88,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 98.79,
       "status": "CLOSED",
-      "sessions_held": 430
+      "sessions_held": 431
     },
     {
       "symbol": "SAIL",
@@ -453,16 +453,16 @@
       "weighted_entry": 111.52,
       "risk_per_share": 5.96,
       "target_2r": 123.44,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 38.53,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 38.04,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-10",
       "exit_price": 104.69,
       "status": "CLOSED",
-      "sessions_held": 439
+      "sessions_held": 440
     },
     {
       "symbol": "SAIL",
@@ -492,16 +492,16 @@
       "weighted_entry": 110.94,
       "risk_per_share": 6.08,
       "target_2r": 123.09,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 39.26,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 38.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-25",
       "exit_date": "2025-02-27",
       "exit_price": 103.53,
       "status": "CLOSED",
-      "sessions_held": 446
+      "sessions_held": 447
     },
     {
       "symbol": "SAIL",
@@ -531,16 +531,16 @@
       "weighted_entry": 113.17,
       "risk_per_share": 4.69,
       "target_2r": 122.56,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 36.52,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-24",
       "exit_date": "2024-12-26",
       "exit_price": 115.53,
       "status": "CLOSED",
-      "sessions_held": 490
+      "sessions_held": 491
     },
     {
       "symbol": "SAIL",
@@ -570,16 +570,16 @@
       "weighted_entry": 113.73,
       "risk_per_share": 3.86,
       "target_2r": 121.46,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.84,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 35.36,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-16",
       "exit_date": "2024-12-17",
       "exit_price": 119.71,
       "status": "CLOSED",
-      "sessions_held": 504
+      "sessions_held": 505
     },
     {
       "symbol": "SAIL",
@@ -609,16 +609,16 @@
       "weighted_entry": 116.43,
       "risk_per_share": 6.26,
       "target_2r": 128.95,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 32.69,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 32.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-15",
       "exit_date": "2024-10-16",
       "exit_price": 126.93,
       "status": "CLOSED",
-      "sessions_held": 538
+      "sessions_held": 539
     },
     {
       "symbol": "SAIL",
@@ -648,16 +648,16 @@
       "weighted_entry": 117.1,
       "risk_per_share": 4.85,
       "target_2r": 126.8,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 31.93,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 31.46,
       "target_2r_touched": true,
       "hard_stop_date": "2024-10-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-04",
       "exit_price": 131.63,
       "status": "CLOSED",
-      "sessions_held": 549
+      "sessions_held": 550
     },
     {
       "symbol": "SAIL",
@@ -687,16 +687,16 @@
       "weighted_entry": 120.92,
       "risk_per_share": 6.66,
       "target_2r": 134.25,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 27.76,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 27.31,
       "target_2r_touched": true,
       "hard_stop_date": "2024-07-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-07-10",
       "exit_price": 145.5,
       "status": "CLOSED",
-      "sessions_held": 605
+      "sessions_held": 606
     },
     {
       "symbol": "SAIL",
@@ -726,16 +726,16 @@
       "weighted_entry": 116.46,
       "risk_per_share": 7.81,
       "target_2r": 132.08,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 32.65,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 32.19,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-18",
       "exit_date": "2024-04-19",
       "exit_price": 138.23,
       "status": "CLOSED",
-      "sessions_held": 672
+      "sessions_held": 673
     },
     {
       "symbol": "SAIL",
@@ -765,16 +765,16 @@
       "weighted_entry": 117.28,
       "risk_per_share": 6.82,
       "target_2r": 130.92,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 31.73,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 31.27,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-11",
       "exit_date": "2024-03-12",
       "exit_price": 130.16,
       "status": "CLOSED",
-      "sessions_held": 688
+      "sessions_held": 689
     },
     {
       "symbol": "SAIL",
@@ -804,16 +804,16 @@
       "weighted_entry": 113.02,
       "risk_per_share": 5.43,
       "target_2r": 123.88,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 36.69,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 36.21,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-12",
       "exit_date": "2024-02-13",
       "exit_price": 115.22,
       "status": "CLOSED",
-      "sessions_held": 712
+      "sessions_held": 713
     },
     {
       "symbol": "SAIL",
@@ -843,16 +843,16 @@
       "weighted_entry": 115.86,
       "risk_per_share": 5.02,
       "target_2r": 125.9,
-      "latest_close": 154.49,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 33.34,
+      "latest_close": 153.95,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 32.87,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-17",
       "exit_price": 108.09,
       "status": "CLOSED",
-      "sessions_held": 719
+      "sessions_held": 720
     }
   ]
 }

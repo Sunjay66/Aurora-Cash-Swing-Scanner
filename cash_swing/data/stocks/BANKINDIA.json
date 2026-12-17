@@ -1,14 +1,8 @@
 {
   "symbol": "BANKINDIA",
   "company": "Bank of India",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 51.87,
-      "plus_di14": 35.2,
-      "minus_di14": 6.07
-    },
     {
       "date": "2026-12-11",
       "adx14": 52.33,
@@ -32,6 +26,12 @@
       "adx14": 47.12,
       "plus_di14": 24.88,
       "minus_di14": 23.66
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 43.93,
+      "plus_di14": 23.49,
+      "minus_di14": 22.34
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 147.82,
       "risk_per_share": 5.5,
       "target_2r": 158.83,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 10.47,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 11.5,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-03",
       "exit_date": "2026-12-04",
       "exit_price": 161.0,
       "status": "CLOSED",
-      "sessions_held": 27
+      "sessions_held": 28
     },
     {
       "symbol": "BANKINDIA",
@@ -102,16 +102,16 @@
       "weighted_entry": 144.34,
       "risk_per_share": 4.05,
       "target_2r": 152.44,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 13.13,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 14.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-18",
       "exit_date": "2026-08-19",
       "exit_price": 142.1,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 87
     },
     {
       "symbol": "BANKINDIA",
@@ -141,16 +141,16 @@
       "weighted_entry": 145.07,
       "risk_per_share": 5.73,
       "target_2r": 156.54,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.56,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 143.34,
       "status": "CLOSED",
-      "sessions_held": 105
+      "sessions_held": 106
     },
     {
       "symbol": "BANKINDIA",
@@ -180,16 +180,16 @@
       "weighted_entry": 145.69,
       "risk_per_share": 4.67,
       "target_2r": 155.03,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 12.08,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 13.13,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-11",
       "exit_date": "2026-06-12",
       "exit_price": 144.0,
       "status": "CLOSED",
-      "sessions_held": 134
+      "sessions_held": 135
     },
     {
       "symbol": "BANKINDIA",
@@ -219,16 +219,16 @@
       "weighted_entry": 146.4,
       "risk_per_share": 4.46,
       "target_2r": 155.32,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 11.54,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.58,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-01",
       "exit_price": 138.02,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 139
     },
     {
       "symbol": "BANKINDIA",
@@ -258,16 +258,16 @@
       "weighted_entry": 147.61,
       "risk_per_share": 6.9,
       "target_2r": 161.41,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 10.63,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 11.66,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 143.9,
       "status": "CLOSED",
-      "sessions_held": 162
+      "sessions_held": 163
     },
     {
       "symbol": "BANKINDIA",
@@ -297,16 +297,16 @@
       "weighted_entry": 146.49,
       "risk_per_share": 3.24,
       "target_2r": 152.97,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 11.48,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 141.87,
       "status": "CLOSED",
-      "sessions_held": 235
+      "sessions_held": 236
     },
     {
       "symbol": "BANKINDIA",
@@ -336,16 +336,16 @@
       "weighted_entry": 114.77,
       "risk_per_share": 2.55,
       "target_2r": 119.87,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 42.28,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.6,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 112.92,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "BANKINDIA",
@@ -375,16 +375,16 @@
       "weighted_entry": 112.85,
       "risk_per_share": 2.88,
       "target_2r": 118.6,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 44.71,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 46.05,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-26",
       "exit_price": 109.93,
       "status": "CLOSED",
-      "sessions_held": 327
+      "sessions_held": 328
     },
     {
       "symbol": "BANKINDIA",
@@ -414,16 +414,16 @@
       "weighted_entry": 113.47,
       "risk_per_share": 3.71,
       "target_2r": 120.9,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 43.91,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 45.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-04",
       "exit_date": "2025-07-07",
       "exit_price": 114.65,
       "status": "CLOSED",
-      "sessions_held": 362
+      "sessions_held": 363
     },
     {
       "symbol": "BANKINDIA",
@@ -453,16 +453,16 @@
       "weighted_entry": 111.39,
       "risk_per_share": 5.2,
       "target_2r": 121.79,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 46.6,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 47.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-11",
       "exit_date": "2025-06-12",
       "exit_price": 116.08,
       "status": "CLOSED",
-      "sessions_held": 394
+      "sessions_held": 395
     },
     {
       "symbol": "BANKINDIA",
@@ -492,16 +492,16 @@
       "weighted_entry": 99.51,
       "risk_per_share": 3.55,
       "target_2r": 106.61,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 64.1,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 65.63,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 101.29,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "BANKINDIA",
@@ -531,16 +531,16 @@
       "weighted_entry": 100.09,
       "risk_per_share": 4.54,
       "target_2r": 109.17,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 63.16,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 64.67,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-03",
       "exit_price": 97.23,
       "status": "CLOSED",
-      "sessions_held": 465
+      "sessions_held": 466
     },
     {
       "symbol": "BANKINDIA",
@@ -570,16 +570,16 @@
       "weighted_entry": 109.12,
       "risk_per_share": 4.39,
       "target_2r": 117.91,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 49.65,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 51.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-11",
       "exit_date": "2024-12-12",
       "exit_price": 106.98,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "BANKINDIA",
@@ -609,16 +609,16 @@
       "weighted_entry": 108.17,
       "risk_per_share": 4.05,
       "target_2r": 116.28,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 50.96,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 52.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-12",
       "exit_date": "2024-11-13",
       "exit_price": 101.2,
       "status": "CLOSED",
-      "sessions_held": 523
+      "sessions_held": 524
     },
     {
       "symbol": "BANKINDIA",
@@ -648,16 +648,16 @@
       "weighted_entry": 112.41,
       "risk_per_share": 4.41,
       "target_2r": 121.23,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 45.28,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 46.63,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-05",
       "exit_price": 113.33,
       "status": "CLOSED",
-      "sessions_held": 590
+      "sessions_held": 591
     },
     {
       "symbol": "BANKINDIA",
@@ -687,16 +687,16 @@
       "weighted_entry": 111.76,
       "risk_per_share": 3.87,
       "target_2r": 119.5,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 46.12,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 47.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 112.14,
       "status": "CLOSED",
-      "sessions_held": 599
+      "sessions_held": 600
     },
     {
       "symbol": "BANKINDIA",
@@ -726,16 +726,16 @@
       "weighted_entry": 115.16,
       "risk_per_share": 7.26,
       "target_2r": 129.67,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 41.8,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.12,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-09",
       "exit_date": "2024-04-10",
       "exit_price": 130.01,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 670
     },
     {
       "symbol": "BANKINDIA",
@@ -765,16 +765,16 @@
       "weighted_entry": 114.51,
       "risk_per_share": 6.14,
       "target_2r": 126.79,
-      "latest_close": 163.3,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 42.61,
+      "latest_close": 164.82,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 43.94,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-12",
       "exit_date": "2024-03-13",
       "exit_price": 128.6,
       "status": "CLOSED",
-      "sessions_held": 687
+      "sessions_held": 688
     }
   ]
 }

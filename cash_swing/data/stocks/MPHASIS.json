@@ -1,14 +1,8 @@
 {
   "symbol": "MPHASIS",
   "company": "MphasiS Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 16.85,
-      "plus_di14": 24.34,
-      "minus_di14": 17.7
-    },
     {
       "date": "2026-12-11",
       "adx14": 16.4,
@@ -32,6 +26,12 @@
       "adx14": 16.5,
       "plus_di14": 24.05,
       "minus_di14": 15.75
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 16.15,
+      "plus_di14": 22.99,
+      "minus_di14": 18.22
     }
   ],
   "setups": [
@@ -39,17 +39,17 @@
       "symbol": "MPHASIS",
       "company": "MphasiS Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.50, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.33, showing improving trend strength. +DI (24.05) is above -DI (15.75), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.87x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 16.5,
-      "plus_di14_signal": 24.05,
-      "minus_di14_signal": 15.75,
-      "adx_rising": true,
-      "relative_volume": 0.87,
+      "assessment_reason": "ADX(14) is 16.17, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.36, showing improving trend strength. +DI (25.66) is above -DI (16.81), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 3.68x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 16.17,
+      "plus_di14_signal": 25.66,
+      "minus_di14_signal": 16.81,
+      "adx_rising": false,
+      "relative_volume": 3.68,
       "breakout_5d": false,
       "di_crossover_up": false,
       "di_crossover_down": false,
-      "assessment_updated_date": "2026-12-16",
-      "assessment_basis": "latest_completed_session",
+      "assessment_updated_date": "2026-12-15",
+      "assessment_basis": "original_signal_date",
       "signal_date": "2026-12-15",
       "entry_date": "2026-12-16",
       "entry_price": 2510.0,
@@ -63,16 +63,16 @@
       "weighted_entry": 2510.0,
       "risk_per_share": 111.29,
       "target_2r": 2732.57,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -1.91,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -3.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
-      "ema9_exit_signal_date": null,
+      "ema9_exit_signal_date": "2026-12-17",
       "exit_date": null,
       "exit_price": null,
-      "status": "OPEN",
-      "sessions_held": 1
+      "status": "CLOSED",
+      "sessions_held": 2
     },
     {
       "symbol": "MPHASIS",
@@ -102,16 +102,16 @@
       "weighted_entry": 2486.4,
       "risk_per_share": 109.51,
       "target_2r": 2705.42,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -0.98,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -2.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-11",
       "exit_date": "2026-12-14",
       "exit_price": 2410.0,
       "status": "CLOSED",
-      "sessions_held": 5
+      "sessions_held": 6
     },
     {
       "symbol": "MPHASIS",
@@ -141,16 +141,16 @@
       "weighted_entry": 2523.4,
       "risk_per_share": 112.47,
       "target_2r": 2748.35,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -2.43,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -4.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-27",
       "exit_date": "2026-11-30",
       "exit_price": 2464.8,
       "status": "CLOSED",
-      "sessions_held": 14
+      "sessions_held": 15
     },
     {
       "symbol": "MPHASIS",
@@ -180,16 +180,16 @@
       "weighted_entry": 2479.37,
       "risk_per_share": 83.94,
       "target_2r": 2647.24,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -0.7,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -2.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-04",
       "exit_date": "2026-11-05",
       "exit_price": 2507.0,
       "status": "CLOSED",
-      "sessions_held": 44
+      "sessions_held": 45
     },
     {
       "symbol": "MPHASIS",
@@ -219,16 +219,16 @@
       "weighted_entry": 2322.25,
       "risk_per_share": 92.74,
       "target_2r": 2507.72,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 6.02,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 3.99,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-09",
       "exit_price": 2230.26,
       "status": "CLOSED",
-      "sessions_held": 111
+      "sessions_held": 112
     },
     {
       "symbol": "MPHASIS",
@@ -258,16 +258,16 @@
       "weighted_entry": 2147.1,
       "risk_per_share": 79.45,
       "target_2r": 2306.0,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 14.67,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-10",
       "exit_date": "2026-06-11",
       "exit_price": 2227.48,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 139
     },
     {
       "symbol": "MPHASIS",
@@ -297,16 +297,16 @@
       "weighted_entry": 2155.07,
       "risk_per_share": 104.35,
       "target_2r": 2363.78,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 14.24,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 12.06,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 2270.14,
       "status": "CLOSED",
-      "sessions_held": 171
+      "sessions_held": 172
     },
     {
       "symbol": "MPHASIS",
@@ -336,16 +336,16 @@
       "weighted_entry": 2251.4,
       "risk_per_share": 80.06,
       "target_2r": 2411.51,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 9.35,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.27,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-20",
       "exit_date": "2026-01-21",
       "exit_price": 2732.74,
       "status": "CLOSED",
-      "sessions_held": 223
+      "sessions_held": 224
     },
     {
       "symbol": "MPHASIS",
@@ -375,16 +375,16 @@
       "weighted_entry": 2755.96,
       "risk_per_share": 80.24,
       "target_2r": 2916.45,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -10.67,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -12.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-10",
       "exit_date": "2025-12-11",
       "exit_price": 2782.89,
       "status": "CLOSED",
-      "sessions_held": 259
+      "sessions_held": 260
     },
     {
       "symbol": "MPHASIS",
@@ -414,16 +414,16 @@
       "weighted_entry": 2752.29,
       "risk_per_share": 91.43,
       "target_2r": 2935.15,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -10.55,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -12.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-14",
       "exit_date": "2025-11-17",
       "exit_price": 2713.16,
       "status": "CLOSED",
-      "sessions_held": 269
+      "sessions_held": 270
     },
     {
       "symbol": "MPHASIS",
@@ -453,16 +453,16 @@
       "weighted_entry": 2784.26,
       "risk_per_share": 74.84,
       "target_2r": 2933.95,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -11.57,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -13.26,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-28",
       "exit_price": 2773.79,
       "status": "CLOSED",
-      "sessions_held": 281
+      "sessions_held": 282
     },
     {
       "symbol": "MPHASIS",
@@ -492,16 +492,16 @@
       "weighted_entry": 2828.59,
       "risk_per_share": 87.67,
       "target_2r": 3003.93,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -12.96,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -14.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-29",
       "exit_date": "2025-09-01",
       "exit_price": 2734.68,
       "status": "CLOSED",
-      "sessions_held": 326
+      "sessions_held": 327
     },
     {
       "symbol": "MPHASIS",
@@ -531,16 +531,16 @@
       "weighted_entry": 2431.45,
       "risk_per_share": 134.1,
       "target_2r": 2699.65,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 1.26,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -0.68,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-06",
       "exit_price": 2281.38,
       "status": "CLOSED",
-      "sessions_held": 409
+      "sessions_held": 410
     },
     {
       "symbol": "MPHASIS",
@@ -570,16 +570,16 @@
       "weighted_entry": 2423.71,
       "risk_per_share": 100.62,
       "target_2r": 2624.96,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 1.58,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -0.36,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-03",
       "exit_price": 2282.05,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "MPHASIS",
@@ -609,16 +609,16 @@
       "weighted_entry": 2536.02,
       "risk_per_share": 133.58,
       "target_2r": 2803.18,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -2.92,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -4.77,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-30",
       "exit_price": 2729.66,
       "status": "CLOSED",
-      "sessions_held": 464
+      "sessions_held": 465
     },
     {
       "symbol": "MPHASIS",
@@ -648,16 +648,16 @@
       "weighted_entry": 2917.5,
       "risk_per_share": 95.14,
       "target_2r": 3107.77,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -15.61,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -17.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-19",
       "exit_date": "2024-12-20",
       "exit_price": 3045.85,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "MPHASIS",
@@ -687,16 +687,16 @@
       "weighted_entry": 2935.28,
       "risk_per_share": 118.14,
       "target_2r": 3171.55,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -16.12,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -17.72,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-22",
       "exit_price": 2841.78,
       "status": "CLOSED",
-      "sessions_held": 534
+      "sessions_held": 535
     },
     {
       "symbol": "MPHASIS",
@@ -726,16 +726,16 @@
       "weighted_entry": 2895.78,
       "risk_per_share": 117.6,
       "target_2r": 3130.98,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -14.98,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -16.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-06",
       "exit_date": "2024-09-09",
       "exit_price": 2913.61,
       "status": "CLOSED",
-      "sessions_held": 578
+      "sessions_held": 579
     },
     {
       "symbol": "MPHASIS",
@@ -765,16 +765,16 @@
       "weighted_entry": 2264.87,
       "risk_per_share": 93.26,
       "target_2r": 2451.38,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 8.7,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 6.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 2238.46,
       "status": "CLOSED",
-      "sessions_held": 626
+      "sessions_held": 627
     },
     {
       "symbol": "MPHASIS",
@@ -804,16 +804,16 @@
       "weighted_entry": 2249.16,
       "risk_per_share": 72.24,
       "target_2r": 2393.63,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 9.46,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-29",
       "exit_date": "2024-05-30",
       "exit_price": 2208.41,
       "status": "CLOSED",
-      "sessions_held": 637
+      "sessions_held": 638
     },
     {
       "symbol": "MPHASIS",
@@ -843,16 +843,16 @@
       "weighted_entry": 2581.1,
       "risk_per_share": 103.15,
       "target_2r": 2787.4,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -4.61,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -6.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-21",
       "exit_date": "2024-02-22",
       "exit_price": 2505.62,
       "status": "CLOSED",
-      "sessions_held": 699
+      "sessions_held": 700
     },
     {
       "symbol": "MPHASIS",
@@ -882,16 +882,16 @@
       "weighted_entry": 2555.23,
       "risk_per_share": 96.34,
       "target_2r": 2747.92,
-      "latest_close": 2462.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -3.65,
+      "latest_close": 2415.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -5.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-14",
       "exit_date": "2024-02-15",
       "exit_price": 2405.71,
       "status": "CLOSED",
-      "sessions_held": 701
+      "sessions_held": 702
     }
   ]
 }

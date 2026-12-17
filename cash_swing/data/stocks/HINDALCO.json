@@ -1,14 +1,8 @@
 {
   "symbol": "HINDALCO",
   "company": "Hindalco Industries Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 15.44,
-      "plus_di14": 21.84,
-      "minus_di14": 23.69
-    },
     {
       "date": "2026-12-11",
       "adx14": 15.51,
@@ -32,6 +26,12 @@
       "adx14": 12.83,
       "plus_di14": 24.2,
       "minus_di14": 23.63
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 12.46,
+      "plus_di14": 22.51,
+      "minus_di14": 26.24
     }
   ],
   "setups": [
@@ -49,30 +49,30 @@
       "di_crossover_up": true,
       "di_crossover_down": false,
       "assessment_updated_date": "2026-12-16",
-      "assessment_basis": "latest_completed_session",
+      "assessment_basis": "original_signal_date",
       "signal_date": "2026-12-16",
-      "entry_date": "NEXT SESSION (PENDING)",
-      "entry_price": 925.0,
+      "entry_date": "2026-12-17",
+      "entry_price": 927.0,
       "atr14": 17.64,
-      "initial_stop": 902.95,
+      "initial_stop": 904.95,
       "stage2_signal_date": null,
       "stage2_entry_date": null,
       "stage2_entry_price": null,
-      "quantity_stage1": 54,
+      "quantity_stage1": 53,
       "quantity_stage2": 0,
-      "weighted_entry": 925.0,
+      "weighted_entry": 927.0,
       "risk_per_share": 22.05,
-      "target_2r": 969.1,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 0.0,
+      "target_2r": 971.1,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -1.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
-      "ema9_exit_signal_date": null,
+      "ema9_exit_signal_date": "2026-12-17",
       "exit_date": null,
       "exit_price": null,
-      "status": "OPEN",
-      "sessions_held": 0
+      "status": "CLOSED",
+      "sessions_held": 1
     },
     {
       "symbol": "HINDALCO",
@@ -102,16 +102,16 @@
       "weighted_entry": 926.0,
       "risk_per_share": 27.62,
       "target_2r": 981.24,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -0.11,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -1.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-10",
       "exit_date": "2026-12-11",
       "exit_price": 899.0,
       "status": "CLOSED",
-      "sessions_held": 5
+      "sessions_held": 6
     },
     {
       "symbol": "HINDALCO",
@@ -141,16 +141,16 @@
       "weighted_entry": 927.9,
       "risk_per_share": 26.81,
       "target_2r": 981.53,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -0.31,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -1.48,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 901.09,
       "status": "CLOSED",
-      "sessions_held": 27
+      "sessions_held": 28
     },
     {
       "symbol": "HINDALCO",
@@ -180,16 +180,16 @@
       "weighted_entry": 1038.19,
       "risk_per_share": 21.21,
       "target_2r": 1080.62,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -10.9,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -11.95,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-14",
       "exit_date": "2026-08-17",
       "exit_price": 1033.0,
       "status": "CLOSED",
-      "sessions_held": 92
+      "sessions_held": 93
     },
     {
       "symbol": "HINDALCO",
@@ -219,16 +219,16 @@
       "weighted_entry": 1026.76,
       "risk_per_share": 37.97,
       "target_2r": 1102.7,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -9.91,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -10.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 1037.89,
       "status": "CLOSED",
-      "sessions_held": 171
+      "sessions_held": 172
     },
     {
       "symbol": "HINDALCO",
@@ -258,16 +258,16 @@
       "weighted_entry": 953.03,
       "risk_per_share": 39.43,
       "target_2r": 1031.89,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -2.94,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -4.08,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-13",
       "exit_price": 910.62,
       "status": "CLOSED",
-      "sessions_held": 192
+      "sessions_held": 193
     },
     {
       "symbol": "HINDALCO",
@@ -297,16 +297,16 @@
       "weighted_entry": 912.83,
       "risk_per_share": 18.81,
       "target_2r": 950.45,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 1.33,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 0.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 897.32,
       "status": "CLOSED",
-      "sessions_held": 257
+      "sessions_held": 258
     },
     {
       "symbol": "HINDALCO",
@@ -336,16 +336,16 @@
       "weighted_entry": 874.1,
       "risk_per_share": 19.22,
       "target_2r": 912.54,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 5.82,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 4.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 697.36,
       "status": "CLOSED",
-      "sessions_held": 330
+      "sessions_held": 331
     },
     {
       "symbol": "HINDALCO",
@@ -375,16 +375,16 @@
       "weighted_entry": 848.46,
       "risk_per_share": 14.73,
       "target_2r": 877.92,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 9.02,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-08",
       "exit_date": "2025-07-09",
       "exit_price": 683.4,
       "status": "CLOSED",
-      "sessions_held": 368
+      "sessions_held": 369
     },
     {
       "symbol": "HINDALCO",
@@ -414,16 +414,16 @@
       "weighted_entry": 852.56,
       "risk_per_share": 16.7,
       "target_2r": 885.95,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 8.5,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 7.22,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-13",
       "exit_price": 627.11,
       "status": "CLOSED",
-      "sessions_held": 377
+      "sessions_held": 378
     },
     {
       "symbol": "HINDALCO",
@@ -453,16 +453,16 @@
       "weighted_entry": 644.36,
       "risk_per_share": 20.47,
       "target_2r": 685.3,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 43.55,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 41.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-22",
       "exit_date": "2025-05-23",
       "exit_price": 644.88,
       "status": "CLOSED",
-      "sessions_held": 397
+      "sessions_held": 398
     },
     {
       "symbol": "HINDALCO",
@@ -492,16 +492,16 @@
       "weighted_entry": 615.39,
       "risk_per_share": 22.78,
       "target_2r": 660.95,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 50.31,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 48.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-25",
       "exit_date": "2025-02-27",
       "exit_price": 617.33,
       "status": "CLOSED",
-      "sessions_held": 452
+      "sessions_held": 453
     },
     {
       "symbol": "HINDALCO",
@@ -531,16 +531,16 @@
       "weighted_entry": 630.27,
       "risk_per_share": 15.4,
       "target_2r": 661.08,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 46.76,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 45.04,
       "target_2r_touched": true,
       "hard_stop_date": "2024-12-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-13",
       "exit_price": 647.25,
       "status": "CLOSED",
-      "sessions_held": 499
+      "sessions_held": 500
     },
     {
       "symbol": "HINDALCO",
@@ -570,16 +570,16 @@
       "weighted_entry": 634.2,
       "risk_per_share": 18.84,
       "target_2r": 671.88,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 45.85,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 44.14,
       "target_2r_touched": true,
       "hard_stop_date": "2024-09-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-19",
       "exit_price": 661.6,
       "status": "CLOSED",
-      "sessions_held": 557
+      "sessions_held": 558
     },
     {
       "symbol": "HINDALCO",
@@ -609,16 +609,16 @@
       "weighted_entry": 685.05,
       "risk_per_share": 27.24,
       "target_2r": 739.53,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 35.03,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 33.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-02",
       "exit_date": "2024-09-03",
       "exit_price": 679.1,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "HINDALCO",
@@ -648,16 +648,16 @@
       "weighted_entry": 566.15,
       "risk_per_share": 18.31,
       "target_2r": 602.78,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 63.38,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 61.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 603.99,
       "status": "CLOSED",
-      "sessions_held": 675
+      "sessions_held": 676
     },
     {
       "symbol": "HINDALCO",
@@ -687,16 +687,16 @@
       "weighted_entry": 576.5,
       "risk_per_share": 18.88,
       "target_2r": 614.25,
-      "latest_close": 925.0,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": 60.45,
+      "latest_close": 914.15,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": 58.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-12",
       "exit_date": "2024-02-13",
       "exit_price": 529.27,
       "status": "CLOSED",
-      "sessions_held": 707
+      "sessions_held": 708
     }
   ]
 }

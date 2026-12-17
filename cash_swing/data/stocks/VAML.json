@@ -1,14 +1,8 @@
 {
   "symbol": "VAML",
   "company": "Vedanta Aluminium Metal Ltd.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-10",
-      "adx14": 19.88,
-      "plus_di14": 25.73,
-      "minus_di14": 19.04
-    },
     {
       "date": "2026-12-11",
       "adx14": 18.79,
@@ -32,6 +26,12 @@
       "adx14": 17.88,
       "plus_di14": 28.39,
       "minus_di14": 17.99
+    },
+    {
+      "date": "2026-12-17",
+      "adx14": 16.83,
+      "plus_di14": 25.42,
+      "minus_di14": 23.83
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 392.0,
       "risk_per_share": 20.06,
       "target_2r": 432.12,
-      "latest_close": 384.6,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -1.89,
+      "latest_close": 365.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -6.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-09",
       "exit_date": "2026-12-10",
       "exit_price": 391.75,
       "status": "CLOSED",
-      "sessions_held": 11
+      "sessions_held": 12
     },
     {
       "symbol": "VAML",
@@ -102,16 +102,16 @@
       "weighted_entry": 388.4,
       "risk_per_share": 18.29,
       "target_2r": 424.97,
-      "latest_close": 384.6,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -0.98,
+      "latest_close": 365.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -6.02,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-18",
       "exit_price": 370.11,
       "status": "CLOSED",
-      "sessions_held": 24
+      "sessions_held": 25
     },
     {
       "symbol": "VAML",
@@ -141,16 +141,16 @@
       "weighted_entry": 464.9,
       "risk_per_share": 15.65,
       "target_2r": 496.19,
-      "latest_close": 384.6,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -17.27,
+      "latest_close": 365.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -21.49,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-31",
       "exit_price": 449.25,
       "status": "CLOSED",
-      "sessions_held": 75
+      "sessions_held": 76
     },
     {
       "symbol": "VAML",
@@ -180,16 +180,16 @@
       "weighted_entry": 463.55,
       "risk_per_share": 18.37,
       "target_2r": 500.29,
-      "latest_close": 384.6,
-      "latest_date": "2026-12-16",
-      "unrealised_return_pct": -17.03,
+      "latest_close": 365.0,
+      "latest_date": "2026-12-17",
+      "unrealised_return_pct": -21.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 461.6,
       "status": "CLOSED",
-      "sessions_held": 91
+      "sessions_held": 92
     }
   ]
 }
