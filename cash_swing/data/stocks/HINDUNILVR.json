@@ -1,14 +1,8 @@
 {
   "symbol": "HINDUNILVR",
   "company": "Hindustan Unilever Ltd.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 40.95,
-      "plus_di14": 31.88,
-      "minus_di14": 12.76
-    },
     {
       "date": "2026-12-14",
       "adx14": 40.16,
@@ -32,6 +26,12 @@
       "adx14": 37.34,
       "plus_di14": 24.73,
       "minus_di14": 16.18
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 35.55,
+      "plus_di14": 23.0,
+      "minus_di14": 17.99
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1973.76,
       "risk_per_share": 60.06,
       "target_2r": 2093.87,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 9.79,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 10.33,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-14",
       "exit_date": "2026-12-15",
       "exit_price": 2200.0,
       "status": "CLOSED",
-      "sessions_held": 30
+      "sessions_held": 31
     },
     {
       "symbol": "HINDUNILVR",
@@ -102,16 +102,16 @@
       "weighted_entry": 2028.53,
       "risk_per_share": 43.48,
       "target_2r": 2115.49,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 6.83,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.35,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-28",
       "exit_price": 2110.69,
       "status": "CLOSED",
-      "sessions_held": 98
+      "sessions_held": 99
     },
     {
       "symbol": "HINDUNILVR",
@@ -141,16 +141,16 @@
       "weighted_entry": 2031.18,
       "risk_per_share": 49.87,
       "target_2r": 2130.91,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 6.69,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.21,
       "target_2r_touched": true,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 2115.6,
       "status": "CLOSED",
-      "sessions_held": 116
+      "sessions_held": 117
     },
     {
       "symbol": "HINDUNILVR",
@@ -180,16 +180,16 @@
       "weighted_entry": 2031.49,
       "risk_per_share": 54.44,
       "target_2r": 2140.38,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 6.67,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.19,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 2140.7,
       "status": "CLOSED",
-      "sessions_held": 124
+      "sessions_held": 125
     },
     {
       "symbol": "HINDUNILVR",
@@ -219,16 +219,16 @@
       "weighted_entry": 2218.07,
       "risk_per_share": 71.27,
       "target_2r": 2360.61,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -2.3,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -1.82,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 2224.86,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "HINDUNILVR",
@@ -258,16 +258,16 @@
       "weighted_entry": 2403.67,
       "risk_per_share": 73.15,
       "target_2r": 2549.97,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -9.85,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -9.41,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-12",
       "exit_price": 2304.88,
       "status": "CLOSED",
-      "sessions_held": 211
+      "sessions_held": 212
     },
     {
       "symbol": "HINDUNILVR",
@@ -297,16 +297,16 @@
       "weighted_entry": 2401.43,
       "risk_per_share": 35.04,
       "target_2r": 2471.51,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -9.76,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -9.32,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 2334.16,
       "status": "CLOSED",
-      "sessions_held": 233
+      "sessions_held": 234
     },
     {
       "symbol": "HINDUNILVR",
@@ -336,16 +336,16 @@
       "weighted_entry": 2416.7,
       "risk_per_share": 35.07,
       "target_2r": 2486.84,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -10.33,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -9.89,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-03",
       "exit_price": 2395.13,
       "status": "CLOSED",
-      "sessions_held": 257
+      "sessions_held": 258
     },
     {
       "symbol": "HINDUNILVR",
@@ -375,16 +375,16 @@
       "weighted_entry": 2438.52,
       "risk_per_share": 48.45,
       "target_2r": 2535.42,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -11.13,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -10.7,
       "target_2r_touched": true,
       "hard_stop_date": "2025-10-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-24",
       "exit_price": 2475.47,
       "status": "CLOSED",
-      "sessions_held": 286
+      "sessions_held": 287
     },
     {
       "symbol": "HINDUNILVR",
@@ -414,16 +414,16 @@
       "weighted_entry": 2394.15,
       "risk_per_share": 37.0,
       "target_2r": 2468.15,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -9.49,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -9.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-21",
       "exit_date": "2025-07-22",
       "exit_price": 2403.27,
       "status": "CLOSED",
-      "sessions_held": 358
+      "sessions_held": 359
     },
     {
       "symbol": "HINDUNILVR",
@@ -453,16 +453,16 @@
       "weighted_entry": 2278.99,
       "risk_per_share": 51.47,
       "target_2r": 2381.93,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -4.91,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -4.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 2160.36,
       "status": "CLOSED",
-      "sessions_held": 425
+      "sessions_held": 426
     },
     {
       "symbol": "HINDUNILVR",
@@ -492,16 +492,16 @@
       "weighted_entry": 2318.46,
       "risk_per_share": 58.87,
       "target_2r": 2436.2,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -6.53,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -6.08,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-05",
       "exit_date": "2025-02-06",
       "exit_price": 2310.86,
       "status": "CLOSED",
-      "sessions_held": 464
+      "sessions_held": 465
     },
     {
       "symbol": "HINDUNILVR",
@@ -531,16 +531,16 @@
       "weighted_entry": 2326.53,
       "risk_per_share": 47.52,
       "target_2r": 2421.56,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -6.86,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -6.4,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-14",
       "exit_price": 2297.43,
       "status": "CLOSED",
-      "sessions_held": 479
+      "sessions_held": 480
     },
     {
       "symbol": "HINDUNILVR",
@@ -559,9 +559,9 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2024-05-07",
       "entry_date": "2024-05-08",
-      "entry_price": 2230.57,
+      "entry_price": 2230.56,
       "atr14": 38.94,
-      "initial_stop": 2181.9,
+      "initial_stop": 2181.89,
       "stage2_signal_date": "2024-05-27",
       "stage2_entry_date": "2024-05-28",
       "stage2_entry_price": 2252.81,
@@ -570,16 +570,16 @@
       "weighted_entry": 2247.25,
       "risk_per_share": 48.67,
       "target_2r": 2344.59,
-      "latest_close": 2167.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -3.57,
+      "latest_close": 2177.6,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -3.1,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-16",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-16",
-      "exit_price": 2181.9,
+      "exit_price": 2181.89,
       "status": "CLOSED",
-      "sessions_held": 648
+      "sessions_held": 649
     }
   ]
 }

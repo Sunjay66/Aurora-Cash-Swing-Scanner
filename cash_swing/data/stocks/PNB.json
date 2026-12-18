@@ -1,14 +1,8 @@
 {
   "symbol": "PNB",
   "company": "Punjab National Bank",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 41.75,
-      "plus_di14": 25.87,
-      "minus_di14": 15.83
-    },
     {
       "date": "2026-12-14",
       "adx14": 39.13,
@@ -32,6 +26,12 @@
       "adx14": 32.41,
       "plus_di14": 19.75,
       "minus_di14": 22.08
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 30.67,
+      "plus_di14": 23.42,
+      "minus_di14": 19.95
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 116.8,
       "risk_per_share": 3.8,
       "target_2r": 124.41,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 23.17,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 27.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-15",
       "exit_date": "2026-10-16",
       "exit_price": 116.29,
       "status": "CLOSED",
-      "sessions_held": 44
+      "sessions_held": 45
     },
     {
       "symbol": "PNB",
@@ -102,16 +102,16 @@
       "weighted_entry": 111.98,
       "risk_per_share": 3.17,
       "target_2r": 118.33,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 28.46,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 32.79,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-21",
       "exit_date": "2026-08-24",
       "exit_price": 116.5,
       "status": "CLOSED",
-      "sessions_held": 103
+      "sessions_held": 104
     },
     {
       "symbol": "PNB",
@@ -141,16 +141,16 @@
       "weighted_entry": 107.91,
       "risk_per_share": 3.11,
       "target_2r": 114.13,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 33.31,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 37.79,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-11",
       "exit_price": 103.1,
       "status": "CLOSED",
-      "sessions_held": 131
+      "sessions_held": 132
     },
     {
       "symbol": "PNB",
@@ -180,16 +180,16 @@
       "weighted_entry": 109.09,
       "risk_per_share": 4.79,
       "target_2r": 118.67,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 31.88,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 36.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 109.53,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "PNB",
@@ -219,16 +219,16 @@
       "weighted_entry": 111.91,
       "risk_per_share": 4.16,
       "target_2r": 120.23,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 28.55,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 32.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-02",
       "exit_date": "2026-03-04",
       "exit_price": 120.86,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "PNB",
@@ -258,16 +258,16 @@
       "weighted_entry": 110.28,
       "risk_per_share": 2.66,
       "target_2r": 115.59,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 30.45,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 34.84,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 119.52,
       "status": "CLOSED",
-      "sessions_held": 239
+      "sessions_held": 240
     },
     {
       "symbol": "PNB",
@@ -297,16 +297,16 @@
       "weighted_entry": 105.44,
       "risk_per_share": 2.34,
       "target_2r": 110.12,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 36.43,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 41.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 104.85,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "PNB",
@@ -336,16 +336,16 @@
       "weighted_entry": 103.1,
       "risk_per_share": 3.54,
       "target_2r": 110.18,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 39.54,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 44.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 99.35,
       "status": "CLOSED",
-      "sessions_held": 393
+      "sessions_held": 394
     },
     {
       "symbol": "PNB",
@@ -375,16 +375,16 @@
       "weighted_entry": 93.66,
       "risk_per_share": 2.75,
       "target_2r": 99.15,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 53.6,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 58.77,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 88.39,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "PNB",
@@ -414,16 +414,16 @@
       "weighted_entry": 103.25,
       "risk_per_share": 3.9,
       "target_2r": 111.04,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 39.33,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 44.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 101.05,
       "status": "CLOSED",
-      "sessions_held": 509
+      "sessions_held": 510
     },
     {
       "symbol": "PNB",
@@ -453,16 +453,16 @@
       "weighted_entry": 103.63,
       "risk_per_share": 5.02,
       "target_2r": 113.67,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 38.82,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-12",
       "exit_date": "2024-11-13",
       "exit_price": 97.55,
       "status": "CLOSED",
-      "sessions_held": 522
+      "sessions_held": 523
     },
     {
       "symbol": "PNB",
@@ -492,16 +492,16 @@
       "weighted_entry": 107.96,
       "risk_per_share": 4.44,
       "target_2r": 116.84,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 33.26,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 37.74,
       "target_2r_touched": true,
       "hard_stop_date": "2024-08-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-02",
       "exit_price": 114.27,
       "status": "CLOSED",
-      "sessions_held": 591
+      "sessions_held": 592
     },
     {
       "symbol": "PNB",
@@ -531,16 +531,16 @@
       "weighted_entry": 108.64,
       "risk_per_share": 7.24,
       "target_2r": 123.12,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 32.42,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 36.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-21",
       "exit_date": "2024-06-24",
       "exit_price": 118.71,
       "status": "CLOSED",
-      "sessions_held": 620
+      "sessions_held": 621
     },
     {
       "symbol": "PNB",
@@ -570,16 +570,16 @@
       "weighted_entry": 109.58,
       "risk_per_share": 4.38,
       "target_2r": 118.34,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 31.29,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 35.7,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 122.93,
       "status": "CLOSED",
-      "sessions_held": 630
+      "sessions_held": 631
     },
     {
       "symbol": "PNB",
@@ -609,16 +609,16 @@
       "weighted_entry": 107.57,
       "risk_per_share": 5.18,
       "target_2r": 117.92,
-      "latest_close": 143.86,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 33.74,
+      "latest_close": 148.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 38.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 121.2,
       "status": "CLOSED",
-      "sessions_held": 671
+      "sessions_held": 672
     }
   ]
 }

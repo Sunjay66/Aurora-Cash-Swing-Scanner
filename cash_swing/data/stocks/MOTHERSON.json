@@ -1,14 +1,8 @@
 {
   "symbol": "MOTHERSON",
   "company": "Samvardhana Motherson International Ltd.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 9.78,
-      "plus_di14": 24.15,
-      "minus_di14": 17.1
-    },
     {
       "date": "2026-12-14",
       "adx14": 10.51,
@@ -32,6 +26,12 @@
       "adx14": 13.57,
       "plus_di14": 24.38,
       "minus_di14": 14.97
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 13.72,
+      "plus_di14": 23.16,
+      "minus_di14": 16.88
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 161.15,
       "risk_per_share": 5.59,
       "target_2r": 172.34,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 4.87,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 3.12,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 155.56,
       "status": "CLOSED",
-      "sessions_held": 29
+      "sessions_held": 30
     },
     {
       "symbol": "MOTHERSON",
@@ -102,16 +102,16 @@
       "weighted_entry": 165.0,
       "risk_per_share": 4.85,
       "target_2r": 174.7,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 2.42,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 0.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-28",
       "exit_date": "2026-09-29",
       "exit_price": 162.08,
       "status": "CLOSED",
-      "sessions_held": 55
+      "sessions_held": 56
     },
     {
       "symbol": "MOTHERSON",
@@ -141,16 +141,16 @@
       "weighted_entry": 144.2,
       "risk_per_share": 4.91,
       "target_2r": 154.01,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 17.2,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 15.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-25",
       "exit_date": "2026-08-26",
       "exit_price": 167.0,
       "status": "CLOSED",
-      "sessions_held": 100
+      "sessions_held": 101
     },
     {
       "symbol": "MOTHERSON",
@@ -180,16 +180,16 @@
       "weighted_entry": 145.0,
       "risk_per_share": 4.49,
       "target_2r": 153.97,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 16.55,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 14.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 142.2,
       "status": "CLOSED",
-      "sessions_held": 102
+      "sessions_held": 103
     },
     {
       "symbol": "MOTHERSON",
@@ -219,16 +219,16 @@
       "weighted_entry": 123.85,
       "risk_per_share": 6.38,
       "target_2r": 136.62,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 36.46,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 34.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-29",
       "exit_date": "2026-04-30",
       "exit_price": 123.03,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "MOTHERSON",
@@ -258,16 +258,16 @@
       "weighted_entry": 123.7,
       "risk_per_share": 5.18,
       "target_2r": 134.07,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 36.62,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 34.33,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-06",
       "exit_price": 116.18,
       "status": "CLOSED",
-      "sessions_held": 213
+      "sessions_held": 214
     },
     {
       "symbol": "MOTHERSON",
@@ -297,16 +297,16 @@
       "weighted_entry": 120.76,
       "risk_per_share": 3.58,
       "target_2r": 127.93,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 39.94,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 37.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-24",
       "exit_date": "2025-11-25",
       "exit_price": 108.69,
       "status": "CLOSED",
-      "sessions_held": 270
+      "sessions_held": 271
     },
     {
       "symbol": "MOTHERSON",
@@ -336,16 +336,16 @@
       "weighted_entry": 103.48,
       "risk_per_share": 3.39,
       "target_2r": 110.27,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 63.31,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 60.57,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 104.49,
       "status": "CLOSED",
-      "sessions_held": 314
+      "sessions_held": 315
     },
     {
       "symbol": "MOTHERSON",
@@ -375,16 +375,16 @@
       "weighted_entry": 93.49,
       "risk_per_share": 5.44,
       "target_2r": 104.38,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 80.76,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 77.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-02",
       "exit_date": "2025-05-05",
       "exit_price": 87.74,
       "status": "CLOSED",
-      "sessions_held": 412
+      "sessions_held": 413
     },
     {
       "symbol": "MOTHERSON",
@@ -414,16 +414,16 @@
       "weighted_entry": 93.84,
       "risk_per_share": 3.52,
       "target_2r": 100.87,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 80.09,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 77.08,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 86.05,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "MOTHERSON",
@@ -453,16 +453,16 @@
       "weighted_entry": 101.95,
       "risk_per_share": 4.43,
       "target_2r": 110.81,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 65.77,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 62.99,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 134.48,
       "status": "CLOSED",
-      "sessions_held": 557
+      "sessions_held": 558
     },
     {
       "symbol": "MOTHERSON",
@@ -492,16 +492,16 @@
       "weighted_entry": 103.37,
       "risk_per_share": 6.33,
       "target_2r": 116.03,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 63.49,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 60.75,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-02",
       "exit_date": "2024-09-03",
       "exit_price": 127.4,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "MOTHERSON",
@@ -531,16 +531,16 @@
       "weighted_entry": 90.12,
       "risk_per_share": 3.17,
       "target_2r": 96.47,
-      "latest_close": 169.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 87.52,
+      "latest_close": 166.17,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 84.38,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-09",
       "exit_date": "2024-04-10",
       "exit_price": 77.46,
       "status": "CLOSED",
-      "sessions_held": 673
+      "sessions_held": 674
     }
   ]
 }

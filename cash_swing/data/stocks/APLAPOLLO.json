@@ -1,14 +1,8 @@
 {
   "symbol": "APLAPOLLO",
   "company": "APL Apollo Tubes Ltd.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 34.63,
-      "plus_di14": 19.54,
-      "minus_di14": 38.84
-    },
     {
       "date": "2026-12-14",
       "adx14": 34.52,
@@ -32,6 +26,12 @@
       "adx14": 32.71,
       "plus_di14": 24.02,
       "minus_di14": 33.75
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 31.58,
+      "plus_di14": 22.87,
+      "minus_di14": 32.13
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2205.0,
       "risk_per_share": 83.16,
       "target_2r": 2371.32,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -24.26,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -25.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-17",
       "exit_date": "2026-11-18",
       "exit_price": 2188.5,
       "status": "CLOSED",
-      "sessions_held": 33
+      "sessions_held": 34
     },
     {
       "symbol": "APLAPOLLO",
@@ -102,16 +102,16 @@
       "weighted_entry": 1921.8,
       "risk_per_share": 41.24,
       "target_2r": 2004.29,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -13.1,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -14.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-31",
       "exit_date": "2026-08-03",
       "exit_price": 1813.31,
       "status": "CLOSED",
-      "sessions_held": 100
+      "sessions_held": 101
     },
     {
       "symbol": "APLAPOLLO",
@@ -141,16 +141,16 @@
       "weighted_entry": 2129.65,
       "risk_per_share": 93.98,
       "target_2r": 2317.6,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -21.58,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -22.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 2020.22,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 168
     },
     {
       "symbol": "APLAPOLLO",
@@ -180,16 +180,16 @@
       "weighted_entry": 2053.87,
       "risk_per_share": 39.78,
       "target_2r": 2133.44,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -18.69,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -19.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 1896.99,
       "status": "CLOSED",
-      "sessions_held": 245
+      "sessions_held": 246
     },
     {
       "symbol": "APLAPOLLO",
@@ -219,16 +219,16 @@
       "weighted_entry": 2045.09,
       "risk_per_share": 39.18,
       "target_2r": 2123.45,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -18.34,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -19.28,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-08",
       "exit_price": 1730.9,
       "status": "CLOSED",
-      "sessions_held": 254
+      "sessions_held": 255
     },
     {
       "symbol": "APLAPOLLO",
@@ -258,16 +258,16 @@
       "weighted_entry": 1689.51,
       "risk_per_share": 44.39,
       "target_2r": 1778.29,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -1.15,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -2.3,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-28",
       "exit_price": 1604.26,
       "status": "CLOSED",
-      "sessions_held": 325
+      "sessions_held": 326
     },
     {
       "symbol": "APLAPOLLO",
@@ -297,16 +297,16 @@
       "weighted_entry": 1518.25,
       "risk_per_share": 67.48,
       "target_2r": 1653.21,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 10.0,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 8.72,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 1489.05,
       "status": "CLOSED",
-      "sessions_held": 430
+      "sessions_held": 431
     },
     {
       "symbol": "APLAPOLLO",
@@ -336,16 +336,16 @@
       "weighted_entry": 1507.36,
       "risk_per_share": 76.02,
       "target_2r": 1659.39,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 10.79,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 9.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-10",
       "exit_date": "2025-03-11",
       "exit_price": 1419.41,
       "status": "CLOSED",
-      "sessions_held": 440
+      "sessions_held": 441
     },
     {
       "symbol": "APLAPOLLO",
@@ -375,16 +375,16 @@
       "weighted_entry": 1537.08,
       "risk_per_share": 67.6,
       "target_2r": 1672.27,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 8.65,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.39,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-27",
       "exit_price": 1508.81,
       "status": "CLOSED",
-      "sessions_held": 471
+      "sessions_held": 472
     },
     {
       "symbol": "APLAPOLLO",
@@ -414,16 +414,16 @@
       "weighted_entry": 1536.36,
       "risk_per_share": 48.24,
       "target_2r": 1632.84,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 8.7,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.44,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-08",
       "exit_price": 1525.19,
       "status": "CLOSED",
-      "sessions_held": 485
+      "sessions_held": 486
     },
     {
       "symbol": "APLAPOLLO",
@@ -453,16 +453,16 @@
       "weighted_entry": 1566.8,
       "risk_per_share": 65.82,
       "target_2r": 1698.44,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 6.59,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 5.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 1540.67,
       "status": "CLOSED",
-      "sessions_held": 505
+      "sessions_held": 506
     },
     {
       "symbol": "APLAPOLLO",
@@ -492,16 +492,16 @@
       "weighted_entry": 1556.26,
       "risk_per_share": 72.94,
       "target_2r": 1702.13,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 7.31,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 6.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-13",
       "exit_date": "2024-11-14",
       "exit_price": 1490.04,
       "status": "CLOSED",
-      "sessions_held": 521
+      "sessions_held": 522
     },
     {
       "symbol": "APLAPOLLO",
@@ -531,16 +531,16 @@
       "weighted_entry": 1542.9,
       "risk_per_share": 53.36,
       "target_2r": 1649.61,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 8.24,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 6.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 1427.0,
       "status": "CLOSED",
-      "sessions_held": 558
+      "sessions_held": 559
     },
     {
       "symbol": "APLAPOLLO",
@@ -570,16 +570,16 @@
       "weighted_entry": 1554.42,
       "risk_per_share": 49.84,
       "target_2r": 1654.1,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 7.44,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 6.19,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-30",
       "exit_price": 1435.59,
       "status": "CLOSED",
-      "sessions_held": 570
+      "sessions_held": 571
     },
     {
       "symbol": "APLAPOLLO",
@@ -609,16 +609,16 @@
       "weighted_entry": 1586.03,
       "risk_per_share": 68.42,
       "target_2r": 1722.87,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 5.29,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 4.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-04",
       "exit_date": "2024-07-05",
       "exit_price": 1557.52,
       "status": "CLOSED",
-      "sessions_held": 611
+      "sessions_held": 612
     },
     {
       "symbol": "APLAPOLLO",
@@ -648,16 +648,16 @@
       "weighted_entry": 1588.69,
       "risk_per_share": 84.04,
       "target_2r": 1756.78,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 5.12,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 3.9,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-26",
       "exit_date": "2024-06-27",
       "exit_price": 1576.95,
       "status": "CLOSED",
-      "sessions_held": 617
+      "sessions_held": 618
     },
     {
       "symbol": "APLAPOLLO",
@@ -687,16 +687,16 @@
       "weighted_entry": 1595.42,
       "risk_per_share": 85.69,
       "target_2r": 1766.79,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 4.67,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 3.46,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-12",
       "exit_price": 1560.83,
       "status": "CLOSED",
-      "sessions_held": 624
+      "sessions_held": 625
     },
     {
       "symbol": "APLAPOLLO",
@@ -726,16 +726,16 @@
       "weighted_entry": 1573.99,
       "risk_per_share": 77.99,
       "target_2r": 1729.97,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 6.1,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 4.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 1483.35,
       "status": "CLOSED",
-      "sessions_held": 670
+      "sessions_held": 671
     },
     {
       "symbol": "APLAPOLLO",
@@ -765,16 +765,16 @@
       "weighted_entry": 1538.62,
       "risk_per_share": 53.07,
       "target_2r": 1644.75,
-      "latest_close": 1670.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 8.54,
+      "latest_close": 1650.7,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 7.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-13",
       "exit_date": "2024-03-14",
       "exit_price": 1475.44,
       "status": "CLOSED",
-      "sessions_held": 691
+      "sessions_held": 692
     }
   ]
 }

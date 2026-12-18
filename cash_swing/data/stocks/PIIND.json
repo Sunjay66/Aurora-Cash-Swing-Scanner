@@ -1,14 +1,8 @@
 {
   "symbol": "PIIND",
   "company": "PI Industries Ltd.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 39.0,
-      "plus_di14": 12.1,
-      "minus_di14": 46.36
-    },
     {
       "date": "2026-12-14",
       "adx14": 40.56,
@@ -32,6 +26,12 @@
       "adx14": 44.93,
       "plus_di14": 9.63,
       "minus_di14": 42.73
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 45.72,
+      "plus_di14": 11.41,
+      "minus_di14": 40.33
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2696.32,
       "risk_per_share": 69.51,
       "target_2r": 2835.34,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -50.49,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -50.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-10",
       "exit_date": "2026-08-11",
       "exit_price": 2752.0,
       "status": "CLOSED",
-      "sessions_held": 100
+      "sessions_held": 101
     },
     {
       "symbol": "PIIND",
@@ -102,16 +102,16 @@
       "weighted_entry": 3089.09,
       "risk_per_share": 140.99,
       "target_2r": 3371.06,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -56.78,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -57.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 3054.34,
       "status": "CLOSED",
-      "sessions_held": 168
+      "sessions_held": 169
     },
     {
       "symbol": "PIIND",
@@ -141,16 +141,16 @@
       "weighted_entry": 3072.23,
       "risk_per_share": 138.93,
       "target_2r": 3350.09,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -56.55,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -56.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 3073.6,
       "status": "CLOSED",
-      "sessions_held": 207
+      "sessions_held": 208
     },
     {
       "symbol": "PIIND",
@@ -180,16 +180,16 @@
       "weighted_entry": 3216.88,
       "risk_per_share": 79.82,
       "target_2r": 3376.53,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -58.5,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -58.72,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-04",
       "exit_price": 3605.87,
       "status": "CLOSED",
-      "sessions_held": 277
+      "sessions_held": 278
     },
     {
       "symbol": "PIIND",
@@ -219,16 +219,16 @@
       "weighted_entry": 3621.89,
       "risk_per_share": 160.74,
       "target_2r": 3943.37,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -63.14,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -63.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 3537.74,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 417
     },
     {
       "symbol": "PIIND",
@@ -258,25 +258,25 @@
       "weighted_entry": 3517.93,
       "risk_per_share": 139.24,
       "target_2r": 3796.41,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -62.05,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -62.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 3036.6,
       "status": "CLOSED",
-      "sessions_held": 434
+      "sessions_held": 435
     },
     {
       "symbol": "PIIND",
       "company": "PI Industries Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 17.62, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.48, showing improving trend strength. +DI (21.63) is above -DI (13.29), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.02x the preceding 20-session average, below the 1.2x confirmation threshold. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 17.62, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.48, showing improving trend strength. +DI (21.63) is above -DI (13.30), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.02x the preceding 20-session average, below the 1.2x confirmation threshold. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 17.62,
       "plus_di14_signal": 21.63,
-      "minus_di14_signal": 13.29,
+      "minus_di14_signal": 13.3,
       "adx_rising": false,
       "relative_volume": 1.02,
       "breakout_5d": true,
@@ -297,16 +297,16 @@
       "weighted_entry": 3808.52,
       "risk_per_share": 158.64,
       "target_2r": 4125.8,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -64.95,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -65.14,
       "target_2r_touched": true,
       "hard_stop_date": "2024-11-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-11",
       "exit_price": 4433.36,
       "status": "CLOSED",
-      "sessions_held": 522
+      "sessions_held": 523
     },
     {
       "symbol": "PIIND",
@@ -336,16 +336,16 @@
       "weighted_entry": 3716.67,
       "risk_per_share": 112.14,
       "target_2r": 3940.95,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -64.08,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -64.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-02",
       "exit_date": "2024-07-03",
       "exit_price": 3736.33,
       "status": "CLOSED",
-      "sessions_held": 622
+      "sessions_held": 623
     },
     {
       "symbol": "PIIND",
@@ -375,16 +375,16 @@
       "weighted_entry": 3704.42,
       "risk_per_share": 122.4,
       "target_2r": 3949.22,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -63.96,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -64.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-11",
       "exit_date": "2024-06-12",
       "exit_price": 3588.01,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "PIIND",
@@ -414,16 +414,16 @@
       "weighted_entry": 3577.89,
       "risk_per_share": 111.43,
       "target_2r": 3800.76,
-      "latest_close": 1335.0,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": -62.69,
+      "latest_close": 1327.8,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -62.89,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-12",
       "exit_price": 3341.51,
       "status": "CLOSED",
-      "sessions_held": 704
+      "sessions_held": 705
     }
   ]
 }

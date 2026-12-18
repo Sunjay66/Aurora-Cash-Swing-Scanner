@@ -1,1806 +1,1806 @@
 {
-  "market_date": "2026-12-17",
-  "generated_at_ist": "2026-12-18T00:13:32.097017+05:30",
+  "market_date": "2026-12-18",
+  "generated_at_ist": "2026-12-18T23:58:57.175994+05:30",
   "stocks": [
     {
       "symbol": "360ONE",
       "company": "360 ONE WAM Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1263.0,
-      "latest_high": 1276.0,
-      "latest_low": 1232.7,
-      "previous_close": 1243.4
+      "market_date": "2026-12-18",
+      "latest_close": 1265.0,
+      "latest_high": 1268.4,
+      "latest_low": 1235.1,
+      "previous_close": 1263.0
     },
     {
       "symbol": "ABB",
       "company": "ABB India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 7540.0,
-      "latest_high": 7808.0,
-      "latest_low": 7447.5,
-      "previous_close": 7448.0
+      "market_date": "2026-12-18",
+      "latest_close": 7507.5,
+      "latest_high": 7670.0,
+      "latest_low": 7507.5,
+      "previous_close": 7540.0
     },
     {
       "symbol": "APLAPOLLO",
       "company": "APL Apollo Tubes Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1670.0,
-      "latest_high": 1674.9,
-      "latest_low": 1584.6,
-      "previous_close": 1589.7
+      "market_date": "2026-12-18",
+      "latest_close": 1650.7,
+      "latest_high": 1672.0,
+      "latest_low": 1627.1,
+      "previous_close": 1670.0
     },
     {
       "symbol": "AUBANK",
       "company": "AU Small Finance Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 957.0,
-      "latest_high": 958.9,
-      "latest_low": 946.0,
-      "previous_close": 956.5
+      "market_date": "2026-12-18",
+      "latest_close": 958.3,
+      "latest_high": 962.4,
+      "latest_low": 950.1,
+      "previous_close": 957.0
     },
     {
       "symbol": "ADANIENSOL",
       "company": "Adani Energy Solutions Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1313.0,
-      "latest_high": 1328.7,
-      "latest_low": 1300.4,
-      "previous_close": 1327.1
+      "market_date": "2026-12-18",
+      "latest_close": 1315.0,
+      "latest_high": 1347.2,
+      "latest_low": 1292.6,
+      "previous_close": 1313.0
     },
     {
       "symbol": "ADANIENT",
       "company": "Adani Enterprises Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2401.7,
-      "latest_high": 2429.6,
-      "latest_low": 2388.1,
-      "previous_close": 2423.9
+      "market_date": "2026-12-18",
+      "latest_close": 2385.8,
+      "latest_high": 2453.0,
+      "latest_low": 2385.8,
+      "previous_close": 2401.7
     },
     {
       "symbol": "ADANIGREEN",
       "company": "Adani Green Energy Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1112.8,
-      "latest_high": 1135.4,
-      "latest_low": 1110.1,
-      "previous_close": 1131.5
+      "market_date": "2026-12-18",
+      "latest_close": 1122.9,
+      "latest_high": 1154.8,
+      "latest_low": 1110.4,
+      "previous_close": 1112.8
     },
     {
       "symbol": "ADANIPORTS",
       "company": "Adani Ports and Special Economic Zone Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1832.2,
-      "latest_high": 1842.0,
-      "latest_low": 1810.5,
-      "previous_close": 1837.2
+      "market_date": "2026-12-18",
+      "latest_close": 1825.4,
+      "latest_high": 1863.0,
+      "latest_low": 1825.4,
+      "previous_close": 1832.2
     },
     {
       "symbol": "ADANIPOWER",
       "company": "Adani Power Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 191.52,
-      "latest_high": 192.3,
-      "latest_low": 189.14,
-      "previous_close": 191.58
+      "market_date": "2026-12-18",
+      "latest_close": 190.12,
+      "latest_high": 194.52,
+      "latest_low": 189.7,
+      "previous_close": 191.52
     },
     {
       "symbol": "ATGL",
       "company": "Adani Total Gas Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 516.8,
-      "latest_high": 523.0,
-      "latest_low": 514.15,
-      "previous_close": 521.3
+      "market_date": "2026-12-18",
+      "latest_close": 514.15,
+      "latest_high": 526.5,
+      "latest_low": 513.0,
+      "previous_close": 516.8
     },
     {
       "symbol": "ABCAPITAL",
       "company": "Aditya Birla Capital Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 406.7,
-      "latest_high": 409.0,
-      "latest_low": 402.25,
-      "previous_close": 409.05
+      "market_date": "2026-12-18",
+      "latest_close": 409.35,
+      "latest_high": 412.15,
+      "latest_low": 404.0,
+      "previous_close": 406.7
     },
     {
       "symbol": "AMBUJACEM",
       "company": "Ambuja Cements Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 344.85,
-      "latest_high": 352.6,
-      "latest_low": 343.0,
-      "previous_close": 351.0
+      "market_date": "2026-12-18",
+      "latest_close": 341.0,
+      "latest_high": 347.5,
+      "latest_low": 339.1,
+      "previous_close": 344.85
     },
     {
       "symbol": "APARINDS",
       "company": "Apar Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 15492.0,
-      "latest_high": 15684.0,
-      "latest_low": 14733.0,
-      "previous_close": 14669.0
+      "market_date": "2026-12-18",
+      "latest_close": 16113.0,
+      "latest_high": 16113.0,
+      "latest_low": 15287.0,
+      "previous_close": 15492.0
     },
     {
       "symbol": "APOLLOHOSP",
       "company": "Apollo Hospitals Enterprise Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 9575.5,
-      "latest_high": 9669.0,
-      "latest_low": 9505.0,
-      "previous_close": 9566.0
+      "market_date": "2026-12-18",
+      "latest_close": 9628.0,
+      "latest_high": 9720.0,
+      "latest_low": 9526.0,
+      "previous_close": 9575.5
     },
     {
       "symbol": "ASHOKLEY",
       "company": "Ashok Leyland Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 147.68,
-      "latest_high": 149.2,
-      "latest_low": 146.5,
-      "previous_close": 149.35
+      "market_date": "2026-12-18",
+      "latest_close": 146.57,
+      "latest_high": 148.88,
+      "latest_low": 146.57,
+      "previous_close": 147.68
     },
     {
       "symbol": "ASIANPAINT",
       "company": "Asian Paints Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2559.4,
-      "latest_high": 2575.0,
-      "latest_low": 2532.0,
-      "previous_close": 2583.3
+      "market_date": "2026-12-18",
+      "latest_close": 2536.7,
+      "latest_high": 2563.8,
+      "latest_low": 2512.7,
+      "previous_close": 2559.4
     },
     {
       "symbol": "ASTRAL",
       "company": "Astral Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1233.0,
-      "latest_high": 1234.9,
-      "latest_low": 1216.9,
-      "previous_close": 1222.6
+      "market_date": "2026-12-18",
+      "latest_close": 1221.3,
+      "latest_high": 1234.5,
+      "latest_low": 1218.0,
+      "previous_close": 1233.0
     },
     {
       "symbol": "AUROPHARMA",
       "company": "Aurobindo Pharma Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1916.1,
-      "latest_high": 1924.8,
-      "latest_low": 1870.7,
-      "previous_close": 1882.0
+      "market_date": "2026-12-18",
+      "latest_close": 1929.4,
+      "latest_high": 1950.0,
+      "latest_low": 1905.7,
+      "previous_close": 1916.1
     },
     {
       "symbol": "DMART",
       "company": "Avenue Supermarts Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3519.9,
-      "latest_high": 3549.8,
-      "latest_low": 3488.5,
-      "previous_close": 3538.0
+      "market_date": "2026-12-18",
+      "latest_close": 3553.0,
+      "latest_high": 3553.0,
+      "latest_low": 3488.4,
+      "previous_close": 3519.9
     },
     {
       "symbol": "AXISBANK",
       "company": "Axis Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1429.7,
-      "latest_high": 1442.3,
-      "latest_low": 1422.8,
-      "previous_close": 1440.0
+      "market_date": "2026-12-18",
+      "latest_close": 1405.4,
+      "latest_high": 1436.0,
+      "latest_low": 1405.4,
+      "previous_close": 1429.7
     },
     {
       "symbol": "BSE",
       "company": "BSE Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3953.0,
-      "latest_high": 4037.0,
-      "latest_low": 3923.0,
-      "previous_close": 4038.0
+      "market_date": "2026-12-18",
+      "latest_close": 4317.1,
+      "latest_high": 4328.0,
+      "latest_low": 4078.8,
+      "previous_close": 3953.0
     },
     {
       "symbol": "BAJAJ-AUTO",
       "company": "Bajaj Auto Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 10311.0,
-      "latest_high": 10478.0,
-      "latest_low": 10291.0,
-      "previous_close": 10480.0
+      "market_date": "2026-12-18",
+      "latest_close": 10351.0,
+      "latest_high": 10425.0,
+      "latest_low": 10316.0,
+      "previous_close": 10311.0
     },
     {
       "symbol": "BAJFINANCE",
       "company": "Bajaj Finance Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1072.6,
-      "latest_high": 1086.7,
-      "latest_low": 1043.6,
-      "previous_close": 1079.2
+      "market_date": "2026-12-18",
+      "latest_close": 1088.0,
+      "latest_high": 1088.0,
+      "latest_low": 1065.9,
+      "previous_close": 1072.6
     },
     {
       "symbol": "BAJAJFINSV",
       "company": "Bajaj Finserv Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1855.0,
-      "latest_high": 1871.2,
-      "latest_low": 1844.6,
-      "previous_close": 1872.4
+      "market_date": "2026-12-18",
+      "latest_close": 1860.1,
+      "latest_high": 1872.6,
+      "latest_low": 1842.1,
+      "previous_close": 1855.0
     },
     {
       "symbol": "BAJAJHLDNG",
       "company": "Bajaj Holdings & Investment Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 11676.0,
-      "latest_high": 11941.0,
-      "latest_low": 11520.0,
-      "previous_close": 11736.0
+      "market_date": "2026-12-18",
+      "latest_close": 11838.0,
+      "latest_high": 11920.0,
+      "latest_low": 11533.0,
+      "previous_close": 11676.0
     },
     {
       "symbol": "BANKBARODA",
       "company": "Bank of Baroda",
-      "market_date": "2026-12-17",
-      "latest_close": 291.15,
-      "latest_high": 293.5,
-      "latest_low": 284.75,
-      "previous_close": 287.2
+      "market_date": "2026-12-18",
+      "latest_close": 303.0,
+      "latest_high": 303.0,
+      "latest_low": 289.65,
+      "previous_close": 291.15
     },
     {
       "symbol": "BANKINDIA",
       "company": "Bank of India",
-      "market_date": "2026-12-17",
-      "latest_close": 164.82,
-      "latest_high": 167.69,
-      "latest_low": 163.0,
-      "previous_close": 163.3
+      "market_date": "2026-12-18",
+      "latest_close": 171.99,
+      "latest_high": 172.24,
+      "latest_low": 165.05,
+      "previous_close": 164.82
     },
     {
       "symbol": "MAHABANK",
       "company": "Bank of Maharashtra",
-      "market_date": "2026-12-17",
-      "latest_close": 93.56,
-      "latest_high": 95.35,
-      "latest_low": 93.25,
-      "previous_close": 94.85
+      "market_date": "2026-12-18",
+      "latest_close": 94.0,
+      "latest_high": 94.63,
+      "latest_low": 92.2,
+      "previous_close": 93.56
     },
     {
       "symbol": "BDL",
       "company": "Bharat Dynamics Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1137.0,
-      "latest_high": 1143.9,
-      "latest_low": 1124.3,
-      "previous_close": 1135.2
+      "market_date": "2026-12-18",
+      "latest_close": 1114.4,
+      "latest_high": 1134.5,
+      "latest_low": 1104.8,
+      "previous_close": 1137.0
     },
     {
       "symbol": "BEL",
       "company": "Bharat Electronics Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 423.0,
-      "latest_high": 426.2,
-      "latest_low": 419.95,
-      "previous_close": 423.2
+      "market_date": "2026-12-18",
+      "latest_close": 419.2,
+      "latest_high": 424.3,
+      "latest_low": 419.1,
+      "previous_close": 423.0
     },
     {
       "symbol": "BHARATFORG",
       "company": "Bharat Forge Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1932.8,
-      "latest_high": 1941.0,
-      "latest_low": 1910.0,
-      "previous_close": 1932.2
+      "market_date": "2026-12-18",
+      "latest_close": 1914.4,
+      "latest_high": 1930.0,
+      "latest_low": 1882.1,
+      "previous_close": 1932.8
     },
     {
       "symbol": "BHEL",
       "company": "Bharat Heavy Electricals Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 455.7,
-      "latest_high": 457.6,
-      "latest_low": 448.0,
-      "previous_close": 447.05
+      "market_date": "2026-12-18",
+      "latest_close": 454.75,
+      "latest_high": 458.45,
+      "latest_low": 453.3,
+      "previous_close": 455.7
     },
     {
       "symbol": "BPCL",
       "company": "Bharat Petroleum Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 295.3,
-      "latest_high": 295.3,
-      "latest_low": 288.1,
-      "previous_close": 297.05
+      "market_date": "2026-12-18",
+      "latest_close": 297.2,
+      "latest_high": 297.2,
+      "latest_low": 292.1,
+      "previous_close": 295.3
     },
     {
       "symbol": "BHARTIARTL",
       "company": "Bharti Airtel Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2038.0,
-      "latest_high": 2040.0,
-      "latest_low": 1998.2,
-      "previous_close": 2020.8
+      "market_date": "2026-12-18",
+      "latest_close": 2002.4,
+      "latest_high": 2037.0,
+      "latest_low": 1984.0,
+      "previous_close": 2038.0
     },
     {
       "symbol": "GROWW",
       "company": "Billionbrains Garage Ventures Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 236.02,
-      "latest_high": 237.2,
-      "latest_low": 231.1,
-      "previous_close": 235.74
+      "market_date": "2026-12-18",
+      "latest_close": 246.12,
+      "latest_high": 247.0,
+      "latest_low": 236.0,
+      "previous_close": 236.02
     },
     {
       "symbol": "BIOCON",
       "company": "Biocon Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 430.0,
-      "latest_high": 432.55,
-      "latest_low": 419.9,
-      "previous_close": 422.25
+      "market_date": "2026-12-18",
+      "latest_close": 435.0,
+      "latest_high": 436.4,
+      "latest_low": 426.65,
+      "previous_close": 430.0
     },
     {
       "symbol": "BLUESTARCO",
       "company": "Blue Star Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1754.4,
-      "latest_high": 1770.8,
-      "latest_low": 1707.1,
-      "previous_close": 1720.0
+      "market_date": "2026-12-18",
+      "latest_close": 1780.2,
+      "latest_high": 1780.2,
+      "latest_low": 1722.7,
+      "previous_close": 1754.4
     },
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 57950.0,
-      "latest_high": 58175.0,
-      "latest_low": 57290.0,
-      "previous_close": 58100.0
+      "market_date": "2026-12-18",
+      "latest_close": 59100.0,
+      "latest_high": 59100.0,
+      "latest_low": 57330.0,
+      "previous_close": 57950.0
     },
     {
       "symbol": "BRITANNIA",
       "company": "Britannia Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4880.0,
-      "latest_high": 4921.1,
-      "latest_low": 4831.7,
-      "previous_close": 4935.0
+      "market_date": "2026-12-18",
+      "latest_close": 4898.2,
+      "latest_high": 4898.2,
+      "latest_low": 4793.9,
+      "previous_close": 4880.0
     },
     {
       "symbol": "CGPOWER",
       "company": "CG Power and Industrial Solutions Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 814.0,
-      "latest_high": 831.95,
-      "latest_low": 801.0,
-      "previous_close": 792.0
+      "market_date": "2026-12-18",
+      "latest_close": 802.0,
+      "latest_high": 821.0,
+      "latest_low": 802.0,
+      "previous_close": 814.0
     },
     {
       "symbol": "CANBK",
       "company": "Canara Bank",
-      "market_date": "2026-12-17",
-      "latest_close": 125.4,
-      "latest_high": 126.75,
-      "latest_low": 125.31,
-      "previous_close": 126.01
+      "market_date": "2026-12-18",
+      "latest_close": 129.55,
+      "latest_high": 129.55,
+      "latest_low": 125.0,
+      "previous_close": 125.4
     },
     {
       "symbol": "CHOLAFIN",
       "company": "Cholamandalam Investment and Finance Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1741.9,
-      "latest_high": 1755.4,
-      "latest_low": 1719.7,
-      "previous_close": 1745.7
+      "market_date": "2026-12-18",
+      "latest_close": 1760.6,
+      "latest_high": 1769.6,
+      "latest_low": 1732.5,
+      "previous_close": 1741.9
     },
     {
       "symbol": "CIPLA",
       "company": "Cipla Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1520.5,
-      "latest_high": 1531.8,
-      "latest_low": 1503.2,
-      "previous_close": 1508.4
+      "market_date": "2026-12-18",
+      "latest_close": 1589.5,
+      "latest_high": 1594.9,
+      "latest_low": 1516.5,
+      "previous_close": 1520.5
     },
     {
       "symbol": "COALINDIA",
       "company": "Coal India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 387.3,
-      "latest_high": 388.2,
-      "latest_low": 381.85,
-      "previous_close": 382.2
+      "market_date": "2026-12-18",
+      "latest_close": 388.15,
+      "latest_high": 391.2,
+      "latest_low": 386.25,
+      "previous_close": 387.3
     },
     {
       "symbol": "COCHINSHIP",
       "company": "Cochin Shipyard Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1095.0,
-      "latest_high": 1101.8,
-      "latest_low": 1079.0,
-      "previous_close": 1094.0
+      "market_date": "2026-12-18",
+      "latest_close": 1094.5,
+      "latest_high": 1095.0,
+      "latest_low": 1076.0,
+      "previous_close": 1095.0
     },
     {
       "symbol": "COFORGE",
       "company": "Coforge Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2258.0,
-      "latest_high": 2286.5,
-      "latest_low": 2223.1,
+      "market_date": "2026-12-18",
+      "latest_close": 2330.0,
+      "latest_high": 2330.0,
+      "latest_low": 2243.0,
       "previous_close": 2258.0
     },
     {
       "symbol": "COLPAL",
       "company": "Colgate Palmolive (India) Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1698.0,
-      "latest_high": 1722.6,
-      "latest_low": 1690.1,
-      "previous_close": 1724.4
+      "market_date": "2026-12-18",
+      "latest_close": 1715.0,
+      "latest_high": 1715.0,
+      "latest_low": 1676.0,
+      "previous_close": 1698.0
     },
     {
       "symbol": "CONCOR",
       "company": "Container Corporation of India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 407.0,
-      "latest_high": 408.85,
-      "latest_low": 399.65,
-      "previous_close": 403.15
+      "market_date": "2026-12-18",
+      "latest_close": 402.35,
+      "latest_high": 408.35,
+      "latest_low": 401.7,
+      "previous_close": 407.0
     },
     {
       "symbol": "CUMMINSIND",
       "company": "Cummins India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4275.0,
-      "latest_high": 4356.0,
-      "latest_low": 4253.2,
-      "previous_close": 4300.0
+      "market_date": "2026-12-18",
+      "latest_close": 4251.4,
+      "latest_high": 4328.7,
+      "latest_low": 4251.4,
+      "previous_close": 4275.0
     },
     {
       "symbol": "DLF",
       "company": "DLF Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 807.05,
-      "latest_high": 808.8,
-      "latest_low": 791.15,
-      "previous_close": 797.0
+      "market_date": "2026-12-18",
+      "latest_close": 793.0,
+      "latest_high": 808.0,
+      "latest_low": 788.3,
+      "previous_close": 807.05
     },
     {
       "symbol": "DABUR",
       "company": "Dabur India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 394.35,
-      "latest_high": 401.0,
-      "latest_low": 392.0,
-      "previous_close": 401.8
+      "market_date": "2026-12-18",
+      "latest_close": 394.05,
+      "latest_high": 396.45,
+      "latest_low": 385.8,
+      "previous_close": 394.35
     },
     {
       "symbol": "DIVISLAB",
       "company": "Divi's Laboratories Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 12734.0,
-      "latest_high": 12790.0,
-      "latest_low": 12519.0,
-      "previous_close": 12602.0
+      "market_date": "2026-12-18",
+      "latest_close": 12655.0,
+      "latest_high": 12807.0,
+      "latest_low": 12655.0,
+      "previous_close": 12734.0
     },
     {
       "symbol": "DIXON",
       "company": "Dixon Technologies (India) Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 12680.0,
-      "latest_high": 12769.0,
-      "latest_low": 12352.0,
-      "previous_close": 12507.0
+      "market_date": "2026-12-18",
+      "latest_close": 12942.0,
+      "latest_high": 12942.0,
+      "latest_low": 12570.0,
+      "previous_close": 12680.0
     },
     {
       "symbol": "DRREDDY",
       "company": "Dr. Reddy's Laboratories Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1395.1,
-      "latest_high": 1398.5,
-      "latest_low": 1365.3,
-      "previous_close": 1371.0
+      "market_date": "2026-12-18",
+      "latest_close": 1385.7,
+      "latest_high": 1393.0,
+      "latest_low": 1372.6,
+      "previous_close": 1395.1
     },
     {
       "symbol": "EICHERMOT",
       "company": "Eicher Motors Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 8356.0,
-      "latest_high": 8405.0,
-      "latest_low": 8262.0,
-      "previous_close": 8430.0
+      "market_date": "2026-12-18",
+      "latest_close": 8411.0,
+      "latest_high": 8490.0,
+      "latest_low": 8356.5,
+      "previous_close": 8356.0
     },
     {
       "symbol": "ETERNAL",
       "company": "Eternal Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 412.35,
-      "latest_high": 413.4,
-      "latest_low": 401.5,
-      "previous_close": 406.95
+      "market_date": "2026-12-18",
+      "latest_close": 410.25,
+      "latest_high": 414.0,
+      "latest_low": 406.85,
+      "previous_close": 412.35
     },
     {
       "symbol": "EXIDEIND",
       "company": "Exide Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 393.9,
-      "latest_high": 398.05,
-      "latest_low": 389.45,
-      "previous_close": 396.45
+      "market_date": "2026-12-18",
+      "latest_close": 401.8,
+      "latest_high": 402.95,
+      "latest_low": 391.5,
+      "previous_close": 393.9
     },
     {
       "symbol": "NYKAA",
       "company": "FSN E-Commerce Ventures Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 379.1,
-      "latest_high": 382.5,
-      "latest_low": 370.3,
-      "previous_close": 376.1
+      "market_date": "2026-12-18",
+      "latest_close": 385.0,
+      "latest_high": 387.0,
+      "latest_low": 377.55,
+      "previous_close": 379.1
     },
     {
       "symbol": "FEDERALBNK",
       "company": "Federal Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 346.0,
-      "latest_high": 348.35,
-      "latest_low": 340.85,
-      "previous_close": 344.5
+      "market_date": "2026-12-18",
+      "latest_close": 343.0,
+      "latest_high": 348.25,
+      "latest_low": 337.75,
+      "previous_close": 346.0
     },
     {
       "symbol": "FORTIS",
       "company": "Fortis Healthcare Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 894.7,
-      "latest_high": 904.0,
-      "latest_low": 879.0,
-      "previous_close": 888.25
+      "market_date": "2026-12-18",
+      "latest_close": 909.55,
+      "latest_high": 909.55,
+      "latest_low": 883.2,
+      "previous_close": 894.7
     },
     {
       "symbol": "GAIL",
       "company": "GAIL (India) Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 187.01,
-      "latest_high": 189.4,
-      "latest_low": 185.48,
-      "previous_close": 187.26
+      "market_date": "2026-12-18",
+      "latest_close": 189.53,
+      "latest_high": 189.59,
+      "latest_low": 185.19,
+      "previous_close": 187.01
     },
     {
       "symbol": "GVT&D",
       "company": "GE Vernova T&D India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4267.0,
-      "latest_high": 4306.0,
-      "latest_low": 4193.4,
-      "previous_close": 4173.0
+      "market_date": "2026-12-18",
+      "latest_close": 4237.0,
+      "latest_high": 4329.5,
+      "latest_low": 4226.7,
+      "previous_close": 4267.0
     },
     {
       "symbol": "GMRAIRPORT",
       "company": "GMR Airports Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 92.9,
-      "latest_high": 94.24,
-      "latest_low": 92.35,
-      "previous_close": 93.6
+      "market_date": "2026-12-18",
+      "latest_close": 93.9,
+      "latest_high": 93.9,
+      "latest_low": 91.95,
+      "previous_close": 92.9
     },
     {
       "symbol": "GLENMARK",
       "company": "Glenmark Pharmaceuticals Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3291.0,
-      "latest_high": 3309.0,
-      "latest_low": 3105.1,
-      "previous_close": 3125.2
+      "market_date": "2026-12-18",
+      "latest_close": 3246.5,
+      "latest_high": 3280.8,
+      "latest_low": 3229.4,
+      "previous_close": 3291.0
     },
     {
       "symbol": "GODFRYPHLP",
       "company": "Godfrey Phillips India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1676.0,
-      "latest_high": 1696.6,
-      "latest_low": 1641.0,
-      "previous_close": 1660.0
+      "market_date": "2026-12-18",
+      "latest_close": 1656.0,
+      "latest_high": 1685.0,
+      "latest_low": 1646.7,
+      "previous_close": 1676.0
     },
     {
       "symbol": "GODREJCP",
       "company": "Godrej Consumer Products Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 895.9,
-      "latest_high": 902.8,
-      "latest_low": 881.0,
-      "previous_close": 906.5
+      "market_date": "2026-12-18",
+      "latest_close": 889.6,
+      "latest_high": 889.6,
+      "latest_low": 865.5,
+      "previous_close": 895.9
     },
     {
       "symbol": "GODREJPROP",
       "company": "Godrej Properties Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1860.0,
-      "latest_high": 1916.9,
-      "latest_low": 1851.0,
-      "previous_close": 1911.1
+      "market_date": "2026-12-18",
+      "latest_close": 1844.7,
+      "latest_high": 1868.0,
+      "latest_low": 1825.7,
+      "previous_close": 1860.0
     },
     {
       "symbol": "GRASIM",
       "company": "Grasim Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3107.8,
-      "latest_high": 3177.0,
-      "latest_low": 3078.0,
-      "previous_close": 3137.1
+      "market_date": "2026-12-18",
+      "latest_close": 3136.8,
+      "latest_high": 3168.0,
+      "latest_low": 3089.4,
+      "previous_close": 3107.8
     },
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1433.5,
-      "latest_high": 1463.4,
-      "latest_low": 1432.6,
-      "previous_close": 1462.0
+      "market_date": "2026-12-18",
+      "latest_close": 1446.1,
+      "latest_high": 1449.9,
+      "latest_low": 1412.1,
+      "previous_close": 1433.5
     },
     {
       "symbol": "HDFCAMC",
       "company": "HDFC Asset Management Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2701.0,
-      "latest_high": 2722.7,
-      "latest_low": 2659.3,
-      "previous_close": 2691.9
+      "market_date": "2026-12-18",
+      "latest_close": 2700.0,
+      "latest_high": 2718.9,
+      "latest_low": 2665.2,
+      "previous_close": 2701.0
     },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 877.5,
-      "latest_high": 878.05,
-      "latest_low": 858.0,
-      "previous_close": 879.0
+      "market_date": "2026-12-18",
+      "latest_close": 876.45,
+      "latest_high": 882.85,
+      "latest_low": 866.95,
+      "previous_close": 877.5
     },
     {
       "symbol": "HDFCLIFE",
       "company": "HDFC Life Insurance Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 604.0,
-      "latest_high": 612.75,
-      "latest_low": 598.75,
-      "previous_close": 612.65
+      "market_date": "2026-12-18",
+      "latest_close": 596.7,
+      "latest_high": 606.0,
+      "latest_low": 592.45,
+      "previous_close": 604.0
     },
     {
       "symbol": "HAVELLS",
       "company": "Havells India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1080.0,
-      "latest_high": 1088.0,
-      "latest_low": 1068.3,
-      "previous_close": 1084.4
+      "market_date": "2026-12-18",
+      "latest_close": 1073.0,
+      "latest_high": 1086.6,
+      "latest_low": 1062.4,
+      "previous_close": 1080.0
     },
     {
       "symbol": "HEROMOTOCO",
       "company": "Hero MotoCorp Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 5253.0,
-      "latest_high": 5293.0,
-      "latest_low": 5220.0,
-      "previous_close": 5273.5
+      "market_date": "2026-12-18",
+      "latest_close": 5338.0,
+      "latest_high": 5338.0,
+      "latest_low": 5227.5,
+      "previous_close": 5253.0
     },
     {
       "symbol": "HINDALCO",
       "company": "Hindalco Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 914.15,
-      "latest_high": 930.7,
-      "latest_low": 910.3,
-      "previous_close": 925.0
+      "market_date": "2026-12-18",
+      "latest_close": 925.6,
+      "latest_high": 939.95,
+      "latest_low": 920.0,
+      "previous_close": 914.15
     },
     {
       "symbol": "HAL",
       "company": "Hindustan Aeronautics Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 5426.0,
-      "latest_high": 5528.5,
-      "latest_low": 5410.0,
-      "previous_close": 5485.0
+      "market_date": "2026-12-18",
+      "latest_close": 5561.5,
+      "latest_high": 5561.5,
+      "latest_low": 5353.5,
+      "previous_close": 5426.0
     },
     {
       "symbol": "HINDCOPPER",
       "company": "Hindustan Copper Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 383.3,
-      "latest_high": 386.4,
-      "latest_low": 378.0,
-      "previous_close": 376.15
+      "market_date": "2026-12-18",
+      "latest_close": 383.95,
+      "latest_high": 389.85,
+      "latest_low": 380.0,
+      "previous_close": 383.3
     },
     {
       "symbol": "HINDPETRO",
       "company": "Hindustan Petroleum Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 390.75,
-      "latest_high": 390.75,
-      "latest_low": 381.9,
-      "previous_close": 390.5
+      "market_date": "2026-12-18",
+      "latest_close": 393.0,
+      "latest_high": 397.15,
+      "latest_low": 383.25,
+      "previous_close": 390.75
     },
     {
       "symbol": "HINDUNILVR",
       "company": "Hindustan Unilever Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2167.0,
-      "latest_high": 2191.0,
-      "latest_low": 2151.8,
-      "previous_close": 2175.0
+      "market_date": "2026-12-18",
+      "latest_close": 2177.6,
+      "latest_high": 2177.6,
+      "latest_low": 2133.0,
+      "previous_close": 2167.0
     },
     {
       "symbol": "HINDZINC",
       "company": "Hindustan Zinc Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 537.8,
-      "latest_high": 543.8,
-      "latest_low": 534.05,
-      "previous_close": 532.5
+      "market_date": "2026-12-18",
+      "latest_close": 546.8,
+      "latest_high": 546.8,
+      "latest_low": 538.0,
+      "previous_close": 537.8
     },
     {
       "symbol": "POWERINDIA",
       "company": "Hitachi Energy India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 32020.0,
-      "latest_high": 32550.0,
-      "latest_low": 31535.0,
-      "previous_close": 31110.0
+      "market_date": "2026-12-18",
+      "latest_close": 32000.0,
+      "latest_high": 32355.0,
+      "latest_low": 31600.0,
+      "previous_close": 32020.0
     },
     {
       "symbol": "HYUNDAI",
       "company": "Hyundai Motor India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1900.0,
-      "latest_high": 1941.1,
-      "latest_low": 1887.8,
-      "previous_close": 1931.0
+      "market_date": "2026-12-18",
+      "latest_close": 1876.0,
+      "latest_high": 1905.0,
+      "latest_low": 1874.5,
+      "previous_close": 1900.0
     },
     {
       "symbol": "ICICIBANK",
       "company": "ICICI Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1659.5,
-      "latest_high": 1665.0,
-      "latest_low": 1630.1,
-      "previous_close": 1633.3
+      "market_date": "2026-12-18",
+      "latest_close": 1636.3,
+      "latest_high": 1659.5,
+      "latest_low": 1636.3,
+      "previous_close": 1659.5
     },
     {
       "symbol": "ICICIGI",
       "company": "ICICI Lombard General Insurance Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1644.3,
-      "latest_high": 1675.1,
-      "latest_low": 1644.3,
-      "previous_close": 1660.0
+      "market_date": "2026-12-18",
+      "latest_close": 1650.0,
+      "latest_high": 1664.0,
+      "latest_low": 1625.8,
+      "previous_close": 1644.3
     },
     {
       "symbol": "ICICIAMC",
       "company": "ICICI Prudential Asset Management Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2862.1,
-      "latest_high": 2872.3,
-      "latest_low": 2831.0,
-      "previous_close": 2847.7
+      "market_date": "2026-12-18",
+      "latest_close": 2897.1,
+      "latest_high": 2907.5,
+      "latest_low": 2851.3,
+      "previous_close": 2862.1
     },
     {
       "symbol": "IDFCFIRSTB",
       "company": "IDFC First Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 82.7,
-      "latest_high": 83.24,
-      "latest_low": 80.05,
-      "previous_close": 80.35
+      "market_date": "2026-12-18",
+      "latest_close": 81.47,
+      "latest_high": 82.68,
+      "latest_low": 81.47,
+      "previous_close": 82.7
     },
     {
       "symbol": "ITC",
       "company": "ITC Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 304.4,
-      "latest_high": 304.4,
-      "latest_low": 292.2,
-      "previous_close": 298.7
+      "market_date": "2026-12-18",
+      "latest_close": 305.0,
+      "latest_high": 305.65,
+      "latest_low": 299.2,
+      "previous_close": 304.4
     },
     {
       "symbol": "INDIANB",
       "company": "Indian Bank",
-      "market_date": "2026-12-17",
-      "latest_close": 896.4,
-      "latest_high": 905.8,
-      "latest_low": 893.9,
-      "previous_close": 896.2
+      "market_date": "2026-12-18",
+      "latest_close": 927.35,
+      "latest_high": 927.35,
+      "latest_low": 895.3,
+      "previous_close": 896.4
     },
     {
       "symbol": "INDHOTEL",
       "company": "Indian Hotels Co. Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 892.3,
-      "latest_high": 910.6,
-      "latest_low": 885.55,
-      "previous_close": 907.0
+      "market_date": "2026-12-18",
+      "latest_close": 904.7,
+      "latest_high": 904.7,
+      "latest_low": 875.15,
+      "previous_close": 892.3
     },
     {
       "symbol": "IOC",
       "company": "Indian Oil Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 142.42,
-      "latest_high": 143.29,
-      "latest_low": 141.1,
-      "previous_close": 142.94
+      "market_date": "2026-12-18",
+      "latest_close": 145.0,
+      "latest_high": 146.05,
+      "latest_low": 141.9,
+      "previous_close": 142.42
     },
     {
       "symbol": "IRCTC",
       "company": "Indian Railway Catering And Tourism Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 436.5,
-      "latest_high": 440.0,
-      "latest_low": 435.2,
-      "previous_close": 438.9
+      "market_date": "2026-12-18",
+      "latest_close": 437.85,
+      "latest_high": 441.75,
+      "latest_low": 431.8,
+      "previous_close": 436.5
     },
     {
       "symbol": "IRFC",
       "company": "Indian Railway Finance Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 77.4,
-      "latest_high": 78.24,
-      "latest_low": 75.8,
-      "previous_close": 76.95
+      "market_date": "2026-12-18",
+      "latest_close": 76.7,
+      "latest_high": 78.74,
+      "latest_low": 76.58,
+      "previous_close": 77.4
     },
     {
       "symbol": "IREDA",
       "company": "Indian Renewable Energy Development Agency Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 115.84,
-      "latest_high": 116.85,
-      "latest_low": 115.11,
-      "previous_close": 116.86
+      "market_date": "2026-12-18",
+      "latest_close": 113.43,
+      "latest_high": 117.54,
+      "latest_low": 112.76,
+      "previous_close": 115.84
     },
     {
       "symbol": "INDUSTOWER",
       "company": "Indus Towers Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 375.9,
-      "latest_high": 379.5,
-      "latest_low": 375.9,
-      "previous_close": 377.0
+      "market_date": "2026-12-18",
+      "latest_close": 368.7,
+      "latest_high": 378.5,
+      "latest_low": 368.05,
+      "previous_close": 375.9
     },
     {
       "symbol": "INDUSINDBK",
       "company": "IndusInd Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 985.7,
-      "latest_high": 988.75,
-      "latest_low": 963.15,
-      "previous_close": 981.85
+      "market_date": "2026-12-18",
+      "latest_close": 1015.45,
+      "latest_high": 1015.45,
+      "latest_low": 977.9,
+      "previous_close": 985.7
     },
     {
       "symbol": "NAUKRI",
       "company": "Info Edge (India) Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1262.2,
-      "latest_high": 1276.5,
-      "latest_low": 1248.2,
-      "previous_close": 1263.0
+      "market_date": "2026-12-18",
+      "latest_close": 1240.4,
+      "latest_high": 1265.1,
+      "latest_low": 1234.2,
+      "previous_close": 1262.2
     },
     {
       "symbol": "INFY",
       "company": "Infosys Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1095.2,
-      "latest_high": 1117.5,
-      "latest_low": 1093.4,
-      "previous_close": 1127.8
+      "market_date": "2026-12-18",
+      "latest_close": 1098.9,
+      "latest_high": 1109.0,
+      "latest_low": 1087.8,
+      "previous_close": 1095.2
     },
     {
       "symbol": "INDIGO",
       "company": "InterGlobe Aviation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 5710.0,
-      "latest_high": 5739.0,
-      "latest_low": 5616.0,
-      "previous_close": 5800.0
+      "market_date": "2026-12-18",
+      "latest_close": 5582.0,
+      "latest_high": 5605.5,
+      "latest_low": 5454.0,
+      "previous_close": 5710.0
     },
     {
       "symbol": "JSWENERGY",
       "company": "JSW Energy Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 495.0,
-      "latest_high": 496.35,
-      "latest_low": 488.0,
-      "previous_close": 493.05
+      "market_date": "2026-12-18",
+      "latest_close": 494.8,
+      "latest_high": 500.45,
+      "latest_low": 493.5,
+      "previous_close": 495.0
     },
     {
       "symbol": "JSWSTEEL",
       "company": "JSW Steel Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1312.4,
-      "latest_high": 1321.1,
-      "latest_low": 1295.5,
-      "previous_close": 1312.5
+      "market_date": "2026-12-18",
+      "latest_close": 1325.4,
+      "latest_high": 1325.4,
+      "latest_low": 1307.1,
+      "previous_close": 1312.4
     },
     {
       "symbol": "JINDALSTEL",
       "company": "Jindal Steel Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1104.0,
-      "latest_high": 1117.9,
-      "latest_low": 1093.5,
-      "previous_close": 1101.0
+      "market_date": "2026-12-18",
+      "latest_close": 1099.3,
+      "latest_high": 1121.0,
+      "latest_low": 1099.3,
+      "previous_close": 1104.0
     },
     {
       "symbol": "JIOFIN",
       "company": "Jio Financial Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 211.2,
-      "latest_high": 212.65,
-      "latest_low": 208.5,
-      "previous_close": 210.55
+      "market_date": "2026-12-18",
+      "latest_close": 210.12,
+      "latest_high": 212.07,
+      "latest_low": 209.55,
+      "previous_close": 211.2
     },
     {
       "symbol": "JUBLFOOD",
       "company": "Jubilant Foodworks Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 427.0,
-      "latest_high": 427.5,
-      "latest_low": 414.05,
-      "previous_close": 421.0
+      "market_date": "2026-12-18",
+      "latest_close": 429.4,
+      "latest_high": 436.9,
+      "latest_low": 422.55,
+      "previous_close": 427.0
     },
     {
       "symbol": "KEI",
       "company": "KEI Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3703.0,
-      "latest_high": 3817.8,
-      "latest_low": 3698.6,
-      "previous_close": 3720.0
+      "market_date": "2026-12-18",
+      "latest_close": 3641.6,
+      "latest_high": 3740.0,
+      "latest_low": 3641.6,
+      "previous_close": 3703.0
     },
     {
       "symbol": "KALYANKJIL",
       "company": "Kalyan Jewellers India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 707.0,
-      "latest_high": 711.65,
-      "latest_low": 694.1,
-      "previous_close": 702.85
+      "market_date": "2026-12-18",
+      "latest_close": 725.8,
+      "latest_high": 734.0,
+      "latest_low": 702.0,
+      "previous_close": 707.0
     },
     {
       "symbol": "KOTAKBANK",
       "company": "Kotak Mahindra Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 518.9,
-      "latest_high": 522.5,
-      "latest_low": 514.8,
-      "previous_close": 517.0
+      "market_date": "2026-12-18",
+      "latest_close": 520.85,
+      "latest_high": 527.5,
+      "latest_low": 517.0,
+      "previous_close": 518.9
     },
     {
       "symbol": "LTF",
       "company": "L&T Finance Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 263.45,
-      "latest_high": 268.5,
-      "latest_low": 262.1,
-      "previous_close": 265.6
+      "market_date": "2026-12-18",
+      "latest_close": 267.3,
+      "latest_high": 270.45,
+      "latest_low": 263.6,
+      "previous_close": 263.45
     },
     {
       "symbol": "LGEINDIA",
       "company": "LG Electronics India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1778.0,
-      "latest_high": 1790.6,
-      "latest_low": 1762.4,
-      "previous_close": 1788.6
+      "market_date": "2026-12-18",
+      "latest_close": 1785.7,
+      "latest_high": 1798.0,
+      "latest_low": 1775.0,
+      "previous_close": 1778.0
     },
     {
       "symbol": "LICHSGFIN",
       "company": "LIC Housing Finance Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 557.25,
-      "latest_high": 565.7,
-      "latest_low": 555.5,
-      "previous_close": 561.8
+      "market_date": "2026-12-18",
+      "latest_close": 569.9,
+      "latest_high": 576.05,
+      "latest_low": 558.1,
+      "previous_close": 557.25
     },
     {
       "symbol": "LTM",
       "company": "LTM Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4195.0,
-      "latest_high": 4343.0,
-      "latest_low": 4195.0,
-      "previous_close": 4324.8
+      "market_date": "2026-12-18",
+      "latest_close": 4161.2,
+      "latest_high": 4257.1,
+      "latest_low": 4158.6,
+      "previous_close": 4195.0
     },
     {
       "symbol": "LT",
       "company": "Larsen & Toubro Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4290.0,
-      "latest_high": 4295.0,
-      "latest_low": 4237.0,
+      "market_date": "2026-12-18",
+      "latest_close": 4324.8,
+      "latest_high": 4358.5,
+      "latest_low": 4285.5,
       "previous_close": 4290.0
     },
     {
       "symbol": "LAURUSLABS",
       "company": "Laurus Labs Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2745.0,
-      "latest_high": 2748.0,
-      "latest_low": 2663.3,
-      "previous_close": 2662.0
+      "market_date": "2026-12-18",
+      "latest_close": 2719.7,
+      "latest_high": 2762.1,
+      "latest_low": 2714.8,
+      "previous_close": 2745.0
     },
     {
       "symbol": "LENSKART",
       "company": "Lenskart Solutions Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 727.5,
-      "latest_high": 733.25,
-      "latest_low": 714.6,
-      "previous_close": 720.55
+      "market_date": "2026-12-18",
+      "latest_close": 729.3,
+      "latest_high": 736.2,
+      "latest_low": 721.2,
+      "previous_close": 727.5
     },
     {
       "symbol": "LICI",
       "company": "Life Insurance Corporation of India",
-      "market_date": "2026-12-17",
-      "latest_close": 413.9,
-      "latest_high": 415.7,
-      "latest_low": 410.3,
-      "previous_close": 414.0
+      "market_date": "2026-12-18",
+      "latest_close": 414.6,
+      "latest_high": 415.15,
+      "latest_low": 409.65,
+      "previous_close": 413.9
     },
     {
       "symbol": "LODHA",
       "company": "Lodha Developers Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1235.0,
-      "latest_high": 1272.0,
-      "latest_low": 1230.0,
-      "previous_close": 1249.0
+      "market_date": "2026-12-18",
+      "latest_close": 1230.0,
+      "latest_high": 1245.0,
+      "latest_low": 1225.2,
+      "previous_close": 1235.0
     },
     {
       "symbol": "LUPIN",
       "company": "Lupin Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2202.1,
-      "latest_high": 2208.0,
-      "latest_low": 2120.0,
-      "previous_close": 2151.0
+      "market_date": "2026-12-18",
+      "latest_close": 2285.0,
+      "latest_high": 2285.0,
+      "latest_low": 2190.0,
+      "previous_close": 2202.1
     },
     {
       "symbol": "MRF",
       "company": "MRF Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 130690.0,
-      "latest_high": 131560.0,
-      "latest_low": 130100.0,
-      "previous_close": 131625.0
+      "market_date": "2026-12-18",
+      "latest_close": 131825.0,
+      "latest_high": 132500.0,
+      "latest_low": 129995.0,
+      "previous_close": 130690.0
     },
     {
       "symbol": "M&MFIN",
       "company": "Mahindra & Mahindra Financial Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 264.1,
-      "latest_high": 268.25,
-      "latest_low": 262.95,
-      "previous_close": 268.1
+      "market_date": "2026-12-18",
+      "latest_close": 263.65,
+      "latest_high": 266.95,
+      "latest_low": 260.2,
+      "previous_close": 264.1
     },
     {
       "symbol": "M&M",
       "company": "Mahindra & Mahindra Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3492.4,
-      "latest_high": 3498.3,
-      "latest_low": 3405.0,
-      "previous_close": 3489.2
+      "market_date": "2026-12-18",
+      "latest_close": 3462.0,
+      "latest_high": 3489.6,
+      "latest_low": 3445.4,
+      "previous_close": 3492.4
     },
     {
       "symbol": "MANKIND",
       "company": "Mankind Pharma Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2810.7,
-      "latest_high": 2832.0,
-      "latest_low": 2770.5,
-      "previous_close": 2806.0
+      "market_date": "2026-12-18",
+      "latest_close": 2832.5,
+      "latest_high": 2864.7,
+      "latest_low": 2804.6,
+      "previous_close": 2810.7
     },
     {
       "symbol": "MARICO",
       "company": "Marico Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 957.35,
-      "latest_high": 960.0,
-      "latest_low": 945.05,
-      "previous_close": 950.1
+      "market_date": "2026-12-18",
+      "latest_close": 972.0,
+      "latest_high": 972.0,
+      "latest_low": 939.9,
+      "previous_close": 957.35
     },
     {
       "symbol": "MARUTI",
       "company": "Maruti Suzuki India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 13507.0,
-      "latest_high": 13615.0,
-      "latest_low": 13271.0,
-      "previous_close": 13600.0
+      "market_date": "2026-12-18",
+      "latest_close": 13576.0,
+      "latest_high": 13600.0,
+      "latest_low": 13410.0,
+      "previous_close": 13507.0
     },
     {
       "symbol": "MFSL",
       "company": "Max Financial Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1421.3,
-      "latest_high": 1446.8,
-      "latest_low": 1411.3,
-      "previous_close": 1447.7
+      "market_date": "2026-12-18",
+      "latest_close": 1415.3,
+      "latest_high": 1448.8,
+      "latest_low": 1414.0,
+      "previous_close": 1421.3
     },
     {
       "symbol": "MAXHEALTH",
       "company": "Max Healthcare Institute Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1127.0,
-      "latest_high": 1133.0,
-      "latest_low": 1109.0,
-      "previous_close": 1106.5
+      "market_date": "2026-12-18",
+      "latest_close": 1142.9,
+      "latest_high": 1142.9,
+      "latest_low": 1113.5,
+      "previous_close": 1127.0
     },
     {
       "symbol": "MAZDOCK",
       "company": "Mazagoan Dock Shipbuilders Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1865.0,
-      "latest_high": 1893.5,
-      "latest_low": 1851.6,
-      "previous_close": 1873.8
+      "market_date": "2026-12-18",
+      "latest_close": 1850.0,
+      "latest_high": 1869.3,
+      "latest_low": 1832.0,
+      "previous_close": 1865.0
     },
     {
       "symbol": "MEESHO",
       "company": "Meesho Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 263.75,
-      "latest_high": 265.45,
-      "latest_low": 257.35,
-      "previous_close": 261.9
+      "market_date": "2026-12-18",
+      "latest_close": 269.65,
+      "latest_high": 272.0,
+      "latest_low": 262.15,
+      "previous_close": 263.75
     },
     {
       "symbol": "MOTILALOFS",
       "company": "Motilal Oswal Financial Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1286.7,
-      "latest_high": 1323.8,
-      "latest_low": 1236.9,
-      "previous_close": 1257.1
+      "market_date": "2026-12-18",
+      "latest_close": 1316.7,
+      "latest_high": 1318.0,
+      "latest_low": 1285.5,
+      "previous_close": 1286.7
     },
     {
       "symbol": "MPHASIS",
       "company": "MphasiS Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2415.0,
-      "latest_high": 2460.4,
-      "latest_low": 2410.0,
-      "previous_close": 2462.0
+      "market_date": "2026-12-18",
+      "latest_close": 2394.6,
+      "latest_high": 2450.9,
+      "latest_low": 2394.6,
+      "previous_close": 2415.0
     },
     {
       "symbol": "MCX",
       "company": "Multi Commodity Exchange of India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4053.0,
-      "latest_high": 4063.1,
-      "latest_low": 3955.0,
-      "previous_close": 3955.0
+      "market_date": "2026-12-18",
+      "latest_close": 4140.5,
+      "latest_high": 4175.0,
+      "latest_low": 3980.0,
+      "previous_close": 4053.0
     },
     {
       "symbol": "MUTHOOTFIN",
       "company": "Muthoot Finance Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2464.4,
-      "latest_high": 2518.0,
-      "latest_low": 2464.4,
-      "previous_close": 2500.4
+      "market_date": "2026-12-18",
+      "latest_close": 2465.0,
+      "latest_high": 2491.9,
+      "latest_low": 2451.5,
+      "previous_close": 2464.4
     },
     {
       "symbol": "NHPC",
       "company": "NHPC Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 76.36,
-      "latest_high": 76.6,
-      "latest_low": 75.8,
-      "previous_close": 76.28
+      "market_date": "2026-12-18",
+      "latest_close": 76.2,
+      "latest_high": 77.2,
+      "latest_low": 76.2,
+      "previous_close": 76.36
     },
     {
       "symbol": "NLCINDIA",
       "company": "NLC India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 215.95,
-      "latest_high": 221.01,
-      "latest_low": 215.31,
-      "previous_close": 220.07
+      "market_date": "2026-12-18",
+      "latest_close": 229.78,
+      "latest_high": 231.8,
+      "latest_low": 214.77,
+      "previous_close": 215.95
     },
     {
       "symbol": "NMDC",
       "company": "NMDC Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 65.81,
-      "latest_high": 66.24,
-      "latest_low": 65.5,
-      "previous_close": 65.85
+      "market_date": "2026-12-18",
+      "latest_close": 66.95,
+      "latest_high": 66.95,
+      "latest_low": 65.86,
+      "previous_close": 65.81
     },
     {
       "symbol": "NTPC",
       "company": "NTPC Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 318.0,
-      "latest_high": 319.25,
-      "latest_low": 315.55,
-      "previous_close": 318.6
+      "market_date": "2026-12-18",
+      "latest_close": 322.55,
+      "latest_high": 322.55,
+      "latest_low": 317.75,
+      "previous_close": 318.0
     },
     {
       "symbol": "NATIONALUM",
       "company": "National Aluminium Co. Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 295.05,
-      "latest_high": 296.3,
-      "latest_low": 290.9,
-      "previous_close": 292.9
+      "market_date": "2026-12-18",
+      "latest_close": 304.05,
+      "latest_high": 304.95,
+      "latest_low": 298.35,
+      "previous_close": 295.05
     },
     {
       "symbol": "NESTLEIND",
       "company": "Nestle India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1302.0,
-      "latest_high": 1316.2,
-      "latest_low": 1292.0,
-      "previous_close": 1315.0
+      "market_date": "2026-12-18",
+      "latest_close": 1318.1,
+      "latest_high": 1331.0,
+      "latest_low": 1292.8,
+      "previous_close": 1302.0
     },
     {
       "symbol": "OBEROIRLTY",
       "company": "Oberoi Realty Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1852.0,
-      "latest_high": 1865.2,
-      "latest_low": 1825.0,
-      "previous_close": 1855.3
+      "market_date": "2026-12-18",
+      "latest_close": 1840.3,
+      "latest_high": 1860.2,
+      "latest_low": 1821.9,
+      "previous_close": 1852.0
     },
     {
       "symbol": "ONGC",
       "company": "Oil & Natural Gas Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 215.5,
-      "latest_high": 216.3,
-      "latest_low": 214.2,
-      "previous_close": 214.51
+      "market_date": "2026-12-18",
+      "latest_close": 217.0,
+      "latest_high": 218.65,
+      "latest_low": 215.15,
+      "previous_close": 215.5
     },
     {
       "symbol": "OIL",
       "company": "Oil India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 423.6,
-      "latest_high": 424.35,
-      "latest_low": 413.1,
-      "previous_close": 419.35
+      "market_date": "2026-12-18",
+      "latest_close": 431.5,
+      "latest_high": 431.5,
+      "latest_low": 421.1,
+      "previous_close": 423.6
     },
     {
       "symbol": "PAYTM",
       "company": "One 97 Communications Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1660.8,
-      "latest_high": 1662.4,
-      "latest_low": 1626.0,
-      "previous_close": 1650.4
+      "market_date": "2026-12-18",
+      "latest_close": 1680.0,
+      "latest_high": 1680.0,
+      "latest_low": 1645.0,
+      "previous_close": 1660.8
     },
     {
       "symbol": "OFSS",
       "company": "Oracle Financial Services Software Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 9270.0,
-      "latest_high": 9365.5,
-      "latest_low": 9231.0,
-      "previous_close": 9390.0
+      "market_date": "2026-12-18",
+      "latest_close": 9378.0,
+      "latest_high": 9520.0,
+      "latest_low": 9290.0,
+      "previous_close": 9270.0
     },
     {
       "symbol": "POLICYBZR",
       "company": "PB Fintech Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1206.0,
-      "latest_high": 1248.5,
-      "latest_low": 1199.8,
-      "previous_close": 1232.5
+      "market_date": "2026-12-18",
+      "latest_close": 1236.0,
+      "latest_high": 1241.0,
+      "latest_low": 1170.3,
+      "previous_close": 1206.0
     },
     {
       "symbol": "PIIND",
       "company": "PI Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1335.0,
-      "latest_high": 1348.6,
-      "latest_low": 1312.5,
-      "previous_close": 1312.0
+      "market_date": "2026-12-18",
+      "latest_close": 1327.8,
+      "latest_high": 1368.9,
+      "latest_low": 1319.8,
+      "previous_close": 1335.0
     },
     {
       "symbol": "PAGEIND",
       "company": "Page Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 30505.0,
-      "latest_high": 30715.0,
-      "latest_low": 30150.0,
-      "previous_close": 30540.0
+      "market_date": "2026-12-18",
+      "latest_close": 30255.0,
+      "latest_high": 30655.0,
+      "latest_low": 30255.0,
+      "previous_close": 30505.0
     },
     {
       "symbol": "PATANJALI",
       "company": "Patanjali Foods Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 313.0,
-      "latest_high": 339.9,
-      "latest_low": 299.2,
-      "previous_close": 330.0
+      "market_date": "2026-12-18",
+      "latest_close": 311.4,
+      "latest_high": 314.5,
+      "latest_low": 309.1,
+      "previous_close": 313.0
     },
     {
       "symbol": "PERSISTENT",
       "company": "Persistent Systems Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 6195.0,
-      "latest_high": 6280.0,
-      "latest_low": 6165.5,
-      "previous_close": 6292.5
+      "market_date": "2026-12-18",
+      "latest_close": 6429.0,
+      "latest_high": 6429.0,
+      "latest_low": 6151.0,
+      "previous_close": 6195.0
     },
     {
       "symbol": "PHOENIXLTD",
       "company": "Phoenix Mills Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2306.0,
-      "latest_high": 2320.0,
-      "latest_low": 2272.6,
-      "previous_close": 2293.2
+      "market_date": "2026-12-18",
+      "latest_close": 2201.4,
+      "latest_high": 2322.6,
+      "latest_low": 2201.4,
+      "previous_close": 2306.0
     },
     {
       "symbol": "PIDILITIND",
       "company": "Pidilite Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1600.7,
-      "latest_high": 1631.6,
-      "latest_low": 1598.0,
-      "previous_close": 1628.1
+      "market_date": "2026-12-18",
+      "latest_close": 1602.3,
+      "latest_high": 1620.0,
+      "latest_low": 1581.2,
+      "previous_close": 1600.7
     },
     {
       "symbol": "POLYCAB",
       "company": "Polycab India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 7431.5,
-      "latest_high": 7522.0,
-      "latest_low": 7420.0,
-      "previous_close": 7408.0
+      "market_date": "2026-12-18",
+      "latest_close": 7337.0,
+      "latest_high": 7500.0,
+      "latest_low": 7337.0,
+      "previous_close": 7431.5
     },
     {
       "symbol": "PFC",
       "company": "Power Finance Corporation Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 311.3,
-      "latest_high": 313.95,
-      "latest_low": 308.05,
-      "previous_close": 313.2
+      "market_date": "2026-12-18",
+      "latest_close": 315.3,
+      "latest_high": 315.3,
+      "latest_low": 310.5,
+      "previous_close": 311.3
     },
     {
       "symbol": "POWERGRID",
       "company": "Power Grid Corporation of India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 267.05,
-      "latest_high": 267.6,
-      "latest_low": 262.45,
-      "previous_close": 264.15
+      "market_date": "2026-12-18",
+      "latest_close": 266.4,
+      "latest_high": 269.05,
+      "latest_low": 265.55,
+      "previous_close": 267.05
     },
     {
       "symbol": "PREMIERENE",
       "company": "Premier Energies Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 786.8,
-      "latest_high": 791.0,
-      "latest_low": 772.15,
-      "previous_close": 775.1
+      "market_date": "2026-12-18",
+      "latest_close": 730.0,
+      "latest_high": 777.0,
+      "latest_low": 695.4,
+      "previous_close": 786.8
     },
     {
       "symbol": "PRESTIGE",
       "company": "Prestige Estates Projects Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1698.9,
-      "latest_high": 1729.0,
-      "latest_low": 1688.3,
-      "previous_close": 1736.7
+      "market_date": "2026-12-18",
+      "latest_close": 1659.7,
+      "latest_high": 1707.3,
+      "latest_low": 1639.5,
+      "previous_close": 1698.9
     },
     {
       "symbol": "PNB",
       "company": "Punjab National Bank",
-      "market_date": "2026-12-17",
-      "latest_close": 143.86,
-      "latest_high": 145.59,
-      "latest_low": 143.1,
-      "previous_close": 143.1
+      "market_date": "2026-12-18",
+      "latest_close": 148.7,
+      "latest_high": 148.95,
+      "latest_low": 143.14,
+      "previous_close": 143.86
     },
     {
       "symbol": "RECLTD",
       "company": "REC Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 280.9,
-      "latest_high": 283.0,
-      "latest_low": 276.35,
-      "previous_close": 282.0
+      "market_date": "2026-12-18",
+      "latest_close": 286.5,
+      "latest_high": 286.5,
+      "latest_low": 279.9,
+      "previous_close": 280.9
     },
     {
       "symbol": "RADICO",
       "company": "Radico Khaitan Ltd",
-      "market_date": "2026-12-17",
-      "latest_close": 4422.4,
-      "latest_high": 4448.3,
-      "latest_low": 4355.5,
-      "previous_close": 4395.0
+      "market_date": "2026-12-18",
+      "latest_close": 4270.0,
+      "latest_high": 4416.1,
+      "latest_low": 4224.8,
+      "previous_close": 4422.4
     },
     {
       "symbol": "RVNL",
       "company": "Rail Vikas Nigam Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 185.2,
-      "latest_high": 187.2,
-      "latest_low": 178.64,
-      "previous_close": 181.36
+      "market_date": "2026-12-18",
+      "latest_close": 185.6,
+      "latest_high": 188.1,
+      "latest_low": 182.47,
+      "previous_close": 185.2
     },
     {
       "symbol": "RELIANCE",
       "company": "Reliance Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1244.0,
-      "latest_high": 1247.2,
-      "latest_low": 1227.3,
-      "previous_close": 1240.0
+      "market_date": "2026-12-18",
+      "latest_close": 1246.0,
+      "latest_high": 1261.0,
+      "latest_low": 1239.2,
+      "previous_close": 1244.0
     },
     {
       "symbol": "SBICARD",
       "company": "SBI Cards and Payment Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 560.0,
-      "latest_high": 561.95,
-      "latest_low": 548.6,
-      "previous_close": 553.45
+      "market_date": "2026-12-18",
+      "latest_close": 557.85,
+      "latest_high": 560.65,
+      "latest_low": 553.0,
+      "previous_close": 560.0
     },
     {
       "symbol": "SBILIFE",
       "company": "SBI Life Insurance Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1812.5,
-      "latest_high": 1839.5,
-      "latest_low": 1786.0,
-      "previous_close": 1804.1
+      "market_date": "2026-12-18",
+      "latest_close": 1809.7,
+      "latest_high": 1824.3,
+      "latest_low": 1792.7,
+      "previous_close": 1812.5
     },
     {
       "symbol": "SRF",
       "company": "SRF Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2668.0,
-      "latest_high": 2670.6,
-      "latest_low": 2608.2,
-      "previous_close": 2629.0
+      "market_date": "2026-12-18",
+      "latest_close": 2666.5,
+      "latest_high": 2680.0,
+      "latest_low": 2620.8,
+      "previous_close": 2668.0
     },
     {
       "symbol": "MOTHERSON",
       "company": "Samvardhana Motherson International Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 169.0,
-      "latest_high": 172.48,
-      "latest_low": 167.85,
-      "previous_close": 168.37
+      "market_date": "2026-12-18",
+      "latest_close": 166.17,
+      "latest_high": 169.7,
+      "latest_low": 165.75,
+      "previous_close": 169.0
     },
     {
       "symbol": "SHRIRAMFIN",
       "company": "Shriram Finance Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 871.6,
-      "latest_high": 886.0,
-      "latest_low": 866.6,
-      "previous_close": 887.9
+      "market_date": "2026-12-18",
+      "latest_close": 889.0,
+      "latest_high": 891.3,
+      "latest_low": 858.0,
+      "previous_close": 871.6
     },
     {
       "symbol": "ENRIN",
       "company": "Siemens Energy India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3444.0,
-      "latest_high": 3509.8,
-      "latest_low": 3390.3,
-      "previous_close": 3405.0
+      "market_date": "2026-12-18",
+      "latest_close": 3429.0,
+      "latest_high": 3483.0,
+      "latest_low": 3421.1,
+      "previous_close": 3444.0
     },
     {
       "symbol": "SIEMENS",
       "company": "Siemens Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3807.0,
-      "latest_high": 4064.4,
-      "latest_low": 3787.1,
-      "previous_close": 3765.0
+      "market_date": "2026-12-18",
+      "latest_close": 3757.3,
+      "latest_high": 3844.3,
+      "latest_low": 3757.3,
+      "previous_close": 3807.0
     },
     {
       "symbol": "SOLARINDS",
       "company": "Solar Industries India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 19900.0,
-      "latest_high": 20235.0,
-      "latest_low": 19800.0,
-      "previous_close": 19985.0
+      "market_date": "2026-12-18",
+      "latest_close": 19990.0,
+      "latest_high": 20035.0,
+      "latest_low": 19650.0,
+      "previous_close": 19900.0
     },
     {
       "symbol": "SBIN",
       "company": "State Bank of India",
-      "market_date": "2026-12-17",
-      "latest_close": 1082.8,
-      "latest_high": 1092.8,
-      "latest_low": 1070.7,
-      "previous_close": 1074.0
+      "market_date": "2026-12-18",
+      "latest_close": 1112.0,
+      "latest_high": 1112.0,
+      "latest_low": 1075.5,
+      "previous_close": 1082.8
     },
     {
       "symbol": "SAIL",
       "company": "Steel Authority of India Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 153.95,
-      "latest_high": 155.68,
-      "latest_low": 153.49,
-      "previous_close": 154.49
+      "market_date": "2026-12-18",
+      "latest_close": 157.17,
+      "latest_high": 157.17,
+      "latest_low": 153.04,
+      "previous_close": 153.95
     },
     {
       "symbol": "SUNPHARMA",
       "company": "Sun Pharmaceutical Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2075.0,
-      "latest_high": 2095.2,
-      "latest_low": 2070.6,
-      "previous_close": 2084.3
+      "market_date": "2026-12-18",
+      "latest_close": 2170.8,
+      "latest_high": 2176.0,
+      "latest_low": 2069.0,
+      "previous_close": 2075.0
     },
     {
       "symbol": "SUPREMEIND",
       "company": "Supreme Industries Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2940.8,
-      "latest_high": 2994.0,
-      "latest_low": 2877.5,
-      "previous_close": 2978.9
+      "market_date": "2026-12-18",
+      "latest_close": 3007.7,
+      "latest_high": 3007.7,
+      "latest_low": 2940.0,
+      "previous_close": 2940.8
     },
     {
       "symbol": "SUZLON",
       "company": "Suzlon Energy Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 33.92,
-      "latest_high": 34.2,
-      "latest_low": 33.56,
-      "previous_close": 33.75
+      "market_date": "2026-12-18",
+      "latest_close": 33.46,
+      "latest_high": 34.14,
+      "latest_low": 33.16,
+      "previous_close": 33.92
     },
     {
       "symbol": "SWIGGY",
       "company": "Swiggy Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 209.04,
-      "latest_high": 220.18,
-      "latest_low": 204.62,
-      "previous_close": 219.28
+      "market_date": "2026-12-18",
+      "latest_close": 213.0,
+      "latest_high": 214.8,
+      "latest_low": 207.89,
+      "previous_close": 209.04
     },
     {
       "symbol": "TVSMOTOR",
       "company": "TVS Motor Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4345.0,
-      "latest_high": 4361.0,
-      "latest_low": 4291.1,
-      "previous_close": 4340.0
+      "market_date": "2026-12-18",
+      "latest_close": 4350.3,
+      "latest_high": 4350.3,
+      "latest_low": 4299.0,
+      "previous_close": 4345.0
     },
     {
       "symbol": "TATACAP",
       "company": "Tata Capital Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 340.45,
-      "latest_high": 342.2,
-      "latest_low": 333.15,
-      "previous_close": 336.5
+      "market_date": "2026-12-18",
+      "latest_close": 343.45,
+      "latest_high": 348.7,
+      "latest_low": 337.5,
+      "previous_close": 340.45
     },
     {
       "symbol": "TATACOMM",
       "company": "Tata Communications Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1805.3,
-      "latest_high": 1860.0,
-      "latest_low": 1799.9,
-      "previous_close": 1839.5
+      "market_date": "2026-12-18",
+      "latest_close": 1790.8,
+      "latest_high": 1817.0,
+      "latest_low": 1764.0,
+      "previous_close": 1805.3
     },
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2495.0,
-      "latest_high": 2560.0,
-      "latest_low": 2482.0,
-      "previous_close": 2562.1
+      "market_date": "2026-12-18",
+      "latest_close": 2540.0,
+      "latest_high": 2540.0,
+      "latest_low": 2468.3,
+      "previous_close": 2495.0
     },
     {
       "symbol": "TATACONSUM",
       "company": "Tata Consumer Products Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1149.0,
-      "latest_high": 1156.8,
-      "latest_low": 1139.4,
-      "previous_close": 1152.9
+      "market_date": "2026-12-18",
+      "latest_close": 1166.2,
+      "latest_high": 1169.7,
+      "latest_low": 1139.2,
+      "previous_close": 1149.0
     },
     {
       "symbol": "TMCV",
       "company": "Tata Motors Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 419.65,
-      "latest_high": 422.65,
-      "latest_low": 409.8,
-      "previous_close": 413.8
+      "market_date": "2026-12-18",
+      "latest_close": 425.95,
+      "latest_high": 427.5,
+      "latest_low": 417.15,
+      "previous_close": 419.65
     },
     {
       "symbol": "TMPV",
       "company": "Tata Motors Passenger Vehicles Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 254.0,
-      "latest_high": 259.8,
-      "latest_low": 252.7,
-      "previous_close": 257.45
+      "market_date": "2026-12-18",
+      "latest_close": 257.1,
+      "latest_high": 257.1,
+      "latest_low": 252.1,
+      "previous_close": 254.0
     },
     {
       "symbol": "TATAPOWER",
       "company": "Tata Power Co. Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 327.0,
-      "latest_high": 327.2,
-      "latest_low": 322.1,
-      "previous_close": 325.05
+      "market_date": "2026-12-18",
+      "latest_close": 322.95,
+      "latest_high": 327.55,
+      "latest_low": 322.8,
+      "previous_close": 327.0
     },
     {
       "symbol": "TATASTEEL",
       "company": "Tata Steel Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 162.11,
-      "latest_high": 163.39,
-      "latest_low": 160.71,
-      "previous_close": 162.26
+      "market_date": "2026-12-18",
+      "latest_close": 163.04,
+      "latest_high": 163.2,
+      "latest_low": 161.36,
+      "previous_close": 162.11
     },
     {
       "symbol": "TECHM",
       "company": "Tech Mahindra Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 931.5,
-      "latest_high": 952.9,
-      "latest_low": 917.0,
-      "previous_close": 945.0
+      "market_date": "2026-12-18",
+      "latest_close": 960.8,
+      "latest_high": 960.8,
+      "latest_low": 932.65,
+      "previous_close": 931.5
     },
     {
       "symbol": "TITAN",
       "company": "Titan Company Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 4694.6,
-      "latest_high": 4757.7,
-      "latest_low": 4683.0,
-      "previous_close": 4734.0
+      "market_date": "2026-12-18",
+      "latest_close": 4662.6,
+      "latest_high": 4719.0,
+      "latest_low": 4662.6,
+      "previous_close": 4694.6
     },
     {
       "symbol": "TORNTPHARM",
       "company": "Torrent Pharmaceuticals Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 5176.5,
-      "latest_high": 5226.0,
-      "latest_low": 5110.0,
-      "previous_close": 5184.5
+      "market_date": "2026-12-18",
+      "latest_close": 5264.0,
+      "latest_high": 5319.5,
+      "latest_low": 5139.0,
+      "previous_close": 5176.5
     },
     {
       "symbol": "TRENT",
       "company": "Trent Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 3221.0,
-      "latest_high": 3249.6,
-      "latest_low": 3140.1,
-      "previous_close": 3155.3
+      "market_date": "2026-12-18",
+      "latest_close": 3195.9,
+      "latest_high": 3286.3,
+      "latest_low": 3147.0,
+      "previous_close": 3221.0
     },
     {
       "symbol": "TIINDIA",
       "company": "Tube Investments of India Ltd.",
-      "market_date": "2026-12-17",
+      "market_date": "2026-12-18",
       "latest_close": 2107.0,
-      "latest_high": 2135.3,
-      "latest_low": 2085.3,
-      "previous_close": 2092.4
+      "latest_high": 2138.7,
+      "latest_low": 2088.6,
+      "previous_close": 2107.0
     },
     {
       "symbol": "UPL",
       "company": "UPL Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 508.0,
-      "latest_high": 513.5,
-      "latest_low": 506.25,
-      "previous_close": 508.3
+      "market_date": "2026-12-18",
+      "latest_close": 502.15,
+      "latest_high": 514.3,
+      "latest_low": 502.15,
+      "previous_close": 508.0
     },
     {
       "symbol": "ULTRACEMCO",
       "company": "UltraTech Cement Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 12050.0,
-      "latest_high": 12100.0,
-      "latest_low": 11900.0,
-      "previous_close": 11990.0
+      "market_date": "2026-12-18",
+      "latest_close": 12119.0,
+      "latest_high": 12119.0,
+      "latest_low": 11919.0,
+      "previous_close": 12050.0
     },
     {
       "symbol": "UNIONBANK",
       "company": "Union Bank of India",
-      "market_date": "2026-12-17",
-      "latest_close": 198.94,
-      "latest_high": 200.2,
-      "latest_low": 195.8,
-      "previous_close": 195.65
+      "market_date": "2026-12-18",
+      "latest_close": 206.5,
+      "latest_high": 206.5,
+      "latest_low": 199.99,
+      "previous_close": 198.94
     },
     {
       "symbol": "UNITDSPR",
       "company": "United Spirits Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1405.1,
-      "latest_high": 1419.9,
-      "latest_low": 1392.8,
-      "previous_close": 1420.0
+      "market_date": "2026-12-18",
+      "latest_close": 1435.0,
+      "latest_high": 1444.0,
+      "latest_low": 1386.2,
+      "previous_close": 1405.1
     },
     {
       "symbol": "VBL",
       "company": "Varun Beverages Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 433.0,
-      "latest_high": 441.75,
-      "latest_low": 408.4,
-      "previous_close": 416.8
+      "market_date": "2026-12-18",
+      "latest_close": 436.0,
+      "latest_high": 438.1,
+      "latest_low": 429.3,
+      "previous_close": 433.0
     },
     {
       "symbol": "VAML",
       "company": "Vedanta Aluminium Metal Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 365.0,
-      "latest_high": 387.95,
-      "latest_low": 363.1,
-      "previous_close": 384.6
+      "market_date": "2026-12-18",
+      "latest_close": 349.15,
+      "latest_high": 376.0,
+      "latest_low": 340.0,
+      "previous_close": 365.0
     },
     {
       "symbol": "VEDL",
       "company": "Vedanta Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 226.36,
-      "latest_high": 230.1,
-      "latest_low": 224.99,
-      "previous_close": 226.78
+      "market_date": "2026-12-18",
+      "latest_close": 230.74,
+      "latest_high": 231.5,
+      "latest_low": 225.36,
+      "previous_close": 226.36
     },
     {
       "symbol": "VMM",
       "company": "Vishal Mega Mart Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 83.3,
-      "latest_high": 84.94,
-      "latest_low": 76.1,
-      "previous_close": 78.53
+      "market_date": "2026-12-18",
+      "latest_close": 82.6,
+      "latest_high": 84.4,
+      "latest_low": 81.33,
+      "previous_close": 83.3
     },
     {
       "symbol": "IDEA",
       "company": "Vodafone Idea Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 11.16,
-      "latest_high": 11.25,
-      "latest_low": 11.11,
-      "previous_close": 11.21
+      "market_date": "2026-12-18",
+      "latest_close": 11.05,
+      "latest_high": 11.21,
+      "latest_low": 10.97,
+      "previous_close": 11.16
     },
     {
       "symbol": "VOLTAS",
       "company": "Voltas Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1211.3,
-      "latest_high": 1235.0,
-      "latest_low": 1203.1,
-      "previous_close": 1231.4
+      "market_date": "2026-12-18",
+      "latest_close": 1201.0,
+      "latest_high": 1221.1,
+      "latest_low": 1189.0,
+      "previous_close": 1211.3
     },
     {
       "symbol": "WAAREEENER",
       "company": "Waaree Energies Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 2310.2,
-      "latest_high": 2342.0,
-      "latest_low": 2301.0,
-      "previous_close": 2319.0
+      "market_date": "2026-12-18",
+      "latest_close": 2119.0,
+      "latest_high": 2321.9,
+      "latest_low": 2085.0,
+      "previous_close": 2310.2
     },
     {
       "symbol": "WIPRO",
       "company": "Wipro Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 187.7,
-      "latest_high": 190.17,
-      "latest_low": 183.73,
-      "previous_close": 188.67
+      "market_date": "2026-12-18",
+      "latest_close": 186.8,
+      "latest_high": 189.59,
+      "latest_low": 185.61,
+      "previous_close": 187.7
     },
     {
       "symbol": "YESBANK",
       "company": "Yes Bank Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 17.73,
-      "latest_high": 17.75,
-      "latest_low": 17.56,
+      "market_date": "2026-12-18",
+      "latest_close": 18.58,
+      "latest_high": 18.77,
+      "latest_low": 17.76,
       "previous_close": 17.73
     },
     {
       "symbol": "ZYDUSLIFE",
       "company": "Zydus Lifesciences Ltd.",
-      "market_date": "2026-12-17",
-      "latest_close": 1333.5,
-      "latest_high": 1357.1,
-      "latest_low": 1238.1,
-      "previous_close": 1253.2
+      "market_date": "2026-12-18",
+      "latest_close": 1339.3,
+      "latest_high": 1345.0,
+      "latest_low": 1325.4,
+      "previous_close": 1333.5
     }
   ]
 }

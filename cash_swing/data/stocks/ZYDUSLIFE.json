@@ -1,14 +1,8 @@
 {
   "symbol": "ZYDUSLIFE",
   "company": "Zydus Lifesciences Ltd.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-11",
-      "adx14": 9.79,
-      "plus_di14": 23.02,
-      "minus_di14": 14.19
-    },
     {
       "date": "2026-12-14",
       "adx14": 11.12,
@@ -32,6 +26,12 @@
       "adx14": 16.68,
       "plus_di14": 33.8,
       "minus_di14": 9.12
+    },
+    {
+      "date": "2026-12-18",
+      "adx14": 19.59,
+      "plus_di14": 32.43,
+      "minus_di14": 8.75
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1167.0,
       "risk_per_share": 41.34,
       "target_2r": 1249.68,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 14.27,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 14.76,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-04",
       "exit_date": "2026-11-05",
       "exit_price": 1200.0,
       "status": "CLOSED",
-      "sessions_held": 35
+      "sessions_held": 36
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -102,16 +102,16 @@
       "weighted_entry": 1161.0,
       "risk_per_share": 37.73,
       "target_2r": 1236.46,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 14.86,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 15.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-30",
       "exit_date": "2026-10-01",
       "exit_price": 1151.0,
       "status": "CLOSED",
-      "sessions_held": 59
+      "sessions_held": 60
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -141,16 +141,16 @@
       "weighted_entry": 1190.0,
       "risk_per_share": 44.02,
       "target_2r": 1278.04,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 12.06,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 12.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-02",
       "exit_date": "2026-09-03",
       "exit_price": 1154.2,
       "status": "CLOSED",
-      "sessions_held": 75
+      "sessions_held": 76
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -180,16 +180,16 @@
       "weighted_entry": 1190.0,
       "risk_per_share": 33.35,
       "target_2r": 1256.69,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 12.06,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 12.55,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-12",
       "exit_price": 1156.65,
       "status": "CLOSED",
-      "sessions_held": 87
+      "sessions_held": 88
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -219,16 +219,16 @@
       "weighted_entry": 1130.0,
       "risk_per_share": 27.74,
       "target_2r": 1185.48,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 18.01,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 18.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-05",
       "exit_date": "2026-08-06",
       "exit_price": 1121.0,
       "status": "CLOSED",
-      "sessions_held": 92
+      "sessions_held": 93
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -258,16 +258,16 @@
       "weighted_entry": 939.2,
       "risk_per_share": 33.31,
       "target_2r": 1005.83,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 41.98,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 928.77,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -297,16 +297,16 @@
       "weighted_entry": 937.79,
       "risk_per_share": 24.79,
       "target_2r": 987.36,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.2,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.81,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-10",
       "exit_price": 894.39,
       "status": "CLOSED",
-      "sessions_held": 210
+      "sessions_held": 211
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -336,16 +336,16 @@
       "weighted_entry": 960.92,
       "risk_per_share": 21.87,
       "target_2r": 1004.67,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 38.77,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 39.38,
       "target_2r_touched": true,
       "hard_stop_date": "2025-10-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-30",
       "exit_price": 993.11,
       "status": "CLOSED",
-      "sessions_held": 282
+      "sessions_held": 283
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -375,16 +375,16 @@
       "weighted_entry": 954.67,
       "risk_per_share": 30.12,
       "target_2r": 1014.92,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 39.68,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 40.29,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 986.96,
       "status": "CLOSED",
-      "sessions_held": 330
+      "sessions_held": 331
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -414,16 +414,16 @@
       "weighted_entry": 951.81,
       "risk_per_share": 21.88,
       "target_2r": 995.57,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 40.1,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 40.71,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-31",
       "exit_date": "2025-08-01",
       "exit_price": 969.13,
       "status": "CLOSED",
-      "sessions_held": 344
+      "sessions_held": 345
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -453,16 +453,16 @@
       "weighted_entry": 909.05,
       "risk_per_share": 34.14,
       "target_2r": 977.34,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 46.69,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 47.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-08",
       "exit_date": "2025-05-09",
       "exit_price": 848.51,
       "status": "CLOSED",
-      "sessions_held": 405
+      "sessions_held": 406
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -492,16 +492,16 @@
       "weighted_entry": 918.89,
       "risk_per_share": 25.22,
       "target_2r": 969.33,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 45.12,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 45.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-25",
       "exit_date": "2025-03-26",
       "exit_price": 896.71,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -531,16 +531,16 @@
       "weighted_entry": 938.37,
       "risk_per_share": 36.08,
       "target_2r": 1010.52,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.11,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.73,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-10",
       "exit_price": 959.81,
       "status": "CLOSED",
-      "sessions_held": 458
+      "sessions_held": 459
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -570,16 +570,16 @@
       "weighted_entry": 938.54,
       "risk_per_share": 28.84,
       "target_2r": 996.23,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.08,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.7,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-08",
       "exit_price": 967.78,
       "status": "CLOSED",
-      "sessions_held": 481
+      "sessions_held": 482
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -607,18 +607,18 @@
       "quantity_stage1": 51,
       "quantity_stage2": 162,
       "weighted_entry": 934.81,
-      "risk_per_share": 25.92,
+      "risk_per_share": 25.93,
       "target_2r": 986.66,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.65,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.27,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-06",
       "exit_price": 953.96,
       "status": "CLOSED",
-      "sessions_held": 484
+      "sessions_held": 485
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -648,16 +648,16 @@
       "weighted_entry": 935.32,
       "risk_per_share": 21.72,
       "target_2r": 978.75,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.57,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.19,
       "target_2r_touched": true,
       "hard_stop_date": "2024-12-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-10",
       "exit_price": 961.23,
       "status": "CLOSED",
-      "sessions_held": 502
+      "sessions_held": 503
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -687,16 +687,16 @@
       "weighted_entry": 936.81,
       "risk_per_share": 36.55,
       "target_2r": 1009.91,
-      "latest_close": 1333.5,
-      "latest_date": "2026-12-17",
-      "unrealised_return_pct": 42.34,
+      "latest_close": 1339.3,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.96,
       "target_2r_touched": true,
       "hard_stop_date": "2024-05-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-07",
       "exit_price": 952.72,
       "status": "CLOSED",
-      "sessions_held": 650
+      "sessions_held": 651
     }
   ]
 }
