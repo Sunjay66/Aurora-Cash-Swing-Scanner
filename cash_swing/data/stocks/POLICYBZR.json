@@ -1,8 +1,14 @@
 {
   "symbol": "POLICYBZR",
   "company": "PB Fintech Ltd.",
-  "market_date": "2026-12-21",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
+    {
+      "date": "2026-12-14",
+      "adx14": 27.39,
+      "plus_di14": 25.94,
+      "minus_di14": 12.64
+    },
     {
       "date": "2026-12-15",
       "adx14": 26.88,
@@ -26,12 +32,6 @@
       "adx14": 23.77,
       "plus_di14": 18.06,
       "minus_di14": 17.13
-    },
-    {
-      "date": "2026-12-21",
-      "adx14": 22.8,
-      "plus_di14": 20.14,
-      "minus_di14": 16.4
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1118.8,
       "risk_per_share": 68.51,
       "target_2r": 1255.82,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 11.15,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 10.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-15",
       "exit_date": "2026-12-16",
       "exit_price": 1185.0,
       "status": "CLOSED",
-      "sessions_held": 18
+      "sessions_held": 17
     },
     {
       "symbol": "POLICYBZR",
@@ -102,16 +102,16 @@
       "weighted_entry": 1710.89,
       "risk_per_share": 50.1,
       "target_2r": 1811.08,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -27.32,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -27.76,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-04",
       "exit_price": 1597.4,
       "status": "CLOSED",
-      "sessions_held": 95
+      "sessions_held": 94
     },
     {
       "symbol": "POLICYBZR",
@@ -141,16 +141,16 @@
       "weighted_entry": 1671.77,
       "risk_per_share": 61.59,
       "target_2r": 1794.95,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.62,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -26.07,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-03",
       "exit_price": 1569.31,
       "status": "CLOSED",
-      "sessions_held": 120
+      "sessions_held": 119
     },
     {
       "symbol": "POLICYBZR",
@@ -180,16 +180,16 @@
       "weighted_entry": 1642.73,
       "risk_per_share": 67.4,
       "target_2r": 1777.53,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -24.3,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -24.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-08",
       "exit_date": "2026-05-11",
       "exit_price": 1650.0,
       "status": "CLOSED",
-      "sessions_held": 170
+      "sessions_held": 169
     },
     {
       "symbol": "POLICYBZR",
@@ -219,16 +219,16 @@
       "weighted_entry": 1638.36,
       "risk_per_share": 68.62,
       "target_2r": 1775.6,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -24.1,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -24.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-13",
       "exit_date": "2026-04-15",
       "exit_price": 1472.8,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 171
     },
     {
       "symbol": "POLICYBZR",
@@ -258,16 +258,16 @@
       "weighted_entry": 1809.82,
       "risk_per_share": 66.95,
       "target_2r": 1943.72,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -31.29,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -31.71,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-03",
       "exit_price": 1768.0,
       "status": "CLOSED",
-      "sessions_held": 280
+      "sessions_held": 279
     },
     {
       "symbol": "POLICYBZR",
@@ -297,16 +297,16 @@
       "weighted_entry": 1818.26,
       "risk_per_share": 71.44,
       "target_2r": 1961.14,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -31.61,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -32.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-05",
       "exit_date": "2025-09-08",
       "exit_price": 1820.1,
       "status": "CLOSED",
-      "sessions_held": 318
+      "sessions_held": 317
     },
     {
       "symbol": "POLICYBZR",
@@ -336,16 +336,16 @@
       "weighted_entry": 1812.63,
       "risk_per_share": 70.39,
       "target_2r": 1953.42,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -31.4,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -31.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 1834.1,
       "status": "CLOSED",
-      "sessions_held": 332
+      "sessions_held": 331
     },
     {
       "symbol": "POLICYBZR",
@@ -375,16 +375,16 @@
       "weighted_entry": 1664.25,
       "risk_per_share": 103.32,
       "target_2r": 1870.88,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.28,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -25.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 1600.0,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 415
     },
     {
       "symbol": "POLICYBZR",
@@ -414,16 +414,16 @@
       "weighted_entry": 1669.75,
       "risk_per_share": 96.86,
       "target_2r": 1863.47,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.53,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -25.98,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-28",
       "exit_price": 1575.19,
       "status": "CLOSED",
-      "sessions_held": 429
+      "sessions_held": 428
     },
     {
       "symbol": "POLICYBZR",
@@ -453,16 +453,16 @@
       "weighted_entry": 1672.64,
       "risk_per_share": 89.74,
       "target_2r": 1852.13,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.66,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -26.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 2092.15,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 516
     },
     {
       "symbol": "POLICYBZR",
@@ -492,16 +492,16 @@
       "weighted_entry": 1686.5,
       "risk_per_share": 91.52,
       "target_2r": 1869.54,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -26.27,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -26.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-08",
       "exit_date": "2024-11-11",
       "exit_price": 1663.1,
       "status": "CLOSED",
-      "sessions_held": 522
+      "sessions_held": 521
     },
     {
       "symbol": "POLICYBZR",
@@ -531,16 +531,16 @@
       "weighted_entry": 1678.29,
       "risk_per_share": 74.57,
       "target_2r": 1827.43,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.91,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -26.35,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-05",
       "exit_price": 1632.23,
       "status": "CLOSED",
-      "sessions_held": 526
+      "sessions_held": 525
     },
     {
       "symbol": "POLICYBZR",
@@ -570,16 +570,16 @@
       "weighted_entry": 1575.95,
       "risk_per_share": 90.85,
       "target_2r": 1757.65,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -21.1,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -21.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-24",
       "exit_date": "2024-06-25",
       "exit_price": 1288.8,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 628
     },
     {
       "symbol": "POLICYBZR",
@@ -609,16 +609,16 @@
       "weighted_entry": 1573.97,
       "risk_per_share": 87.52,
       "target_2r": 1749.01,
-      "latest_close": 1243.5,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -21.0,
+      "latest_close": 1236.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -21.47,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1197.98,
       "status": "CLOSED",
-      "sessions_held": 631
+      "sessions_held": 630
     }
   ]
 }

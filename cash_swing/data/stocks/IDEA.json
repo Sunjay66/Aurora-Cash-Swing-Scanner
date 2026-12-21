@@ -1,8 +1,14 @@
 {
   "symbol": "IDEA",
   "company": "Vodafone Idea Ltd.",
-  "market_date": "2026-12-21",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
+    {
+      "date": "2026-12-14",
+      "adx14": 17.72,
+      "plus_di14": 14.19,
+      "minus_di14": 25.64
+    },
     {
       "date": "2026-12-15",
       "adx14": 18.32,
@@ -26,12 +32,6 @@
       "adx14": 22.51,
       "plus_di14": 11.54,
       "minus_di14": 28.6
-    },
-    {
-      "date": "2026-12-21",
-      "adx14": 24.1,
-      "plus_di14": 10.91,
-      "minus_di14": 28.66
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 12.97,
       "risk_per_share": 0.55,
       "target_2r": 14.06,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -15.42,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -14.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-13",
       "exit_date": "2026-11-16",
       "exit_price": 12.54,
       "status": "CLOSED",
-      "sessions_held": 27
+      "sessions_held": 26
     },
     {
       "symbol": "IDEA",
@@ -102,16 +102,16 @@
       "weighted_entry": 14.11,
       "risk_per_share": 0.48,
       "target_2r": 15.07,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -22.25,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -21.69,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-18",
       "exit_price": 13.63,
       "status": "CLOSED",
-      "sessions_held": 86
+      "sessions_held": 85
     },
     {
       "symbol": "IDEA",
@@ -141,16 +141,16 @@
       "weighted_entry": 10.84,
       "risk_per_share": 0.42,
       "target_2r": 11.69,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 1.19,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 1.93,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-09",
       "exit_date": "2026-06-10",
       "exit_price": 14.2,
       "status": "CLOSED",
-      "sessions_held": 167
+      "sessions_held": 166
     },
     {
       "symbol": "IDEA",
@@ -180,16 +180,16 @@
       "weighted_entry": 11.37,
       "risk_per_share": 0.6,
       "target_2r": 12.58,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -3.5,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -2.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 11.25,
       "status": "CLOSED",
-      "sessions_held": 215
+      "sessions_held": 214
     },
     {
       "symbol": "IDEA",
@@ -219,16 +219,16 @@
       "weighted_entry": 7.63,
       "risk_per_share": 0.49,
       "target_2r": 8.61,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 43.73,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 44.78,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 8.06,
       "status": "CLOSED",
-      "sessions_held": 317
+      "sessions_held": 316
     },
     {
       "symbol": "IDEA",
@@ -258,16 +258,16 @@
       "weighted_entry": 7.3,
       "risk_per_share": 0.34,
       "target_2r": 7.98,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 50.23,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 51.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-09",
       "exit_date": "2025-07-10",
       "exit_price": 7.32,
       "status": "CLOSED",
-      "sessions_held": 367
+      "sessions_held": 366
     },
     {
       "symbol": "IDEA",
@@ -297,16 +297,16 @@
       "weighted_entry": 7.51,
       "risk_per_share": 0.59,
       "target_2r": 8.68,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 46.07,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 47.14,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 7.49,
       "status": "CLOSED",
-      "sessions_held": 414
+      "sessions_held": 413
     },
     {
       "symbol": "IDEA",
@@ -336,16 +336,16 @@
       "weighted_entry": 7.53,
       "risk_per_share": 0.54,
       "target_2r": 8.62,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 45.68,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 46.75,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 7.17,
       "status": "CLOSED",
-      "sessions_held": 423
+      "sessions_held": 422
     },
     {
       "symbol": "IDEA",
@@ -375,16 +375,16 @@
       "weighted_entry": 9.12,
       "risk_per_share": 0.34,
       "target_2r": 9.8,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 20.3,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 21.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 7.86,
       "status": "CLOSED",
-      "sessions_held": 486
+      "sessions_held": 485
     },
     {
       "symbol": "IDEA",
@@ -414,16 +414,16 @@
       "weighted_entry": 9.17,
       "risk_per_share": 0.57,
       "target_2r": 10.31,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 19.6,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 20.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-11",
       "exit_date": "2024-12-12",
       "exit_price": 8.02,
       "status": "CLOSED",
-      "sessions_held": 507
+      "sessions_held": 506
     },
     {
       "symbol": "IDEA",
@@ -453,16 +453,16 @@
       "weighted_entry": 10.79,
       "risk_per_share": 0.56,
       "target_2r": 11.91,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 1.71,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 2.45,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-30",
       "exit_price": 15.88,
       "status": "CLOSED",
-      "sessions_held": 572
+      "sessions_held": 571
     },
     {
       "symbol": "IDEA",
@@ -492,16 +492,16 @@
       "weighted_entry": 14.24,
       "risk_per_share": 0.61,
       "target_2r": 15.46,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -22.97,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -22.41,
       "target_2r_touched": true,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 13.04,
       "status": "CLOSED",
-      "sessions_held": 641
+      "sessions_held": 640
     },
     {
       "symbol": "IDEA",
@@ -531,16 +531,16 @@
       "weighted_entry": 14.25,
       "risk_per_share": 1.24,
       "target_2r": 16.73,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -23.02,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -22.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-29",
       "exit_date": "2024-04-30",
       "exit_price": 13.5,
       "status": "CLOSED",
-      "sessions_held": 657
+      "sessions_held": 656
     },
     {
       "symbol": "IDEA",
@@ -570,16 +570,16 @@
       "weighted_entry": 14.75,
       "risk_per_share": 1.02,
       "target_2r": 16.79,
-      "latest_close": 10.97,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": -25.63,
+      "latest_close": 11.05,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": -25.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-21",
       "exit_date": "2024-02-22",
       "exit_price": 15.5,
       "status": "CLOSED",
-      "sessions_held": 703
+      "sessions_held": 702
     }
   ]
 }

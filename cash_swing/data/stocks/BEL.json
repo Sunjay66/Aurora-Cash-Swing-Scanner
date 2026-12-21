@@ -1,8 +1,14 @@
 {
   "symbol": "BEL",
   "company": "Bharat Electronics Ltd.",
-  "market_date": "2026-12-21",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
+    {
+      "date": "2026-12-14",
+      "adx14": 24.32,
+      "plus_di14": 30.56,
+      "minus_di14": 17.64
+    },
     {
       "date": "2026-12-15",
       "adx14": 24.0,
@@ -26,12 +32,6 @@
       "adx14": 22.83,
       "plus_di14": 25.65,
       "minus_di14": 18.75
-    },
-    {
-      "date": "2026-12-21",
-      "adx14": 23.02,
-      "plus_di14": 28.6,
-      "minus_di14": 16.95
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 403.06,
       "risk_per_share": 11.27,
       "target_2r": 425.6,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 5.73,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 4.0,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-06",
       "exit_price": 390.0,
       "status": "CLOSED",
-      "sessions_held": 31
+      "sessions_held": 30
     },
     {
       "symbol": "BEL",
@@ -102,16 +102,16 @@
       "weighted_entry": 404.64,
       "risk_per_share": 9.26,
       "target_2r": 423.15,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 5.32,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 3.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-26",
       "exit_date": "2026-08-27",
       "exit_price": 410.8,
       "status": "CLOSED",
-      "sessions_held": 87
+      "sessions_held": 86
     },
     {
       "symbol": "BEL",
@@ -141,16 +141,16 @@
       "weighted_entry": 408.07,
       "risk_per_share": 11.97,
       "target_2r": 432.0,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 4.43,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 2.73,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-08",
       "exit_price": 413.01,
       "status": "CLOSED",
-      "sessions_held": 115
+      "sessions_held": 114
     },
     {
       "symbol": "BEL",
@@ -180,16 +180,16 @@
       "weighted_entry": 408.64,
       "risk_per_share": 10.62,
       "target_2r": 429.89,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 4.29,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 2.58,
       "target_2r_touched": true,
       "hard_stop_date": "2026-06-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-24",
       "exit_price": 416.9,
       "status": "CLOSED",
-      "sessions_held": 125
+      "sessions_held": 124
     },
     {
       "symbol": "BEL",
@@ -219,16 +219,16 @@
       "weighted_entry": 410.23,
       "risk_per_share": 17.55,
       "target_2r": 445.32,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 3.88,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 2.19,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 444.4,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 171
     },
     {
       "symbol": "BEL",
@@ -258,16 +258,16 @@
       "weighted_entry": 415.95,
       "risk_per_share": 9.96,
       "target_2r": 435.88,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 2.45,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 0.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-16",
       "exit_date": "2026-01-19",
       "exit_price": 407.71,
       "status": "CLOSED",
-      "sessions_held": 236
+      "sessions_held": 235
     },
     {
       "symbol": "BEL",
@@ -297,16 +297,16 @@
       "weighted_entry": 401.86,
       "risk_per_share": 10.15,
       "target_2r": 422.15,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 6.05,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 4.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 393.24,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 312
     },
     {
       "symbol": "BEL",
@@ -336,16 +336,16 @@
       "weighted_entry": 292.33,
       "risk_per_share": 11.72,
       "target_2r": 315.78,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 45.78,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 287.61,
       "status": "CLOSED",
-      "sessions_held": 440
+      "sessions_held": 439
     },
     {
       "symbol": "BEL",
@@ -375,16 +375,16 @@
       "weighted_entry": 295.25,
       "risk_per_share": 15.35,
       "target_2r": 325.96,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 44.33,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 41.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-06",
       "exit_date": "2025-02-07",
       "exit_price": 277.0,
       "status": "CLOSED",
-      "sessions_held": 461
+      "sessions_held": 460
     },
     {
       "symbol": "BEL",
@@ -414,16 +414,16 @@
       "weighted_entry": 301.58,
       "risk_per_share": 12.91,
       "target_2r": 327.39,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 41.3,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 39.0,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 306.06,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 511
     },
     {
       "symbol": "BEL",
@@ -453,16 +453,16 @@
       "weighted_entry": 293.2,
       "risk_per_share": 10.91,
       "target_2r": 315.03,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 45.34,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 42.97,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-05",
       "exit_price": 274.23,
       "status": "CLOSED",
-      "sessions_held": 527
+      "sessions_held": 526
     },
     {
       "symbol": "BEL",
@@ -492,16 +492,16 @@
       "weighted_entry": 300.62,
       "risk_per_share": 15.5,
       "target_2r": 331.62,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 41.76,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 39.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-01",
       "exit_date": "2024-08-02",
       "exit_price": 300.41,
       "status": "CLOSED",
-      "sessions_held": 593
+      "sessions_held": 592
     },
     {
       "symbol": "BEL",
@@ -531,16 +531,16 @@
       "weighted_entry": 265.24,
       "risk_per_share": 10.2,
       "target_2r": 285.63,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 60.67,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 58.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-30",
       "exit_date": "2024-05-02",
       "exit_price": 230.94,
       "status": "CLOSED",
-      "sessions_held": 674
+      "sessions_held": 673
     },
     {
       "symbol": "BEL",
@@ -570,16 +570,16 @@
       "weighted_entry": 257.61,
       "risk_per_share": 7.03,
       "target_2r": 271.66,
-      "latest_close": 426.15,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 65.42,
+      "latest_close": 419.2,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 62.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-12",
       "exit_date": "2024-03-13",
       "exit_price": 200.12,
       "status": "CLOSED",
-      "sessions_held": 700
+      "sessions_held": 699
     }
   ]
 }

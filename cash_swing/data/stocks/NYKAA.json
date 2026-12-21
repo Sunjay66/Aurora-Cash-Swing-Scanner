@@ -1,8 +1,14 @@
 {
   "symbol": "NYKAA",
   "company": "FSN E-Commerce Ventures Ltd.",
-  "market_date": "2026-12-21",
+  "market_date": "2026-12-18",
   "adx_last_5_sessions": [
+    {
+      "date": "2026-12-14",
+      "adx14": 35.3,
+      "plus_di14": 25.29,
+      "minus_di14": 9.73
+    },
     {
       "date": "2026-12-15",
       "adx14": 35.95,
@@ -26,12 +32,6 @@
       "adx14": 39.02,
       "plus_di14": 26.62,
       "minus_di14": 7.57
-    },
-    {
-      "date": "2026-12-21",
-      "adx14": 39.73,
-      "plus_di14": 24.81,
-      "minus_di14": 8.5
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 342.5,
       "risk_per_share": 13.91,
       "target_2r": 370.32,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 12.01,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 12.41,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 351.9,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 35
     },
     {
       "symbol": "NYKAA",
@@ -102,16 +102,16 @@
       "weighted_entry": 340.85,
       "risk_per_share": 12.36,
       "target_2r": 365.56,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 12.56,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 12.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-08",
       "exit_date": "2026-10-09",
       "exit_price": 333.0,
       "status": "CLOSED",
-      "sessions_held": 50
+      "sessions_held": 49
     },
     {
       "symbol": "NYKAA",
@@ -141,16 +141,16 @@
       "weighted_entry": 337.35,
       "risk_per_share": 10.29,
       "target_2r": 357.92,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 13.72,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 14.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-25",
       "exit_date": "2026-09-28",
       "exit_price": 332.1,
       "status": "CLOSED",
-      "sessions_held": 59
+      "sessions_held": 58
     },
     {
       "symbol": "NYKAA",
@@ -180,16 +180,16 @@
       "weighted_entry": 272.7,
       "risk_per_share": 8.88,
       "target_2r": 290.45,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 40.69,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 41.18,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-24",
       "exit_date": "2026-07-27",
       "exit_price": 325.0,
       "status": "CLOSED",
-      "sessions_held": 129
+      "sessions_held": 128
     },
     {
       "symbol": "NYKAA",
@@ -219,16 +219,16 @@
       "weighted_entry": 268.85,
       "risk_per_share": 10.25,
       "target_2r": 289.36,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 42.7,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-04",
       "exit_date": "2026-06-05",
       "exit_price": 269.0,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 137
     },
     {
       "symbol": "NYKAA",
@@ -258,16 +258,16 @@
       "weighted_entry": 268.05,
       "risk_per_share": 10.68,
       "target_2r": 289.42,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 43.13,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.63,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 259.94,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 172
     },
     {
       "symbol": "NYKAA",
@@ -297,16 +297,16 @@
       "weighted_entry": 277.64,
       "risk_per_share": 11.25,
       "target_2r": 300.14,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 38.18,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 38.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 266.4,
       "status": "CLOSED",
-      "sessions_held": 213
+      "sessions_held": 212
     },
     {
       "symbol": "NYKAA",
@@ -336,16 +336,16 @@
       "weighted_entry": 272.83,
       "risk_per_share": 7.66,
       "target_2r": 288.15,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 40.62,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 41.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 257.0,
       "status": "CLOSED",
-      "sessions_held": 241
+      "sessions_held": 240
     },
     {
       "symbol": "NYKAA",
@@ -375,16 +375,16 @@
       "weighted_entry": 272.89,
       "risk_per_share": 9.16,
       "target_2r": 291.22,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 40.59,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 41.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-26",
       "exit_date": "2025-11-27",
       "exit_price": 266.5,
       "status": "CLOSED",
-      "sessions_held": 275
+      "sessions_held": 274
     },
     {
       "symbol": "NYKAA",
@@ -414,16 +414,16 @@
       "weighted_entry": 267.63,
       "risk_per_share": 6.94,
       "target_2r": 281.5,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 43.35,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 43.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-20",
       "exit_date": "2025-10-21",
       "exit_price": 258.79,
       "status": "CLOSED",
-      "sessions_held": 300
+      "sessions_held": 299
     },
     {
       "symbol": "NYKAA",
@@ -453,16 +453,16 @@
       "weighted_entry": 260.41,
       "risk_per_share": 7.46,
       "target_2r": 275.33,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 47.32,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 47.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-11",
       "exit_date": "2025-09-12",
       "exit_price": 239.0,
       "status": "CLOSED",
-      "sessions_held": 331
+      "sessions_held": 330
     },
     {
       "symbol": "NYKAA",
@@ -492,16 +492,16 @@
       "weighted_entry": 254.87,
       "risk_per_share": 5.88,
       "target_2r": 266.64,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 50.52,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 51.05,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-24",
       "exit_price": 198.22,
       "status": "CLOSED",
-      "sessions_held": 370
+      "sessions_held": 369
     },
     {
       "symbol": "NYKAA",
@@ -531,16 +531,16 @@
       "weighted_entry": 177.46,
       "risk_per_share": 6.55,
       "target_2r": 190.56,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 116.19,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 116.95,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 165.98,
       "status": "CLOSED",
-      "sessions_held": 431
+      "sessions_held": 430
     },
     {
       "symbol": "NYKAA",
@@ -570,16 +570,16 @@
       "weighted_entry": 177.57,
       "risk_per_share": 8.69,
       "target_2r": 194.94,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 116.06,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 116.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-18",
       "exit_date": "2025-02-19",
       "exit_price": 170.0,
       "status": "CLOSED",
-      "sessions_held": 453
+      "sessions_held": 452
     },
     {
       "symbol": "NYKAA",
@@ -609,16 +609,16 @@
       "weighted_entry": 177.16,
       "risk_per_share": 7.42,
       "target_2r": 191.99,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 116.56,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 117.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-30",
       "exit_date": "2025-01-31",
       "exit_price": 168.59,
       "status": "CLOSED",
-      "sessions_held": 467
+      "sessions_held": 466
     },
     {
       "symbol": "NYKAA",
@@ -648,16 +648,16 @@
       "weighted_entry": 177.35,
       "risk_per_share": 6.05,
       "target_2r": 189.45,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 116.32,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 117.08,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-20",
       "exit_price": 166.54,
       "status": "CLOSED",
-      "sessions_held": 477
+      "sessions_held": 476
     },
     {
       "symbol": "NYKAA",
@@ -687,16 +687,16 @@
       "weighted_entry": 176.42,
       "risk_per_share": 6.35,
       "target_2r": 189.12,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 117.46,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 118.23,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-13",
       "exit_price": 162.75,
       "status": "CLOSED",
-      "sessions_held": 482
+      "sessions_held": 481
     },
     {
       "symbol": "NYKAA",
@@ -726,16 +726,16 @@
       "weighted_entry": 177.2,
       "risk_per_share": 8.56,
       "target_2r": 194.31,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 116.51,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 117.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-04",
       "exit_date": "2024-07-05",
       "exit_price": 171.9,
       "status": "CLOSED",
-      "sessions_held": 623
+      "sessions_held": 622
     },
     {
       "symbol": "NYKAA",
@@ -765,16 +765,16 @@
       "weighted_entry": 178.38,
       "risk_per_share": 6.87,
       "target_2r": 192.11,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 115.07,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 115.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-23",
       "exit_date": "2024-05-24",
       "exit_price": 175.4,
       "status": "CLOSED",
-      "sessions_held": 642
+      "sessions_held": 641
     },
     {
       "symbol": "NYKAA",
@@ -804,16 +804,16 @@
       "weighted_entry": 171.38,
       "risk_per_share": 7.81,
       "target_2r": 187.0,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 123.86,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 124.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-18",
       "exit_date": "2024-04-19",
       "exit_price": 164.0,
       "status": "CLOSED",
-      "sessions_held": 677
+      "sessions_held": 676
     },
     {
       "symbol": "NYKAA",
@@ -843,16 +843,16 @@
       "weighted_entry": 170.5,
       "risk_per_share": 5.17,
       "target_2r": 180.83,
-      "latest_close": 383.65,
-      "latest_date": "2026-12-21",
-      "unrealised_return_pct": 125.01,
+      "latest_close": 385.0,
+      "latest_date": "2026-12-18",
+      "unrealised_return_pct": 125.8,
       "target_2r_touched": false,
       "hard_stop_date": "2024-03-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-03-12",
       "exit_price": 155.23,
       "status": "CLOSED",
-      "sessions_held": 686
+      "sessions_held": 685
     }
   ]
 }
