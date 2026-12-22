@@ -1,20 +1,8 @@
 {
   "symbol": "BAJAJ-AUTO",
   "company": "Bajaj Auto Ltd.",
-  "market_date": "2026-12-18",
+  "market_date": "2026-12-22",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-14",
-      "adx14": 25.2,
-      "plus_di14": 17.68,
-      "minus_di14": 18.59
-    },
-    {
-      "date": "2026-12-15",
-      "adx14": 24.4,
-      "plus_di14": 22.43,
-      "minus_di14": 16.94
-    },
     {
       "date": "2026-12-16",
       "adx14": 23.08,
@@ -32,6 +20,18 @@
       "adx14": 20.62,
       "plus_di14": 18.98,
       "minus_di14": 21.07
+    },
+    {
+      "date": "2026-12-21",
+      "adx14": 19.6,
+      "plus_di14": 18.33,
+      "minus_di14": 20.83
+    },
+    {
+      "date": "2026-12-22",
+      "adx14": 19.17,
+      "plus_di14": 17.26,
+      "minus_di14": 22.68
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 10700.0,
       "risk_per_share": 330.62,
       "target_2r": 11361.25,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -3.26,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -3.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 10734.0,
       "status": "CLOSED",
-      "sessions_held": 29
+      "sessions_held": 31
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -102,16 +102,16 @@
       "weighted_entry": 10177.5,
       "risk_per_share": 285.85,
       "target_2r": 10749.2,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 1.7,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 1.78,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-18",
       "exit_date": "2026-08-19",
       "exit_price": 11607.0,
       "status": "CLOSED",
-      "sessions_held": 111
+      "sessions_held": 113
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -141,16 +141,16 @@
       "weighted_entry": 9647.11,
       "risk_per_share": 369.36,
       "target_2r": 10385.82,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 7.3,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 7.38,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 9442.12,
       "status": "CLOSED",
-      "sessions_held": 171
+      "sessions_held": 173
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -180,16 +180,16 @@
       "weighted_entry": 9519.53,
       "risk_per_share": 175.74,
       "target_2r": 9871.01,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 8.73,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 8.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-12",
       "exit_date": "2026-01-13",
       "exit_price": 9374.08,
       "status": "CLOSED",
-      "sessions_held": 244
+      "sessions_held": 246
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -219,16 +219,16 @@
       "weighted_entry": 9480.33,
       "risk_per_share": 170.81,
       "target_2r": 9821.95,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 9.18,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 9.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-03",
       "exit_date": "2025-12-04",
       "exit_price": 8880.03,
       "status": "CLOSED",
-      "sessions_held": 264
+      "sessions_held": 266
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -258,16 +258,16 @@
       "weighted_entry": 9498.82,
       "risk_per_share": 217.96,
       "target_2r": 9934.74,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 8.97,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 9.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-23",
       "exit_date": "2025-10-24",
       "exit_price": 8944.13,
       "status": "CLOSED",
-      "sessions_held": 292
+      "sessions_held": 294
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -297,16 +297,16 @@
       "weighted_entry": 9377.77,
       "risk_per_share": 204.84,
       "target_2r": 9787.45,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 10.38,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 10.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-11",
       "exit_date": "2025-09-12",
       "exit_price": 8988.5,
       "status": "CLOSED",
-      "sessions_held": 330
+      "sessions_held": 332
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -336,16 +336,16 @@
       "weighted_entry": 8438.2,
       "risk_per_share": 165.7,
       "target_2r": 8769.61,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 22.67,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 22.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-24",
       "exit_date": "2025-07-25",
       "exit_price": 8160.16,
       "status": "CLOSED",
-      "sessions_held": 347
+      "sessions_held": 349
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -375,16 +375,16 @@
       "weighted_entry": 8437.56,
       "risk_per_share": 173.27,
       "target_2r": 8784.1,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 22.68,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 22.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-30",
       "exit_date": "2025-07-01",
       "exit_price": 8253.84,
       "status": "CLOSED",
-      "sessions_held": 368
+      "sessions_held": 370
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -414,16 +414,16 @@
       "weighted_entry": 8403.6,
       "risk_per_share": 170.1,
       "target_2r": 8743.8,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 23.17,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 23.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-23",
       "exit_date": "2025-06-24",
       "exit_price": 8246.94,
       "status": "CLOSED",
-      "sessions_held": 370
+      "sessions_held": 372
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -453,16 +453,16 @@
       "weighted_entry": 8332.08,
       "risk_per_share": 225.58,
       "target_2r": 8783.24,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 24.23,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 24.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-30",
       "exit_date": "2025-06-02",
       "exit_price": 8291.71,
       "status": "CLOSED",
-      "sessions_held": 397
+      "sessions_held": 399
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -492,16 +492,16 @@
       "weighted_entry": 8300.72,
       "risk_per_share": 290.33,
       "target_2r": 8881.38,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 24.7,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 24.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 7726.68,
       "status": "CLOSED",
-      "sessions_held": 414
+      "sessions_held": 416
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -531,16 +531,16 @@
       "weighted_entry": 8288.68,
       "risk_per_share": 231.47,
       "target_2r": 8751.61,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 24.88,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 24.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-03",
       "exit_date": "2025-04-04",
       "exit_price": 7578.57,
       "status": "CLOSED",
-      "sessions_held": 424
+      "sessions_held": 426
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -570,16 +570,16 @@
       "weighted_entry": 8577.04,
       "risk_per_share": 229.91,
       "target_2r": 9036.87,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 20.68,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 20.78,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-03",
       "exit_price": 8570.08,
       "status": "CLOSED",
-      "sessions_held": 463
+      "sessions_held": 465
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -609,16 +609,16 @@
       "weighted_entry": 8728.73,
       "risk_per_share": 305.46,
       "target_2r": 9339.65,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 18.59,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 18.68,
       "target_2r_touched": true,
       "hard_stop_date": "2024-08-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-05",
       "exit_price": 9036.77,
       "status": "CLOSED",
-      "sessions_held": 591
+      "sessions_held": 593
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -648,16 +648,16 @@
       "weighted_entry": 8700.54,
       "risk_per_share": 214.02,
       "target_2r": 9128.58,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 18.97,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 19.06,
       "target_2r_touched": true,
       "hard_stop_date": "2024-07-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-07-18",
       "exit_price": 9129.35,
       "status": "CLOSED",
-      "sessions_held": 602
+      "sessions_held": 604
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -687,24 +687,24 @@
       "weighted_entry": 8528.83,
       "risk_per_share": 263.44,
       "target_2r": 9055.7,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.36,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 21.46,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 9321.26,
       "status": "CLOSED",
-      "sessions_held": 637
+      "sessions_held": 639
     },
     {
       "symbol": "BAJAJ-AUTO",
       "company": "Bajaj Auto Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 19.24, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.67, showing weakening trend strength. +DI (24.30) is above -DI (19.65), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.97x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "assessment_reason": "ADX(14) is 19.24, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.67, showing weakening trend strength. +DI (24.29) is above -DI (19.65), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.97x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 19.24,
-      "plus_di14_signal": 24.3,
+      "plus_di14_signal": 24.29,
       "minus_di14_signal": 19.65,
       "adx_rising": false,
       "relative_volume": 0.97,
@@ -726,24 +726,24 @@
       "weighted_entry": 8533.36,
       "risk_per_share": 277.52,
       "target_2r": 9088.4,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.3,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 21.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-15",
       "exit_date": "2024-05-16",
       "exit_price": 8538.25,
       "status": "CLOSED",
-      "sessions_held": 646
+      "sessions_held": 648
     },
     {
       "symbol": "BAJAJ-AUTO",
       "company": "Bajaj Auto Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 23.83; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.09, showing improving trend strength. +DI (24.68) is above -DI (14.80), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.30x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 23.83; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.09, showing improving trend strength. +DI (24.67) is above -DI (14.80), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.30x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 23.83,
-      "plus_di14_signal": 24.68,
+      "plus_di14_signal": 24.67,
       "minus_di14_signal": 14.8,
       "adx_rising": false,
       "relative_volume": 1.3,
@@ -765,22 +765,22 @@
       "weighted_entry": 8565.25,
       "risk_per_share": 257.23,
       "target_2r": 9079.7,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 20.85,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 20.94,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-06",
       "exit_price": 8490.9,
       "status": "CLOSED",
-      "sessions_held": 652
+      "sessions_held": 654
     },
     {
       "symbol": "BAJAJ-AUTO",
       "company": "Bajaj Auto Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 25.58, above 25, indicating an established trend. ADX is falling versus the previous session by 0.98, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is only 0.95x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "assessment_reason": "ADX(14) is 25.58, above 25, indicating an established trend. ADX is falling versus the previous session by 0.99, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is only 0.95x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 25.58,
       "plus_di14_signal": 24.73,
       "minus_di14_signal": 19.13,
@@ -804,16 +804,16 @@
       "weighted_entry": 8522.82,
       "risk_per_share": 231.13,
       "target_2r": 8985.07,
-      "latest_close": 10351.0,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.45,
+      "latest_close": 10359.0,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 21.54,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-29",
       "exit_price": 8330.3,
       "status": "CLOSED",
-      "sessions_held": 655
+      "sessions_held": 657
     }
   ]
 }

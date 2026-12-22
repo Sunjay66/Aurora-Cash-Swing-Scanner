@@ -1,20 +1,8 @@
 {
   "symbol": "UNIONBANK",
   "company": "Union Bank of India",
-  "market_date": "2026-12-18",
+  "market_date": "2026-12-22",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-14",
-      "adx14": 38.6,
-      "plus_di14": 20.05,
-      "minus_di14": 19.68
-    },
-    {
-      "date": "2026-12-15",
-      "adx14": 35.91,
-      "plus_di14": 18.91,
-      "minus_di14": 18.56
-    },
     {
       "date": "2026-12-16",
       "adx14": 34.73,
@@ -32,6 +20,18 @@
       "adx14": 31.27,
       "plus_di14": 21.35,
       "minus_di14": 21.6
+    },
+    {
+      "date": "2026-12-21",
+      "adx14": 30.0,
+      "plus_di14": 18.75,
+      "minus_di14": 24.55
+    },
+    {
+      "date": "2026-12-22",
+      "adx14": 29.42,
+      "plus_di14": 17.63,
+      "minus_di14": 27.51
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 182.73,
       "risk_per_share": 7.29,
       "target_2r": 197.32,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 13.01,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 6.0,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-03",
       "exit_date": "2026-12-04",
       "exit_price": 207.2,
       "status": "CLOSED",
-      "sessions_held": 40
+      "sessions_held": 42
     },
     {
       "symbol": "UNIONBANK",
@@ -102,16 +102,16 @@
       "weighted_entry": 169.55,
       "risk_per_share": 5.68,
       "target_2r": 180.91,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.79,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 14.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-23",
       "exit_date": "2026-07-24",
       "exit_price": 167.89,
       "status": "CLOSED",
-      "sessions_held": 108
+      "sessions_held": 110
     },
     {
       "symbol": "UNIONBANK",
@@ -141,16 +141,16 @@
       "weighted_entry": 169.83,
       "risk_per_share": 6.23,
       "target_2r": 182.28,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.59,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 14.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-30",
       "exit_date": "2026-07-01",
       "exit_price": 167.8,
       "status": "CLOSED",
-      "sessions_held": 129
+      "sessions_held": 131
     },
     {
       "symbol": "UNIONBANK",
@@ -180,16 +180,16 @@
       "weighted_entry": 169.1,
       "risk_per_share": 5.76,
       "target_2r": 180.62,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 22.12,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 14.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-10",
       "exit_date": "2026-06-11",
       "exit_price": 159.39,
       "status": "CLOSED",
-      "sessions_held": 132
+      "sessions_held": 134
     },
     {
       "symbol": "UNIONBANK",
@@ -219,16 +219,16 @@
       "weighted_entry": 171.92,
       "risk_per_share": 10.33,
       "target_2r": 192.58,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 20.11,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 12.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 174.16,
       "status": "CLOSED",
-      "sessions_held": 171
+      "sessions_held": 173
     },
     {
       "symbol": "UNIONBANK",
@@ -258,16 +258,16 @@
       "weighted_entry": 164.71,
       "risk_per_share": 3.24,
       "target_2r": 171.2,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 25.37,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 17.6,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-02",
       "exit_date": "2026-02-03",
       "exit_price": 173.87,
       "status": "CLOSED",
-      "sessions_held": 237
+      "sessions_held": 239
     },
     {
       "symbol": "UNIONBANK",
@@ -297,16 +297,16 @@
       "weighted_entry": 164.53,
       "risk_per_share": 5.04,
       "target_2r": 174.61,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 25.51,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 17.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-22",
       "exit_date": "2025-12-23",
       "exit_price": 149.49,
       "status": "CLOSED",
-      "sessions_held": 249
+      "sessions_held": 251
     },
     {
       "symbol": "UNIONBANK",
@@ -336,16 +336,16 @@
       "weighted_entry": 135.15,
       "risk_per_share": 3.63,
       "target_2r": 142.41,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 52.79,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 43.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 130.44,
       "status": "CLOSED",
-      "sessions_held": 311
+      "sessions_held": 313
     },
     {
       "symbol": "UNIONBANK",
@@ -375,16 +375,16 @@
       "weighted_entry": 135.68,
       "risk_per_share": 3.61,
       "target_2r": 142.9,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 52.2,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 42.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-22",
       "exit_date": "2025-08-25",
       "exit_price": 130.91,
       "status": "CLOSED",
-      "sessions_held": 328
+      "sessions_held": 330
     },
     {
       "symbol": "UNIONBANK",
@@ -414,16 +414,16 @@
       "weighted_entry": 132.96,
       "risk_per_share": 5.81,
       "target_2r": 144.57,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 55.31,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 45.68,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 136.23,
       "status": "CLOSED",
-      "sessions_held": 398
+      "sessions_held": 400
     },
     {
       "symbol": "UNIONBANK",
@@ -453,16 +453,16 @@
       "weighted_entry": 112.32,
       "risk_per_share": 4.44,
       "target_2r": 121.2,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 83.86,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 72.46,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 106.91,
       "status": "CLOSED",
-      "sessions_held": 432
+      "sessions_held": 434
     },
     {
       "symbol": "UNIONBANK",
@@ -492,16 +492,16 @@
       "weighted_entry": 111.82,
       "risk_per_share": 5.21,
       "target_2r": 122.24,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 84.67,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 73.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-10",
       "exit_date": "2025-03-11",
       "exit_price": 106.32,
       "status": "CLOSED",
-      "sessions_held": 441
+      "sessions_held": 443
     },
     {
       "symbol": "UNIONBANK",
@@ -531,16 +531,16 @@
       "weighted_entry": 111.43,
       "risk_per_share": 5.5,
       "target_2r": 122.42,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 85.33,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 73.84,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-28",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-28",
       "exit_price": 103.72,
       "status": "CLOSED",
-      "sessions_held": 449
+      "sessions_held": 451
     },
     {
       "symbol": "UNIONBANK",
@@ -570,16 +570,16 @@
       "weighted_entry": 112.55,
       "risk_per_share": 4.84,
       "target_2r": 122.22,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 83.48,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 72.11,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-10",
       "exit_price": 108.84,
       "status": "CLOSED",
-      "sessions_held": 460
+      "sessions_held": 462
     },
     {
       "symbol": "UNIONBANK",
@@ -609,16 +609,16 @@
       "weighted_entry": 118.93,
       "risk_per_share": 4.51,
       "target_2r": 127.96,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 73.63,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 62.86,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-02",
       "exit_date": "2024-12-03",
       "exit_price": 113.54,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 514
     },
     {
       "symbol": "UNIONBANK",
@@ -648,16 +648,16 @@
       "weighted_entry": 118.47,
       "risk_per_share": 4.49,
       "target_2r": 127.46,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 74.3,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 63.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-13",
       "exit_date": "2024-11-14",
       "exit_price": 108.66,
       "status": "CLOSED",
-      "sessions_held": 524
+      "sessions_held": 526
     },
     {
       "symbol": "UNIONBANK",
@@ -687,25 +687,25 @@
       "weighted_entry": 120.98,
       "risk_per_share": 4.24,
       "target_2r": 129.46,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 70.7,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 60.11,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-27",
       "exit_price": 116.11,
       "status": "CLOSED",
-      "sessions_held": 554
+      "sessions_held": 556
     },
     {
       "symbol": "UNIONBANK",
       "company": "Union Bank of India",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 17.71, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.73, showing improving trend strength. +DI (32.03) is above -DI (18.33), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.83x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 17.71, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.73, showing improving trend strength. +DI (32.04) is above -DI (18.34), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.83x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 17.71,
-      "plus_di14_signal": 32.03,
-      "minus_di14_signal": 18.33,
+      "plus_di14_signal": 32.04,
+      "minus_di14_signal": 18.34,
       "adx_rising": true,
       "relative_volume": 1.83,
       "breakout_5d": true,
@@ -726,25 +726,25 @@
       "weighted_entry": 126.85,
       "risk_per_share": 7.18,
       "target_2r": 141.21,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 62.79,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 52.7,
       "target_2r_touched": true,
       "hard_stop_date": "2024-05-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-31",
       "exit_price": 136.71,
       "status": "CLOSED",
-      "sessions_held": 637
+      "sessions_held": 639
     },
     {
       "symbol": "UNIONBANK",
       "company": "Union Bank of India",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 17.57, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.77, showing improving trend strength. +DI (32.35) is above -DI (18.39), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.61x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 17.57, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.77, showing improving trend strength. +DI (32.39) is above -DI (18.41), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.61x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 17.57,
-      "plus_di14_signal": 32.35,
-      "minus_di14_signal": 18.39,
+      "plus_di14_signal": 32.39,
+      "minus_di14_signal": 18.41,
       "adx_rising": true,
       "relative_volume": 1.61,
       "breakout_5d": true,
@@ -765,16 +765,16 @@
       "weighted_entry": 143.84,
       "risk_per_share": 5.81,
       "target_2r": 155.45,
-      "latest_close": 206.5,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 43.56,
+      "latest_close": 193.7,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 34.66,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-03",
       "exit_price": 137.9,
       "status": "CLOSED",
-      "sessions_held": 654
+      "sessions_held": 656
     }
   ]
 }

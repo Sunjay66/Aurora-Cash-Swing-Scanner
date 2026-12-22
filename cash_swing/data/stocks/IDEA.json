@@ -1,20 +1,8 @@
 {
   "symbol": "IDEA",
   "company": "Vodafone Idea Ltd.",
-  "market_date": "2026-12-18",
+  "market_date": "2026-12-22",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-14",
-      "adx14": 17.72,
-      "plus_di14": 14.19,
-      "minus_di14": 25.64
-    },
-    {
-      "date": "2026-12-15",
-      "adx14": 18.32,
-      "plus_di14": 13.49,
-      "minus_di14": 23.05
-    },
     {
       "date": "2026-12-16",
       "adx14": 19.64,
@@ -32,6 +20,18 @@
       "adx14": 22.51,
       "plus_di14": 11.54,
       "minus_di14": 28.6
+    },
+    {
+      "date": "2026-12-21",
+      "adx14": 24.1,
+      "plus_di14": 10.91,
+      "minus_di14": 28.66
+    },
+    {
+      "date": "2026-12-22",
+      "adx14": 26.11,
+      "plus_di14": 10.07,
+      "minus_di14": 31.99
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 12.97,
       "risk_per_share": 0.55,
       "target_2r": 14.06,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -14.8,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -16.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-13",
       "exit_date": "2026-11-16",
       "exit_price": 12.54,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 28
     },
     {
       "symbol": "IDEA",
@@ -102,16 +102,16 @@
       "weighted_entry": 14.11,
       "risk_per_share": 0.48,
       "target_2r": 15.07,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -21.69,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -23.25,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-18",
       "exit_price": 13.63,
       "status": "CLOSED",
-      "sessions_held": 85
+      "sessions_held": 87
     },
     {
       "symbol": "IDEA",
@@ -141,16 +141,16 @@
       "weighted_entry": 10.84,
       "risk_per_share": 0.42,
       "target_2r": 11.69,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 1.93,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -0.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-09",
       "exit_date": "2026-06-10",
       "exit_price": 14.2,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 168
     },
     {
       "symbol": "IDEA",
@@ -180,16 +180,16 @@
       "weighted_entry": 11.37,
       "risk_per_share": 0.6,
       "target_2r": 12.58,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -2.79,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -4.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 11.25,
       "status": "CLOSED",
-      "sessions_held": 214
+      "sessions_held": 216
     },
     {
       "symbol": "IDEA",
@@ -219,16 +219,16 @@
       "weighted_entry": 7.63,
       "risk_per_share": 0.49,
       "target_2r": 8.61,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 44.78,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 41.89,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 8.06,
       "status": "CLOSED",
-      "sessions_held": 316
+      "sessions_held": 318
     },
     {
       "symbol": "IDEA",
@@ -258,16 +258,16 @@
       "weighted_entry": 7.3,
       "risk_per_share": 0.34,
       "target_2r": 7.98,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 51.32,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 48.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-09",
       "exit_date": "2025-07-10",
       "exit_price": 7.32,
       "status": "CLOSED",
-      "sessions_held": 366
+      "sessions_held": 368
     },
     {
       "symbol": "IDEA",
@@ -297,16 +297,16 @@
       "weighted_entry": 7.51,
       "risk_per_share": 0.59,
       "target_2r": 8.68,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 47.14,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 44.21,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 7.49,
       "status": "CLOSED",
-      "sessions_held": 413
+      "sessions_held": 415
     },
     {
       "symbol": "IDEA",
@@ -336,16 +336,16 @@
       "weighted_entry": 7.53,
       "risk_per_share": 0.54,
       "target_2r": 8.62,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 46.75,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 43.83,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 7.17,
       "status": "CLOSED",
-      "sessions_held": 422
+      "sessions_held": 424
     },
     {
       "symbol": "IDEA",
@@ -375,16 +375,16 @@
       "weighted_entry": 9.12,
       "risk_per_share": 0.34,
       "target_2r": 9.8,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.17,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 18.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 7.86,
       "status": "CLOSED",
-      "sessions_held": 485
+      "sessions_held": 487
     },
     {
       "symbol": "IDEA",
@@ -414,16 +414,16 @@
       "weighted_entry": 9.17,
       "risk_per_share": 0.57,
       "target_2r": 10.31,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 20.47,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 18.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-11",
       "exit_date": "2024-12-12",
       "exit_price": 8.02,
       "status": "CLOSED",
-      "sessions_held": 506
+      "sessions_held": 508
     },
     {
       "symbol": "IDEA",
@@ -453,25 +453,25 @@
       "weighted_entry": 10.79,
       "risk_per_share": 0.56,
       "target_2r": 11.91,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 2.45,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 0.41,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-30",
       "exit_price": 15.88,
       "status": "CLOSED",
-      "sessions_held": 571
+      "sessions_held": 573
     },
     {
       "symbol": "IDEA",
       "company": "Vodafone Idea Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.71, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.94, showing weakening trend strength. +DI (19.15) is below -DI (20.97); bullish directional confirmation is absent. Relative volume is 1.08x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 16.71,
-      "plus_di14_signal": 19.15,
-      "minus_di14_signal": 20.97,
+      "assessment_reason": "ADX(14) is 16.72, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.94, showing weakening trend strength. +DI (19.16) is below -DI (20.98); bullish directional confirmation is absent. Relative volume is 1.08x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 16.72,
+      "plus_di14_signal": 19.16,
+      "minus_di14_signal": 20.98,
       "adx_rising": false,
       "relative_volume": 1.08,
       "breakout_5d": false,
@@ -492,25 +492,25 @@
       "weighted_entry": 14.24,
       "risk_per_share": 0.61,
       "target_2r": 15.46,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -22.41,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -23.95,
       "target_2r_touched": true,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 13.04,
       "status": "CLOSED",
-      "sessions_held": 640
+      "sessions_held": 642
     },
     {
       "symbol": "IDEA",
       "company": "Vodafone Idea Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 15.14, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.29, showing weakening trend strength. +DI (19.66) has crossed below -DI (24.71), indicating a bearish directional shift. Relative volume is 2.03x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 15.14,
-      "plus_di14_signal": 19.66,
-      "minus_di14_signal": 24.71,
+      "assessment_reason": "ADX(14) is 15.16, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.29, showing weakening trend strength. +DI (19.67) has crossed below -DI (24.72), indicating a bearish directional shift. Relative volume is 2.03x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 15.16,
+      "plus_di14_signal": 19.67,
+      "minus_di14_signal": 24.72,
       "adx_rising": false,
       "relative_volume": 2.03,
       "breakout_5d": false,
@@ -531,25 +531,25 @@
       "weighted_entry": 14.25,
       "risk_per_share": 1.24,
       "target_2r": 16.73,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -22.46,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -24.0,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-29",
       "exit_date": "2024-04-30",
       "exit_price": 13.5,
       "status": "CLOSED",
-      "sessions_held": 656
+      "sessions_held": 658
     },
     {
       "symbol": "IDEA",
       "company": "Vodafone Idea Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 21.59; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.71, showing improving trend strength. +DI (24.93) is above -DI (13.17), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.61x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 21.59,
-      "plus_di14_signal": 24.93,
-      "minus_di14_signal": 13.17,
+      "assessment_reason": "ADX(14) is 21.37; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.71, showing improving trend strength. +DI (25.37) is above -DI (13.49), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.61x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 21.37,
+      "plus_di14_signal": 25.37,
+      "minus_di14_signal": 13.49,
       "adx_rising": true,
       "relative_volume": 1.61,
       "breakout_5d": false,
@@ -570,16 +570,16 @@
       "weighted_entry": 14.75,
       "risk_per_share": 1.02,
       "target_2r": 16.79,
-      "latest_close": 11.05,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -25.08,
+      "latest_close": 10.83,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -26.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-21",
       "exit_date": "2024-02-22",
       "exit_price": 15.5,
       "status": "CLOSED",
-      "sessions_held": 702
+      "sessions_held": 704
     }
   ]
 }

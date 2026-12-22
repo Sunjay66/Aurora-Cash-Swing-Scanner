@@ -1,20 +1,8 @@
 {
   "symbol": "ADANIGREEN",
   "company": "Adani Green Energy Ltd.",
-  "market_date": "2026-12-18",
+  "market_date": "2026-12-22",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-14",
-      "adx14": 34.32,
-      "plus_di14": 9.38,
-      "minus_di14": 32.53
-    },
-    {
-      "date": "2026-12-15",
-      "adx14": 35.81,
-      "plus_di14": 9.03,
-      "minus_di14": 31.34
-    },
     {
       "date": "2026-12-16",
       "adx14": 37.36,
@@ -32,6 +20,18 @@
       "adx14": 39.52,
       "plus_di14": 11.08,
       "minus_di14": 30.14
+    },
+    {
+      "date": "2026-12-21",
+      "adx14": 40.39,
+      "plus_di14": 10.31,
+      "minus_di14": 32.44
+    },
+    {
+      "date": "2026-12-22",
+      "adx14": 41.73,
+      "plus_di14": 9.44,
+      "minus_di14": 36.68
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1397.64,
       "risk_per_share": 53.38,
       "target_2r": 1504.39,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -19.66,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -24.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 1414.8,
       "status": "CLOSED",
-      "sessions_held": 32
+      "sessions_held": 34
     },
     {
       "symbol": "ADANIGREEN",
@@ -102,16 +102,16 @@
       "weighted_entry": 1388.92,
       "risk_per_share": 59.23,
       "target_2r": 1507.38,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -19.15,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -24.12,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-21",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-21",
       "exit_price": 1252.37,
       "status": "CLOSED",
-      "sessions_held": 43
+      "sessions_held": 45
     },
     {
       "symbol": "ADANIGREEN",
@@ -141,16 +141,16 @@
       "weighted_entry": 1397.57,
       "risk_per_share": 50.52,
       "target_2r": 1498.6,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -19.65,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -24.59,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 1292.18,
       "status": "CLOSED",
-      "sessions_held": 49
+      "sessions_held": 51
     },
     {
       "symbol": "ADANIGREEN",
@@ -180,16 +180,16 @@
       "weighted_entry": 1088.47,
       "risk_per_share": 56.86,
       "target_2r": 1202.19,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 3.16,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -3.18,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 1302.1,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 175
     },
     {
       "symbol": "ADANIGREEN",
@@ -219,16 +219,16 @@
       "weighted_entry": 1076.68,
       "risk_per_share": 60.42,
       "target_2r": 1197.52,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 4.29,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -2.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-13",
       "exit_date": "2026-02-16",
       "exit_price": 949.5,
       "status": "CLOSED",
-      "sessions_held": 212
+      "sessions_held": 214
     },
     {
       "symbol": "ADANIGREEN",
@@ -258,16 +258,16 @@
       "weighted_entry": 1087.07,
       "risk_per_share": 21.21,
       "target_2r": 1129.49,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 3.3,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -3.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-06",
       "exit_date": "2026-01-07",
       "exit_price": 1019.0,
       "status": "CLOSED",
-      "sessions_held": 235
+      "sessions_held": 237
     },
     {
       "symbol": "ADANIGREEN",
@@ -297,16 +297,16 @@
       "weighted_entry": 1108.38,
       "risk_per_share": 36.76,
       "target_2r": 1181.89,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 1.31,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -4.91,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-06",
       "exit_price": 1075.84,
       "status": "CLOSED",
-      "sessions_held": 281
+      "sessions_held": 283
     },
     {
       "symbol": "ADANIGREEN",
@@ -336,16 +336,16 @@
       "weighted_entry": 1112.6,
       "risk_per_share": 26.65,
       "target_2r": 1165.89,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 0.93,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -5.28,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-26",
       "exit_date": "2025-09-29",
       "exit_price": 1053.9,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 315
     },
     {
       "symbol": "ADANIGREEN",
@@ -375,16 +375,16 @@
       "weighted_entry": 1127.45,
       "risk_per_share": 38.29,
       "target_2r": 1204.03,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -0.4,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -6.52,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-04",
       "exit_price": 991.71,
       "status": "CLOSED",
-      "sessions_held": 364
+      "sessions_held": 366
     },
     {
       "symbol": "ADANIGREEN",
@@ -414,16 +414,16 @@
       "weighted_entry": 1003.65,
       "risk_per_share": 58.44,
       "target_2r": 1120.53,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 11.88,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 5.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-03",
       "exit_date": "2025-06-04",
       "exit_price": 997.5,
       "status": "CLOSED",
-      "sessions_held": 398
+      "sessions_held": 400
     },
     {
       "symbol": "ADANIGREEN",
@@ -453,16 +453,16 @@
       "weighted_entry": 996.24,
       "risk_per_share": 53.16,
       "target_2r": 1102.56,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 12.71,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 5.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 915.35,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 418
     },
     {
       "symbol": "ADANIGREEN",
@@ -492,16 +492,16 @@
       "weighted_entry": 992.2,
       "risk_per_share": 51.4,
       "target_2r": 1095.0,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 13.17,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 6.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 926.9,
       "status": "CLOSED",
-      "sessions_held": 432
+      "sessions_held": 434
     },
     {
       "symbol": "ADANIGREEN",
@@ -531,16 +531,16 @@
       "weighted_entry": 1226.0,
       "risk_per_share": 87.63,
       "target_2r": 1401.26,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -8.41,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -14.04,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-27",
       "exit_date": "2024-09-30",
       "exit_price": 1985.0,
       "status": "CLOSED",
-      "sessions_held": 558
+      "sessions_held": 560
     },
     {
       "symbol": "ADANIGREEN",
@@ -570,25 +570,25 @@
       "weighted_entry": 1818.67,
       "risk_per_share": 76.6,
       "target_2r": 1971.87,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -38.26,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -42.05,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-05",
       "exit_price": 1768.4,
       "status": "CLOSED",
-      "sessions_held": 593
+      "sessions_held": 595
     },
     {
       "symbol": "ADANIGREEN",
       "company": "Adani Green Energy Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 18.02, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.68, showing improving trend strength. +DI (25.98) is above -DI (15.00), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.81x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "assessment_reason": "ADX(14) is 18.02, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.67, showing improving trend strength. +DI (26.01) is above -DI (15.02), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.81x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 18.02,
-      "plus_di14_signal": 25.98,
-      "minus_di14_signal": 15.0,
+      "plus_di14_signal": 26.01,
+      "minus_di14_signal": 15.02,
       "adx_rising": false,
       "relative_volume": 0.81,
       "breakout_5d": false,
@@ -609,25 +609,25 @@
       "weighted_entry": 1893.85,
       "risk_per_share": 88.11,
       "target_2r": 2070.07,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -40.71,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -44.35,
       "target_2r_touched": true,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1790.89,
       "status": "CLOSED",
-      "sessions_held": 640
+      "sessions_held": 642
     },
     {
       "symbol": "ADANIGREEN",
       "company": "Adani Green Energy Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 24.70; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.56, showing weakening trend strength. +DI (18.87) is below -DI (20.59); bullish directional confirmation is absent. Relative volume is only 0.92x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 24.7,
-      "plus_di14_signal": 18.87,
-      "minus_di14_signal": 20.59,
+      "assessment_reason": "ADX(14) is 24.72; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.56, showing weakening trend strength. +DI (19.04) is below -DI (20.78); bullish directional confirmation is absent. Relative volume is only 0.92x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 24.72,
+      "plus_di14_signal": 19.04,
+      "minus_di14_signal": 20.78,
       "adx_rising": false,
       "relative_volume": 0.92,
       "breakout_5d": false,
@@ -648,16 +648,16 @@
       "weighted_entry": 1896.83,
       "risk_per_share": 97.82,
       "target_2r": 2092.47,
-      "latest_close": 1122.9,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -40.8,
+      "latest_close": 1053.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -44.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 1801.0,
       "status": "CLOSED",
-      "sessions_held": 669
+      "sessions_held": 671
     }
   ]
 }

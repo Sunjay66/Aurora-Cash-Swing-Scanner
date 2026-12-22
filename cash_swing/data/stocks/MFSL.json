@@ -1,20 +1,8 @@
 {
   "symbol": "MFSL",
   "company": "Max Financial Services Ltd.",
-  "market_date": "2026-12-18",
+  "market_date": "2026-12-22",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-14",
-      "adx14": 28.32,
-      "plus_di14": 26.02,
-      "minus_di14": 15.34
-    },
-    {
-      "date": "2026-12-15",
-      "adx14": 28.62,
-      "plus_di14": 28.2,
-      "minus_di14": 14.37
-    },
     {
       "date": "2026-12-16",
       "adx14": 29.07,
@@ -32,6 +20,18 @@
       "adx14": 29.93,
       "plus_di14": 24.53,
       "minus_di14": 11.66
+    },
+    {
+      "date": "2026-12-21",
+      "adx14": 29.44,
+      "plus_di14": 22.49,
+      "minus_di14": 14.03
+    },
+    {
+      "date": "2026-12-22",
+      "adx14": 28.8,
+      "plus_di14": 20.82,
+      "minus_di14": 13.77
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1395.74,
       "risk_per_share": 59.32,
       "target_2r": 1514.39,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 1.4,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 0.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 1407.0,
       "status": "CLOSED",
-      "sessions_held": 25
+      "sessions_held": 27
     },
     {
       "symbol": "MFSL",
@@ -102,16 +102,16 @@
       "weighted_entry": 1443.03,
       "risk_per_share": 56.18,
       "target_2r": 1555.39,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -1.92,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -3.13,
       "target_2r_touched": true,
       "hard_stop_date": "2026-09-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-24",
       "exit_price": 1406.7,
       "status": "CLOSED",
-      "sessions_held": 59
+      "sessions_held": 61
     },
     {
       "symbol": "MFSL",
@@ -141,16 +141,16 @@
       "weighted_entry": 1445.38,
       "risk_per_share": 49.5,
       "target_2r": 1544.38,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -2.08,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -3.28,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-27",
       "exit_date": "2026-08-28",
       "exit_price": 1571.9,
       "status": "CLOSED",
-      "sessions_held": 83
+      "sessions_held": 85
     },
     {
       "symbol": "MFSL",
@@ -180,16 +180,16 @@
       "weighted_entry": 1660.72,
       "risk_per_share": 59.96,
       "target_2r": 1780.63,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -14.78,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -15.83,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-25",
       "exit_price": 1630.94,
       "status": "CLOSED",
-      "sessions_held": 125
+      "sessions_held": 127
     },
     {
       "symbol": "MFSL",
@@ -219,16 +219,16 @@
       "weighted_entry": 1715.75,
       "risk_per_share": 62.62,
       "target_2r": 1840.98,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -17.51,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -18.53,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-01",
       "exit_price": 1637.38,
       "status": "CLOSED",
-      "sessions_held": 143
+      "sessions_held": 145
     },
     {
       "symbol": "MFSL",
@@ -258,16 +258,16 @@
       "weighted_entry": 1720.45,
       "risk_per_share": 50.49,
       "target_2r": 1821.43,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -17.74,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -18.75,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-12",
       "exit_price": 1668.31,
       "status": "CLOSED",
-      "sessions_held": 154
+      "sessions_held": 156
     },
     {
       "symbol": "MFSL",
@@ -297,16 +297,16 @@
       "weighted_entry": 1718.23,
       "risk_per_share": 75.88,
       "target_2r": 1869.99,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -17.63,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -18.64,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-22",
       "exit_price": 1634.02,
       "status": "CLOSED",
-      "sessions_held": 168
+      "sessions_held": 170
     },
     {
       "symbol": "MFSL",
@@ -336,16 +336,16 @@
       "weighted_entry": 1711.23,
       "risk_per_share": 51.22,
       "target_2r": 1813.67,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -17.29,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -18.31,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 1765.5,
       "status": "CLOSED",
-      "sessions_held": 214
+      "sessions_held": 216
     },
     {
       "symbol": "MFSL",
@@ -375,16 +375,16 @@
       "weighted_entry": 1719.47,
       "risk_per_share": 49.63,
       "target_2r": 1818.74,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -17.69,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -18.7,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 1693.07,
       "status": "CLOSED",
-      "sessions_held": 234
+      "sessions_held": 236
     },
     {
       "symbol": "MFSL",
@@ -414,16 +414,16 @@
       "weighted_entry": 1612.78,
       "risk_per_share": 41.87,
       "target_2r": 1696.51,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -12.24,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -13.32,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-21",
       "exit_date": "2025-11-24",
       "exit_price": 1669.8,
       "status": "CLOSED",
-      "sessions_held": 276
+      "sessions_held": 278
     },
     {
       "symbol": "MFSL",
@@ -453,16 +453,16 @@
       "weighted_entry": 1617.84,
       "risk_per_share": 41.55,
       "target_2r": 1700.95,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -12.52,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -13.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-07",
       "exit_date": "2025-10-08",
       "exit_price": 1591.9,
       "status": "CLOSED",
-      "sessions_held": 298
+      "sessions_held": 300
     },
     {
       "symbol": "MFSL",
@@ -492,16 +492,16 @@
       "weighted_entry": 1611.99,
       "risk_per_share": 44.06,
       "target_2r": 1700.12,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": -12.2,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": -13.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 1612.8,
       "status": "CLOSED",
-      "sessions_held": 333
+      "sessions_held": 335
     },
     {
       "symbol": "MFSL",
@@ -531,16 +531,16 @@
       "weighted_entry": 1133.52,
       "risk_per_share": 44.94,
       "target_2r": 1223.4,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 24.86,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 23.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 1129.4,
       "status": "CLOSED",
-      "sessions_held": 432
+      "sessions_held": 434
     },
     {
       "symbol": "MFSL",
@@ -570,16 +570,16 @@
       "weighted_entry": 1136.9,
       "risk_per_share": 55.94,
       "target_2r": 1248.77,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 24.49,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 22.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-10",
       "exit_date": "2025-02-11",
       "exit_price": 1082.15,
       "status": "CLOSED",
-      "sessions_held": 463
+      "sessions_held": 465
     },
     {
       "symbol": "MFSL",
@@ -609,16 +609,16 @@
       "weighted_entry": 1165.1,
       "risk_per_share": 42.7,
       "target_2r": 1250.5,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 21.47,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 19.98,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-19",
       "exit_price": 1191.5,
       "status": "CLOSED",
-      "sessions_held": 517
+      "sessions_held": 519
     },
     {
       "symbol": "MFSL",
@@ -648,16 +648,16 @@
       "weighted_entry": 1128.78,
       "risk_per_share": 46.67,
       "target_2r": 1222.11,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 25.38,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 23.84,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-29",
       "exit_price": 1038.78,
       "status": "CLOSED",
-      "sessions_held": 573
+      "sessions_held": 575
     },
     {
       "symbol": "MFSL",
@@ -687,25 +687,25 @@
       "weighted_entry": 1002.11,
       "risk_per_share": 41.7,
       "target_2r": 1085.5,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 41.23,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 39.5,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-25",
       "exit_date": "2024-06-26",
       "exit_price": 979.65,
       "status": "CLOSED",
-      "sessions_held": 622
+      "sessions_held": 624
     },
     {
       "symbol": "MFSL",
       "company": "Max Financial Services Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 14.88, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.19, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 4.17x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 14.88,
-      "plus_di14_signal": 23.68,
-      "minus_di14_signal": 18.44,
+      "assessment_reason": "ADX(14) is 15.01, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.20, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 4.17x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 15.01,
+      "plus_di14_signal": 23.7,
+      "minus_di14_signal": 18.47,
       "adx_rising": true,
       "relative_volume": 4.17,
       "breakout_5d": true,
@@ -726,25 +726,25 @@
       "weighted_entry": 999.21,
       "risk_per_share": 41.51,
       "target_2r": 1082.24,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 41.64,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 39.9,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 1015.0,
       "status": "CLOSED",
-      "sessions_held": 675
+      "sessions_held": 677
     },
     {
       "symbol": "MFSL",
       "company": "Max Financial Services Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 35.23, above 25, indicating an established trend. ADX is falling versus the previous session by 0.31, showing weakening trend strength. +DI (26.71) is above -DI (14.01), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 2.50x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 35.23,
-      "plus_di14_signal": 26.71,
-      "minus_di14_signal": 14.01,
+      "assessment_reason": "ADX(14) is 36.51, above 25, indicating an established trend. ADX is falling versus the previous session by 0.42, showing weakening trend strength. +DI (27.01) is above -DI (14.20), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 2.50x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 36.51,
+      "plus_di14_signal": 27.01,
+      "minus_di14_signal": 14.2,
       "adx_rising": false,
       "relative_volume": 2.5,
       "breakout_5d": true,
@@ -765,16 +765,16 @@
       "weighted_entry": 977.97,
       "risk_per_share": 45.04,
       "target_2r": 1068.06,
-      "latest_close": 1415.3,
-      "latest_date": "2026-12-18",
-      "unrealised_return_pct": 44.72,
+      "latest_close": 1397.9,
+      "latest_date": "2026-12-22",
+      "unrealised_return_pct": 42.94,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-14",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-14",
       "exit_price": 947.01,
       "status": "CLOSED",
-      "sessions_held": 706
+      "sessions_held": 708
     }
   ]
 }
