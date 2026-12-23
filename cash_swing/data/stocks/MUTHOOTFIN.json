@@ -1,14 +1,8 @@
 {
   "symbol": "MUTHOOTFIN",
   "company": "Muthoot Finance Ltd.",
-  "market_date": "2026-12-22",
+  "market_date": "2026-12-23",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-16",
-      "adx14": 21.5,
-      "plus_di14": 22.47,
-      "minus_di14": 29.34
-    },
     {
       "date": "2026-12-17",
       "adx14": 21.21,
@@ -32,6 +26,12 @@
       "adx14": 21.49,
       "plus_di14": 18.54,
       "minus_di14": 31.41
+    },
+    {
+      "date": "2026-12-23",
+      "adx14": 21.68,
+      "plus_di14": 18.33,
+      "minus_di14": 30.01
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2789.8,
       "risk_per_share": 126.15,
       "target_2r": 3042.1,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -13.07,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -12.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 2771.0,
       "status": "CLOSED",
-      "sessions_held": 31
+      "sessions_held": 32
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -102,16 +102,16 @@
       "weighted_entry": 3209.0,
       "risk_per_share": 94.96,
       "target_2r": 3398.93,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -24.42,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -23.66,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-27",
       "exit_price": 3114.04,
       "status": "CLOSED",
-      "sessions_held": 81
+      "sessions_held": 82
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -141,16 +141,16 @@
       "weighted_entry": 3558.24,
       "risk_per_share": 176.53,
       "target_2r": 3911.31,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -31.84,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -31.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 3501.4,
       "status": "CLOSED",
-      "sessions_held": 174
+      "sessions_held": 175
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -180,16 +180,16 @@
       "weighted_entry": 3648.56,
       "risk_per_share": 229.27,
       "target_2r": 4107.09,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -33.53,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -32.86,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-13",
       "exit_price": 3608.28,
       "status": "CLOSED",
-      "sessions_held": 210
+      "sessions_held": 211
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -219,16 +219,16 @@
       "weighted_entry": 3333.91,
       "risk_per_share": 100.42,
       "target_2r": 3534.75,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -27.25,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -26.52,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-20",
       "exit_price": 2651.31,
       "status": "CLOSED",
-      "sessions_held": 332
+      "sessions_held": 333
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -258,16 +258,16 @@
       "weighted_entry": 2267.13,
       "risk_per_share": 79.4,
       "target_2r": 2425.93,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 6.98,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 8.05,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-24",
       "exit_date": "2025-06-25",
       "exit_price": 2558.37,
       "status": "CLOSED",
-      "sessions_held": 385
+      "sessions_held": 386
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -297,16 +297,16 @@
       "weighted_entry": 2285.12,
       "risk_per_share": 90.16,
       "target_2r": 2465.44,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 6.13,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 7.2,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-08",
       "exit_price": 2196.6,
       "status": "CLOSED",
-      "sessions_held": 404
+      "sessions_held": 405
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -336,16 +336,16 @@
       "weighted_entry": 2275.83,
       "risk_per_share": 73.41,
       "target_2r": 2422.66,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 6.57,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 7.64,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-26",
       "exit_date": "2025-03-27",
       "exit_price": 2266.37,
       "status": "CLOSED",
-      "sessions_held": 436
+      "sessions_held": 437
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -375,16 +375,16 @@
       "weighted_entry": 1895.3,
       "risk_per_share": 72.74,
       "target_2r": 2040.79,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 27.96,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 29.25,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 2033.8,
       "status": "CLOSED",
-      "sessions_held": 513
+      "sessions_held": 514
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -414,25 +414,25 @@
       "weighted_entry": 1872.87,
       "risk_per_share": 62.56,
       "target_2r": 1997.99,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 29.5,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 30.8,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-05",
       "exit_date": "2024-08-06",
       "exit_price": 1793.65,
       "status": "CLOSED",
-      "sessions_held": 593
+      "sessions_held": 594
     },
     {
       "symbol": "MUTHOOTFIN",
       "company": "Muthoot Finance Ltd.",
       "entry_assessment": "FAVOURABLE",
-      "assessment_reason": "ADX(14) is 26.45, above 25, indicating an established trend. ADX is rising versus the previous session by 1.38, showing improving trend strength. +DI (35.03) is above -DI (13.49), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.71x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 26.45,
-      "plus_di14_signal": 35.03,
-      "minus_di14_signal": 13.49,
+      "assessment_reason": "ADX(14) is 26.24, above 25, indicating an established trend. ADX is rising versus the previous session by 1.40, showing improving trend strength. +DI (34.90) is above -DI (13.42), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.71x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 26.24,
+      "plus_di14_signal": 34.9,
+      "minus_di14_signal": 13.42,
       "adx_rising": true,
       "relative_volume": 1.71,
       "breakout_5d": true,
@@ -453,25 +453,25 @@
       "weighted_entry": 1435.56,
       "risk_per_share": 63.53,
       "target_2r": 1562.63,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 68.94,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 70.64,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-23",
       "exit_date": "2024-04-24",
       "exit_price": 1569.07,
       "status": "CLOSED",
-      "sessions_held": 679
+      "sessions_held": 680
     },
     {
       "symbol": "MUTHOOTFIN",
       "company": "Muthoot Finance Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 24.39; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 1.92, showing improving trend strength. +DI (33.53) is above -DI (11.39), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.09x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 24.39,
-      "plus_di14_signal": 33.53,
-      "minus_di14_signal": 11.39,
+      "assessment_reason": "ADX(14) is 23.96; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 1.96, showing improving trend strength. +DI (33.31) is above -DI (11.29), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.09x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 23.96,
+      "plus_di14_signal": 33.31,
+      "minus_di14_signal": 11.29,
       "adx_rising": true,
       "relative_volume": 1.09,
       "breakout_5d": false,
@@ -492,16 +492,16 @@
       "weighted_entry": 1428.17,
       "risk_per_share": 58.97,
       "target_2r": 1546.11,
-      "latest_close": 2425.3,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 69.82,
+      "latest_close": 2449.7,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 71.53,
       "target_2r_touched": false,
       "hard_stop_date": "2024-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-03-13",
       "exit_price": 1297.58,
       "status": "CLOSED",
-      "sessions_held": 687
+      "sessions_held": 688
     }
   ]
 }

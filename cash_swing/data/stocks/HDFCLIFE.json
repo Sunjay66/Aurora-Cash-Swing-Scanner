@@ -1,14 +1,8 @@
 {
   "symbol": "HDFCLIFE",
   "company": "HDFC Life Insurance Company Ltd.",
-  "market_date": "2026-12-22",
+  "market_date": "2026-12-23",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-16",
-      "adx14": 25.96,
-      "plus_di14": 27.73,
-      "minus_di14": 13.1
-    },
     {
       "date": "2026-12-17",
       "adx14": 26.08,
@@ -32,6 +26,12 @@
       "adx14": 23.17,
       "plus_di14": 21.67,
       "minus_di14": 20.74
+    },
+    {
+      "date": "2026-12-23",
+      "adx14": 21.67,
+      "plus_di14": 20.61,
+      "minus_di14": 19.73
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 592.66,
       "risk_per_share": 17.52,
       "target_2r": 627.7,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -0.87,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -0.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 575.5,
       "status": "CLOSED",
-      "sessions_held": 30
+      "sessions_held": 31
     },
     {
       "symbol": "HDFCLIFE",
@@ -102,16 +102,16 @@
       "weighted_entry": 587.73,
       "risk_per_share": 19.72,
       "target_2r": 627.18,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -0.04,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -0.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-14",
       "exit_date": "2026-10-15",
       "exit_price": 544.05,
       "status": "CLOSED",
-      "sessions_held": 50
+      "sessions_held": 51
     },
     {
       "symbol": "HDFCLIFE",
@@ -141,16 +141,16 @@
       "weighted_entry": 591.09,
       "risk_per_share": 19.25,
       "target_2r": 629.58,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -0.61,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -0.64,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-24",
       "exit_price": 531.0,
       "status": "CLOSED",
-      "sessions_held": 62
+      "sessions_held": 63
     },
     {
       "symbol": "HDFCLIFE",
@@ -180,16 +180,16 @@
       "weighted_entry": 588.41,
       "risk_per_share": 11.24,
       "target_2r": 610.89,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -0.15,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -0.19,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-31",
       "exit_price": 539.56,
       "status": "CLOSED",
-      "sessions_held": 78
+      "sessions_held": 79
     },
     {
       "symbol": "HDFCLIFE",
@@ -219,16 +219,16 @@
       "weighted_entry": 600.52,
       "risk_per_share": 15.86,
       "target_2r": 632.24,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -2.17,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -2.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-25",
       "exit_date": "2026-06-29",
       "exit_price": 584.45,
       "status": "CLOSED",
-      "sessions_held": 124
+      "sessions_held": 125
     },
     {
       "symbol": "HDFCLIFE",
@@ -258,16 +258,16 @@
       "weighted_entry": 605.63,
       "risk_per_share": 18.11,
       "target_2r": 641.85,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -2.99,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -3.03,
       "target_2r_touched": false,
       "hard_stop_date": "2026-05-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-05-12",
       "exit_price": 598.69,
       "status": "CLOSED",
-      "sessions_held": 155
+      "sessions_held": 156
     },
     {
       "symbol": "HDFCLIFE",
@@ -297,16 +297,16 @@
       "weighted_entry": 630.72,
       "risk_per_share": 16.97,
       "target_2r": 664.66,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -6.85,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -6.88,
       "target_2r_touched": true,
       "hard_stop_date": "2026-02-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-27",
       "exit_price": 720.5,
       "status": "CLOSED",
-      "sessions_held": 203
+      "sessions_held": 204
     },
     {
       "symbol": "HDFCLIFE",
@@ -336,16 +336,16 @@
       "weighted_entry": 636.4,
       "risk_per_share": 15.0,
       "target_2r": 666.39,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -7.68,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -7.72,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 755.26,
       "status": "CLOSED",
-      "sessions_held": 235
+      "sessions_held": 236
     },
     {
       "symbol": "HDFCLIFE",
@@ -375,16 +375,16 @@
       "weighted_entry": 763.42,
       "risk_per_share": 18.18,
       "target_2r": 799.78,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -23.04,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -23.07,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-18",
       "exit_price": 761.94,
       "status": "CLOSED",
-      "sessions_held": 274
+      "sessions_held": 275
     },
     {
       "symbol": "HDFCLIFE",
@@ -414,16 +414,16 @@
       "weighted_entry": 764.3,
       "risk_per_share": 21.54,
       "target_2r": 807.39,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -23.13,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -23.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 768.51,
       "status": "CLOSED",
-      "sessions_held": 310
+      "sessions_held": 311
     },
     {
       "symbol": "HDFCLIFE",
@@ -453,16 +453,16 @@
       "weighted_entry": 761.94,
       "risk_per_share": 21.73,
       "target_2r": 805.41,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -22.89,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -22.92,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-17",
       "exit_date": "2025-09-18",
       "exit_price": 763.48,
       "status": "CLOSED",
-      "sessions_held": 313
+      "sessions_held": 314
     },
     {
       "symbol": "HDFCLIFE",
@@ -492,16 +492,16 @@
       "weighted_entry": 762.41,
       "risk_per_share": 17.37,
       "target_2r": 797.14,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -22.94,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -22.97,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-26",
       "exit_date": "2025-08-28",
       "exit_price": 772.75,
       "status": "CLOSED",
-      "sessions_held": 334
+      "sessions_held": 335
     },
     {
       "symbol": "HDFCLIFE",
@@ -531,16 +531,16 @@
       "weighted_entry": 662.98,
       "risk_per_share": 16.38,
       "target_2r": 695.73,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -11.38,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -11.41,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-13",
       "exit_price": 616.56,
       "status": "CLOSED",
-      "sessions_held": 439
+      "sessions_held": 440
     },
     {
       "symbol": "HDFCLIFE",
@@ -570,16 +570,16 @@
       "weighted_entry": 663.25,
       "risk_per_share": 23.42,
       "target_2r": 710.09,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -11.42,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -11.45,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-01",
       "exit_price": 610.56,
       "status": "CLOSED",
-      "sessions_held": 467
+      "sessions_held": 468
     },
     {
       "symbol": "HDFCLIFE",
@@ -609,16 +609,16 @@
       "weighted_entry": 660.8,
       "risk_per_share": 21.64,
       "target_2r": 704.09,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -11.09,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -11.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-22",
       "exit_date": "2025-01-23",
       "exit_price": 614.11,
       "status": "CLOSED",
-      "sessions_held": 474
+      "sessions_held": 475
     },
     {
       "symbol": "HDFCLIFE",
@@ -648,16 +648,16 @@
       "weighted_entry": 688.84,
       "risk_per_share": 24.92,
       "target_2r": 738.68,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -14.71,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -14.74,
       "target_2r_touched": true,
       "hard_stop_date": "2024-10-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-31",
       "exit_price": 714.64,
       "status": "CLOSED",
-      "sessions_held": 531
+      "sessions_held": 532
     },
     {
       "symbol": "HDFCLIFE",
@@ -687,16 +687,16 @@
       "weighted_entry": 685.36,
       "risk_per_share": 19.03,
       "target_2r": 723.41,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -14.28,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -14.31,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-15",
       "exit_date": "2024-10-16",
       "exit_price": 718.89,
       "status": "CLOSED",
-      "sessions_held": 543
+      "sessions_held": 544
     },
     {
       "symbol": "HDFCLIFE",
@@ -726,23 +726,23 @@
       "weighted_entry": 685.57,
       "risk_per_share": 19.28,
       "target_2r": 724.13,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -14.3,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -14.33,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-30",
       "exit_date": "2024-10-01",
       "exit_price": 711.49,
       "status": "CLOSED",
-      "sessions_held": 553
+      "sessions_held": 554
     },
     {
       "symbol": "HDFCLIFE",
       "company": "HDFC Life Insurance Company Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 19.02, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.14, showing weakening trend strength. +DI (22.42) is below -DI (24.36); bullish directional confirmation is absent. Relative volume is only 0.81x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 19.02,
+      "assessment_reason": "ADX(14) is 19.03, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.15, showing weakening trend strength. +DI (22.42) is below -DI (24.36); bullish directional confirmation is absent. Relative volume is only 0.81x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 19.03,
       "plus_di14_signal": 22.42,
       "minus_di14_signal": 24.36,
       "adx_rising": false,
@@ -765,25 +765,25 @@
       "weighted_entry": 579.47,
       "risk_per_share": 18.65,
       "target_2r": 616.78,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 1.38,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 1.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-21",
       "exit_date": "2024-06-24",
       "exit_price": 576.35,
       "status": "CLOSED",
-      "sessions_held": 626
+      "sessions_held": 627
     },
     {
       "symbol": "HDFCLIFE",
       "company": "HDFC Life Insurance Company Ltd.",
-      "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 19.65, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.55, showing improving trend strength. +DI (29.52) is above -DI (17.02), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.65x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 19.65,
+      "entry_assessment": "WAIT FOR CONFIRMATION",
+      "assessment_reason": "ADX(14) is 21.43; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.43, showing improving trend strength. +DI (29.52) is above -DI (16.98), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 1.65x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 21.43,
       "plus_di14_signal": 29.52,
-      "minus_di14_signal": 17.02,
+      "minus_di14_signal": 16.98,
       "adx_rising": false,
       "relative_volume": 1.65,
       "breakout_5d": true,
@@ -804,16 +804,16 @@
       "weighted_entry": 622.24,
       "risk_per_share": 17.1,
       "target_2r": 656.44,
-      "latest_close": 587.5,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -5.58,
+      "latest_close": 587.3,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -5.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-21",
       "exit_date": "2024-03-22",
       "exit_price": 617.87,
       "status": "CLOSED",
-      "sessions_held": 691
+      "sessions_held": 692
     }
   ]
 }

@@ -1,14 +1,8 @@
 {
   "symbol": "ENRIN",
   "company": "Siemens Energy India Ltd.",
-  "market_date": "2026-12-22",
+  "market_date": "2026-12-23",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-16",
-      "adx14": 29.76,
-      "plus_di14": 34.49,
-      "minus_di14": 11.82
-    },
     {
       "date": "2026-12-17",
       "adx14": 30.91,
@@ -32,6 +26,12 @@
       "adx14": 32.4,
       "plus_di14": 27.88,
       "minus_di14": 17.39
+    },
+    {
+      "date": "2026-12-23",
+      "adx14": 31.74,
+      "plus_di14": 26.44,
+      "minus_di14": 16.49
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 3351.28,
       "risk_per_share": 151.01,
       "target_2r": 3653.29,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 0.2,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 0.89,
       "target_2r_touched": false,
       "hard_stop_date": "2026-11-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-11-18",
       "exit_price": 3008.99,
       "status": "CLOSED",
-      "sessions_held": 26
+      "sessions_held": 27
     },
     {
       "symbol": "ENRIN",
@@ -102,16 +102,16 @@
       "weighted_entry": 3403.04,
       "risk_per_share": 151.21,
       "target_2r": 3705.45,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -1.32,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -0.64,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-08",
       "exit_price": 3205.89,
       "status": "CLOSED",
-      "sessions_held": 54
+      "sessions_held": 55
     },
     {
       "symbol": "ENRIN",
@@ -141,16 +141,16 @@
       "weighted_entry": 3580.56,
       "risk_per_share": 165.5,
       "target_2r": 3911.56,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": -6.22,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": -5.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 3509.0,
       "status": "CLOSED",
-      "sessions_held": 91
+      "sessions_held": 92
     },
     {
       "symbol": "ENRIN",
@@ -180,16 +180,16 @@
       "weighted_entry": 2922.5,
       "risk_per_share": 125.48,
       "target_2r": 3173.46,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 14.9,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 15.7,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-06",
       "exit_date": "2026-05-07",
       "exit_price": 3190.1,
       "status": "CLOSED",
-      "sessions_held": 172
+      "sessions_held": 173
     },
     {
       "symbol": "ENRIN",
@@ -219,16 +219,16 @@
       "weighted_entry": 2886.37,
       "risk_per_share": 134.36,
       "target_2r": 3155.08,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 16.34,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 17.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-05",
       "exit_date": "2026-03-06",
       "exit_price": 2864.0,
       "status": "CLOSED",
-      "sessions_held": 216
+      "sessions_held": 217
     },
     {
       "symbol": "ENRIN",
@@ -258,16 +258,16 @@
       "weighted_entry": 3313.9,
       "risk_per_share": 113.47,
       "target_2r": 3540.84,
-      "latest_close": 3358.0,
-      "latest_date": "2026-12-22",
-      "unrealised_return_pct": 1.33,
+      "latest_close": 3381.2,
+      "latest_date": "2026-12-23",
+      "unrealised_return_pct": 2.03,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-24",
       "exit_price": 3159.25,
       "status": "CLOSED",
-      "sessions_held": 275
+      "sessions_held": 276
     }
   ]
 }
