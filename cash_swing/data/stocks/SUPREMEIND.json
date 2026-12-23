@@ -265,7 +265,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
-      "exit_price": 4445.27,
+      "exit_price": 4445.26,
       "status": "CLOSED",
       "sessions_held": 335
     },
@@ -616,7 +616,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-04",
       "exit_date": "2024-03-05",
-      "exit_price": 3940.57,
+      "exit_price": 3940.58,
       "status": "CLOSED",
       "sessions_held": 694
     }

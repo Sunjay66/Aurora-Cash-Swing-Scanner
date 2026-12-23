@@ -587,7 +587,7 @@
       "entry_assessment": "AVOID / DEFER",
       "assessment_reason": "ADX(14) data is unavailable, so trend strength cannot yet be assessed. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 2.23x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": null,
-      "plus_di14_signal": 11.73,
+      "plus_di14_signal": 11.74,
       "minus_di14_signal": 7.79,
       "adx_rising": false,
       "relative_volume": 2.23,
