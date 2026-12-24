@@ -1,14 +1,8 @@
 {
   "symbol": "MAZDOCK",
   "company": "Mazagoan Dock Shipbuilders Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 18.13,
-      "plus_di14": 20.63,
-      "minus_di14": 20.96
-    },
     {
       "date": "2026-12-18",
       "adx14": 17.32,
@@ -32,6 +26,12 @@
       "adx14": 16.6,
       "plus_di14": 23.28,
       "minus_di14": 17.68
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 16.01,
+      "plus_di14": 21.72,
+      "minus_di14": 18.35
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1945.5,
       "risk_per_share": 61.36,
       "target_2r": 2068.21,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -2.54,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -3.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-10",
       "exit_date": "2026-12-11",
       "exit_price": 1900.0,
       "status": "CLOSED",
-      "sessions_held": 16
+      "sessions_held": 17
     },
     {
       "symbol": "MAZDOCK",
@@ -102,16 +102,16 @@
       "weighted_entry": 2532.93,
       "risk_per_share": 69.64,
       "target_2r": 2672.2,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -25.14,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -26.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-24",
       "exit_date": "2026-08-25",
       "exit_price": 2532.59,
       "status": "CLOSED",
-      "sessions_held": 94
+      "sessions_held": 95
     },
     {
       "symbol": "MAZDOCK",
@@ -141,16 +141,16 @@
       "weighted_entry": 2494.81,
       "risk_per_share": 80.97,
       "target_2r": 2656.75,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -24.0,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -24.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-24",
       "exit_date": "2026-06-25",
       "exit_price": 2488.31,
       "status": "CLOSED",
-      "sessions_held": 128
+      "sessions_held": 129
     },
     {
       "symbol": "MAZDOCK",
@@ -180,16 +180,16 @@
       "weighted_entry": 2573.01,
       "risk_per_share": 141.38,
       "target_2r": 2855.77,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -26.31,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -27.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-04",
       "exit_date": "2026-05-05",
       "exit_price": 2602.77,
       "status": "CLOSED",
-      "sessions_held": 175
+      "sessions_held": 176
     },
     {
       "symbol": "MAZDOCK",
@@ -219,16 +219,16 @@
       "weighted_entry": 2586.67,
       "risk_per_share": 128.16,
       "target_2r": 2842.99,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -26.7,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -27.58,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-03-13",
       "exit_price": 2370.21,
       "status": "CLOSED",
-      "sessions_held": 194
+      "sessions_held": 195
     },
     {
       "symbol": "MAZDOCK",
@@ -258,16 +258,16 @@
       "weighted_entry": 2547.56,
       "risk_per_share": 97.67,
       "target_2r": 2742.91,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -25.57,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -26.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-02",
       "exit_date": "2026-02-03",
       "exit_price": 2470.66,
       "status": "CLOSED",
-      "sessions_held": 220
+      "sessions_held": 221
     },
     {
       "symbol": "MAZDOCK",
@@ -297,16 +297,16 @@
       "weighted_entry": 2650.26,
       "risk_per_share": 74.64,
       "target_2r": 2799.53,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -28.46,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -29.32,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-21",
       "exit_date": "2025-11-24",
       "exit_price": 2703.83,
       "status": "CLOSED",
-      "sessions_held": 270
+      "sessions_held": 271
     },
     {
       "symbol": "MAZDOCK",
@@ -336,16 +336,16 @@
       "weighted_entry": 2685.45,
       "risk_per_share": 94.54,
       "target_2r": 2874.52,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -29.39,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -30.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 2891.0,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "MAZDOCK",
@@ -375,16 +375,16 @@
       "weighted_entry": 2749.9,
       "risk_per_share": 118.56,
       "target_2r": 2987.02,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -31.05,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -31.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-10",
       "exit_date": "2025-07-11",
       "exit_price": 3216.77,
       "status": "CLOSED",
-      "sessions_held": 361
+      "sessions_held": 362
     },
     {
       "symbol": "MAZDOCK",
@@ -414,16 +414,16 @@
       "weighted_entry": 2299.82,
       "risk_per_share": 143.71,
       "target_2r": 2587.25,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -17.55,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -18.55,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 2554.12,
       "status": "CLOSED",
-      "sessions_held": 442
+      "sessions_held": 443
     },
     {
       "symbol": "MAZDOCK",
@@ -453,16 +453,16 @@
       "weighted_entry": 2327.41,
       "risk_per_share": 139.14,
       "target_2r": 2605.7,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -18.53,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -19.51,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-22",
       "exit_price": 2291.47,
       "status": "CLOSED",
-      "sessions_held": 476
+      "sessions_held": 477
     },
     {
       "symbol": "MAZDOCK",
@@ -492,16 +492,16 @@
       "weighted_entry": 2250.92,
       "risk_per_share": 97.67,
       "target_2r": 2446.26,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -15.76,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -16.78,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-20",
       "exit_date": "2024-12-23",
       "exit_price": 2378.24,
       "status": "CLOSED",
-      "sessions_held": 513
+      "sessions_held": 514
     },
     {
       "symbol": "MAZDOCK",
@@ -531,16 +531,16 @@
       "weighted_entry": 2234.47,
       "risk_per_share": 106.29,
       "target_2r": 2447.06,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -15.14,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -16.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 2114.98,
       "status": "CLOSED",
-      "sessions_held": 542
+      "sessions_held": 543
     },
     {
       "symbol": "MAZDOCK",
@@ -570,16 +570,16 @@
       "weighted_entry": 1890.17,
       "risk_per_share": 74.54,
       "target_2r": 2039.25,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 0.31,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -0.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-04",
       "exit_date": "2024-06-05",
       "exit_price": 1319.84,
       "status": "CLOSED",
-      "sessions_held": 647
+      "sessions_held": 648
     },
     {
       "symbol": "MAZDOCK",
@@ -609,16 +609,16 @@
       "weighted_entry": 1049.65,
       "risk_per_share": 62.3,
       "target_2r": 1174.25,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 80.64,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 78.47,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-15",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-15",
       "exit_price": 1034.74,
       "status": "CLOSED",
-      "sessions_held": 673
+      "sessions_held": 674
     },
     {
       "symbol": "MAZDOCK",
@@ -648,16 +648,16 @@
       "weighted_entry": 1164.73,
       "risk_per_share": 44.57,
       "target_2r": 1253.86,
-      "latest_close": 1896.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 62.79,
+      "latest_close": 1873.3,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 60.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-23",
       "exit_date": "2024-01-24",
       "exit_price": 1116.62,
       "status": "CLOSED",
-      "sessions_held": 724
+      "sessions_held": 725
     }
   ]
 }

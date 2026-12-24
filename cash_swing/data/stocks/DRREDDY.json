@@ -1,14 +1,8 @@
 {
   "symbol": "DRREDDY",
   "company": "Dr. Reddy's Laboratories Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 28.53,
-      "plus_di14": 18.68,
-      "minus_di14": 19.61
-    },
     {
       "date": "2026-12-18",
       "adx14": 26.66,
@@ -32,6 +26,12 @@
       "adx14": 26.66,
       "plus_di14": 16.48,
       "minus_di14": 23.93
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 26.07,
+      "plus_di14": 15.75,
+      "minus_di14": 22.85
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1224.85,
       "risk_per_share": 29.34,
       "target_2r": 1283.53,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 9.81,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 8.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-01",
       "exit_date": "2026-10-05",
       "exit_price": 1198.0,
       "status": "CLOSED",
-      "sessions_held": 63
+      "sessions_held": 64
     },
     {
       "symbol": "DRREDDY",
@@ -102,16 +102,16 @@
       "weighted_entry": 1252.59,
       "risk_per_share": 29.71,
       "target_2r": 1312.01,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 7.38,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 6.14,
       "target_2r_touched": true,
       "hard_stop_date": "2026-07-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-09",
       "exit_price": 1293.79,
       "status": "CLOSED",
-      "sessions_held": 124
+      "sessions_held": 125
     },
     {
       "symbol": "DRREDDY",
@@ -141,16 +141,16 @@
       "weighted_entry": 1321.5,
       "risk_per_share": 46.32,
       "target_2r": 1414.15,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 1.78,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 0.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-04",
       "exit_date": "2026-05-05",
       "exit_price": 1279.49,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "DRREDDY",
@@ -180,16 +180,16 @@
       "weighted_entry": 1245.43,
       "risk_per_share": 41.51,
       "target_2r": 1328.45,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 8.0,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 6.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 1244.71,
       "status": "CLOSED",
-      "sessions_held": 217
+      "sessions_held": 218
     },
     {
       "symbol": "DRREDDY",
@@ -219,16 +219,16 @@
       "weighted_entry": 1262.1,
       "risk_per_share": 22.94,
       "target_2r": 1307.99,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 6.57,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 5.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-09",
       "exit_date": "2025-12-10",
       "exit_price": 1241.43,
       "status": "CLOSED",
-      "sessions_held": 265
+      "sessions_held": 266
     },
     {
       "symbol": "DRREDDY",
@@ -258,16 +258,16 @@
       "weighted_entry": 1261.3,
       "risk_per_share": 19.46,
       "target_2r": 1300.21,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 6.64,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 5.41,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-24",
       "exit_price": 1217.5,
       "status": "CLOSED",
-      "sessions_held": 269
+      "sessions_held": 270
     },
     {
       "symbol": "DRREDDY",
@@ -297,16 +297,16 @@
       "weighted_entry": 1279.93,
       "risk_per_share": 25.94,
       "target_2r": 1331.82,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 5.08,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.87,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-23",
       "exit_price": 1269.44,
       "status": "CLOSED",
-      "sessions_held": 289
+      "sessions_held": 290
     },
     {
       "symbol": "DRREDDY",
@@ -336,16 +336,16 @@
       "weighted_entry": 1267.49,
       "risk_per_share": 33.87,
       "target_2r": 1335.22,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 6.12,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 4.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 1251.07,
       "status": "CLOSED",
-      "sessions_held": 330
+      "sessions_held": 331
     },
     {
       "symbol": "DRREDDY",
@@ -375,16 +375,16 @@
       "weighted_entry": 1273.31,
       "risk_per_share": 26.63,
       "target_2r": 1326.58,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 5.63,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 4.41,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-31",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-31",
       "exit_price": 1263.29,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "DRREDDY",
@@ -414,16 +414,16 @@
       "weighted_entry": 1274.26,
       "risk_per_share": 30.05,
       "target_2r": 1334.36,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 5.55,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 4.33,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-08",
       "exit_price": 1263.79,
       "status": "CLOSED",
-      "sessions_held": 362
+      "sessions_held": 363
     },
     {
       "symbol": "DRREDDY",
@@ -453,16 +453,16 @@
       "weighted_entry": 1206.61,
       "risk_per_share": 50.9,
       "target_2r": 1308.41,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 11.47,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 10.18,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-05",
       "exit_date": "2025-05-06",
       "exit_price": 1157.47,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 417
     },
     {
       "symbol": "DRREDDY",
@@ -492,16 +492,16 @@
       "weighted_entry": 1214.76,
       "risk_per_share": 27.88,
       "target_2r": 1270.53,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.72,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 9.45,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 1161.98,
       "status": "CLOSED",
-      "sessions_held": 433
+      "sessions_held": 434
     },
     {
       "symbol": "DRREDDY",
@@ -531,16 +531,16 @@
       "weighted_entry": 1306.76,
       "risk_per_share": 26.33,
       "target_2r": 1359.42,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 2.93,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 1.74,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-03",
       "exit_date": "2025-01-06",
       "exit_price": 1343.31,
       "status": "CLOSED",
-      "sessions_held": 501
+      "sessions_held": 502
     },
     {
       "symbol": "DRREDDY",
@@ -570,16 +570,16 @@
       "weighted_entry": 1334.69,
       "risk_per_share": 26.95,
       "target_2r": 1388.59,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 0.77,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -0.39,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-22",
       "exit_price": 1310.04,
       "status": "CLOSED",
-      "sessions_held": 539
+      "sessions_held": 540
     },
     {
       "symbol": "DRREDDY",
@@ -609,16 +609,16 @@
       "weighted_entry": 1219.68,
       "risk_per_share": 34.94,
       "target_2r": 1289.56,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.27,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 9.0,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-18",
       "exit_date": "2024-06-19",
       "exit_price": 1176.37,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 630
     },
     {
       "symbol": "DRREDDY",
@@ -648,16 +648,16 @@
       "weighted_entry": 1230.25,
       "risk_per_share": 30.64,
       "target_2r": 1291.53,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 9.33,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 8.07,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-08",
       "exit_price": 1197.58,
       "status": "CLOSED",
-      "sessions_held": 657
+      "sessions_held": 658
     },
     {
       "symbol": "DRREDDY",
@@ -687,16 +687,16 @@
       "weighted_entry": 1216.35,
       "risk_per_share": 29.59,
       "target_2r": 1275.53,
-      "latest_close": 1345.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.58,
+      "latest_close": 1329.5,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 9.3,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-29",
       "exit_price": 1129.13,
       "status": "CLOSED",
-      "sessions_held": 719
+      "sessions_held": 720
     }
   ]
 }

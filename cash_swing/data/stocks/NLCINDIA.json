@@ -1,14 +1,8 @@
 {
   "symbol": "NLCINDIA",
   "company": "NLC India Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 11.22,
-      "plus_di14": 16.88,
-      "minus_di14": 26.94
-    },
     {
       "date": "2026-12-18",
       "adx14": 10.85,
@@ -32,6 +26,12 @@
       "adx14": 11.24,
       "plus_di14": 19.94,
       "minus_di14": 27.44
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 11.43,
+      "plus_di14": 19.68,
+      "minus_di14": 26.03
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 262.11,
       "risk_per_share": 14.22,
       "target_2r": 290.56,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -15.27,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -16.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-23",
       "exit_date": "2026-03-24",
       "exit_price": 256.2,
       "status": "CLOSED",
-      "sessions_held": 189
+      "sessions_held": 190
     },
     {
       "symbol": "NLCINDIA",
@@ -102,16 +102,16 @@
       "weighted_entry": 263.15,
       "risk_per_share": 12.07,
       "target_2r": 287.29,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -15.6,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -16.55,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-02",
       "exit_price": 245.88,
       "status": "CLOSED",
-      "sessions_held": 221
+      "sessions_held": 222
     },
     {
       "symbol": "NLCINDIA",
@@ -141,16 +141,16 @@
       "weighted_entry": 259.17,
       "risk_per_share": 9.54,
       "target_2r": 278.26,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -14.3,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -15.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 252.7,
       "status": "CLOSED",
-      "sessions_held": 245
+      "sessions_held": 246
     },
     {
       "symbol": "NLCINDIA",
@@ -180,16 +180,16 @@
       "weighted_entry": 259.05,
       "risk_per_share": 9.21,
       "target_2r": 277.47,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -14.26,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -15.23,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-08",
       "exit_date": "2025-10-09",
       "exit_price": 264.75,
       "status": "CLOSED",
-      "sessions_held": 317
+      "sessions_held": 318
     },
     {
       "symbol": "NLCINDIA",
@@ -219,16 +219,16 @@
       "weighted_entry": 241.54,
       "risk_per_share": 10.03,
       "target_2r": 261.6,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -8.05,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -9.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-14",
       "exit_date": "2025-08-18",
       "exit_price": 232.73,
       "status": "CLOSED",
-      "sessions_held": 336
+      "sessions_held": 337
     },
     {
       "symbol": "NLCINDIA",
@@ -258,16 +258,16 @@
       "weighted_entry": 237.91,
       "risk_per_share": 6.1,
       "target_2r": 250.11,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -6.65,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -7.7,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-18",
       "exit_price": 230.43,
       "status": "CLOSED",
-      "sessions_held": 355
+      "sessions_held": 356
     },
     {
       "symbol": "NLCINDIA",
@@ -297,16 +297,16 @@
       "weighted_entry": 238.57,
       "risk_per_share": 10.25,
       "target_2r": 259.07,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -6.9,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -7.96,
       "target_2r_touched": false,
       "hard_stop_date": "2025-05-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-05-20",
       "exit_price": 234.06,
       "status": "CLOSED",
-      "sessions_held": 397
+      "sessions_held": 398
     },
     {
       "symbol": "NLCINDIA",
@@ -336,16 +336,16 @@
       "weighted_entry": 236.67,
       "risk_per_share": 13.64,
       "target_2r": 263.95,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -6.16,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -7.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 231.42,
       "status": "CLOSED",
-      "sessions_held": 418
+      "sessions_held": 419
     },
     {
       "symbol": "NLCINDIA",
@@ -375,16 +375,16 @@
       "weighted_entry": 234.77,
       "risk_per_share": 18.21,
       "target_2r": 271.19,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -5.4,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -6.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-11",
       "exit_date": "2025-03-12",
       "exit_price": 213.46,
       "status": "CLOSED",
-      "sessions_held": 444
+      "sessions_held": 445
     },
     {
       "symbol": "NLCINDIA",
@@ -414,16 +414,16 @@
       "weighted_entry": 235.43,
       "risk_per_share": 17.14,
       "target_2r": 269.7,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -5.66,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -6.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-24",
       "exit_date": "2025-02-25",
       "exit_price": 212.0,
       "status": "CLOSED",
-      "sessions_held": 452
+      "sessions_held": 453
     },
     {
       "symbol": "NLCINDIA",
@@ -453,16 +453,16 @@
       "weighted_entry": 252.58,
       "risk_per_share": 11.69,
       "target_2r": 275.95,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -12.07,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -13.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-12",
       "exit_date": "2024-12-13",
       "exit_price": 249.85,
       "status": "CLOSED",
-      "sessions_held": 514
+      "sessions_held": 515
     },
     {
       "symbol": "NLCINDIA",
@@ -492,16 +492,16 @@
       "weighted_entry": 259.47,
       "risk_per_share": 13.53,
       "target_2r": 286.54,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -14.4,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -15.37,
       "target_2r_touched": true,
       "hard_stop_date": "2024-10-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-04",
       "exit_price": 265.08,
       "status": "CLOSED",
-      "sessions_held": 556
+      "sessions_held": 557
     },
     {
       "symbol": "NLCINDIA",
@@ -531,16 +531,16 @@
       "weighted_entry": 256.89,
       "risk_per_share": 13.42,
       "target_2r": 283.72,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -13.54,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -14.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-03",
       "exit_date": "2024-09-04",
       "exit_price": 259.46,
       "status": "CLOSED",
-      "sessions_held": 578
+      "sessions_held": 579
     },
     {
       "symbol": "NLCINDIA",
@@ -570,16 +570,16 @@
       "weighted_entry": 224.9,
       "risk_per_share": 16.37,
       "target_2r": 257.65,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -1.25,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -2.36,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 257.64,
       "status": "CLOSED",
-      "sessions_held": 626
+      "sessions_held": 627
     },
     {
       "symbol": "NLCINDIA",
@@ -609,16 +609,16 @@
       "weighted_entry": 226.63,
       "risk_per_share": 14.12,
       "target_2r": 254.88,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -2.0,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -3.11,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 217.56,
       "status": "CLOSED",
-      "sessions_held": 634
+      "sessions_held": 635
     },
     {
       "symbol": "NLCINDIA",
@@ -648,16 +648,16 @@
       "weighted_entry": 232.17,
       "risk_per_share": 14.94,
       "target_2r": 262.05,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -4.34,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -5.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-24",
       "exit_date": "2024-05-27",
       "exit_price": 224.71,
       "status": "CLOSED",
-      "sessions_held": 644
+      "sessions_held": 645
     },
     {
       "symbol": "NLCINDIA",
@@ -687,16 +687,16 @@
       "weighted_entry": 235.29,
       "risk_per_share": 14.84,
       "target_2r": 264.98,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -5.61,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -6.67,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-15",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-15",
       "exit_price": 211.07,
       "status": "CLOSED",
-      "sessions_held": 673
+      "sessions_held": 674
     },
     {
       "symbol": "NLCINDIA",
@@ -726,16 +726,16 @@
       "weighted_entry": 240.13,
       "risk_per_share": 25.27,
       "target_2r": 290.67,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -7.51,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -8.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-21",
       "exit_date": "2024-02-22",
       "exit_price": 237.5,
       "status": "CLOSED",
-      "sessions_held": 704
+      "sessions_held": 705
     },
     {
       "symbol": "NLCINDIA",
@@ -765,16 +765,16 @@
       "weighted_entry": 263.29,
       "risk_per_share": 16.48,
       "target_2r": 296.25,
-      "latest_close": 222.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -15.64,
+      "latest_close": 219.59,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -16.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-07",
       "exit_date": "2024-02-08",
       "exit_price": 249.43,
       "status": "CLOSED",
-      "sessions_held": 716
+      "sessions_held": 717
     }
   ]
 }

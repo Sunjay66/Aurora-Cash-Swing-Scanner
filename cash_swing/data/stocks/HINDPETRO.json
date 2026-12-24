@@ -1,14 +1,8 @@
 {
   "symbol": "HINDPETRO",
   "company": "Hindustan Petroleum Corporation Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 26.89,
-      "plus_di14": 23.98,
-      "minus_di14": 18.26
-    },
     {
       "date": "2026-12-18",
       "adx14": 26.61,
@@ -32,6 +26,12 @@
       "adx14": 25.21,
       "plus_di14": 22.42,
       "minus_di14": 15.56
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 24.83,
+      "plus_di14": 22.63,
+      "minus_di14": 15.09
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 380.77,
       "risk_per_share": 12.92,
       "target_2r": 406.62,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 2.75,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 387.5,
       "status": "CLOSED",
-      "sessions_held": 35
+      "sessions_held": 36
     },
     {
       "symbol": "HINDPETRO",
@@ -102,16 +102,16 @@
       "weighted_entry": 378.76,
       "risk_per_share": 13.9,
       "target_2r": 406.56,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 3.3,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-29",
       "exit_date": "2026-10-30",
       "exit_price": 340.7,
       "status": "CLOSED",
-      "sessions_held": 38
+      "sessions_held": 39
     },
     {
       "symbol": "HINDPETRO",
@@ -141,16 +141,16 @@
       "weighted_entry": 388.54,
       "risk_per_share": 12.44,
       "target_2r": 413.43,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 0.7,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 1.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-22",
       "exit_date": "2026-07-23",
       "exit_price": 366.14,
       "status": "CLOSED",
-      "sessions_held": 109
+      "sessions_held": 110
     },
     {
       "symbol": "HINDPETRO",
@@ -180,16 +180,16 @@
       "weighted_entry": 386.42,
       "risk_per_share": 14.8,
       "target_2r": 416.02,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 1.25,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 1.76,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-19",
       "exit_price": 371.12,
       "status": "CLOSED",
-      "sessions_held": 131
+      "sessions_held": 132
     },
     {
       "symbol": "HINDPETRO",
@@ -219,16 +219,16 @@
       "weighted_entry": 381.74,
       "risk_per_share": 18.01,
       "target_2r": 417.75,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 2.49,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.0,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 365.99,
       "status": "CLOSED",
-      "sessions_held": 148
+      "sessions_held": 149
     },
     {
       "symbol": "HINDPETRO",
@@ -258,16 +258,16 @@
       "weighted_entry": 379.7,
       "risk_per_share": 18.84,
       "target_2r": 417.39,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 3.04,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-30",
       "exit_date": "2026-05-04",
       "exit_price": 360.43,
       "status": "CLOSED",
-      "sessions_held": 169
+      "sessions_held": 170
     },
     {
       "symbol": "HINDPETRO",
@@ -297,16 +297,16 @@
       "weighted_entry": 398.92,
       "risk_per_share": 18.62,
       "target_2r": 436.16,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -1.92,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -1.43,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-12",
       "exit_date": "2026-02-13",
       "exit_price": 430.19,
       "status": "CLOSED",
-      "sessions_held": 215
+      "sessions_held": 216
     },
     {
       "symbol": "HINDPETRO",
@@ -336,16 +336,16 @@
       "weighted_entry": 399.26,
       "risk_per_share": 11.82,
       "target_2r": 422.89,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -2.01,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -1.52,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-30",
       "exit_date": "2025-12-31",
       "exit_price": 446.78,
       "status": "CLOSED",
-      "sessions_held": 249
+      "sessions_held": 250
     },
     {
       "symbol": "HINDPETRO",
@@ -375,16 +375,16 @@
       "weighted_entry": 385.27,
       "risk_per_share": 9.26,
       "target_2r": 403.8,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 1.55,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 2.06,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-14",
       "exit_date": "2025-10-15",
       "exit_price": 418.83,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "HINDPETRO",
@@ -414,16 +414,16 @@
       "weighted_entry": 388.05,
       "risk_per_share": 14.47,
       "target_2r": 416.99,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 0.82,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 1.33,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-11",
       "exit_date": "2025-07-14",
       "exit_price": 399.79,
       "status": "CLOSED",
-      "sessions_held": 369
+      "sessions_held": 370
     },
     {
       "symbol": "HINDPETRO",
@@ -453,16 +453,16 @@
       "weighted_entry": 317.7,
       "risk_per_share": 14.67,
       "target_2r": 347.03,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 23.15,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 23.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 330.27,
       "status": "CLOSED",
-      "sessions_held": 434
+      "sessions_held": 435
     },
     {
       "symbol": "HINDPETRO",
@@ -492,16 +492,16 @@
       "weighted_entry": 372.55,
       "risk_per_share": 12.15,
       "target_2r": 396.85,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 5.02,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 5.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 359.53,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "HINDPETRO",
@@ -531,16 +531,16 @@
       "weighted_entry": 382.14,
       "risk_per_share": 19.26,
       "target_2r": 420.65,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 2.38,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 2.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-21",
       "exit_date": "2024-10-22",
       "exit_price": 379.8,
       "status": "CLOSED",
-      "sessions_held": 541
+      "sessions_held": 542
     },
     {
       "symbol": "HINDPETRO",
@@ -570,16 +570,16 @@
       "weighted_entry": 379.06,
       "risk_per_share": 14.33,
       "target_2r": 407.72,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 3.21,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 3.73,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 373.28,
       "status": "CLOSED",
-      "sessions_held": 555
+      "sessions_held": 556
     },
     {
       "symbol": "HINDPETRO",
@@ -609,16 +609,16 @@
       "weighted_entry": 358.15,
       "risk_per_share": 9.88,
       "target_2r": 377.9,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 9.24,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 9.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 304.67,
       "status": "CLOSED",
-      "sessions_held": 605
+      "sessions_held": 606
     },
     {
       "symbol": "HINDPETRO",
@@ -648,16 +648,16 @@
       "weighted_entry": 304.45,
       "risk_per_share": 13.44,
       "target_2r": 331.32,
-      "latest_close": 391.25,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 28.51,
+      "latest_close": 393.2,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 29.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-09",
       "exit_date": "2024-05-10",
       "exit_price": 303.02,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     }
   ]
 }

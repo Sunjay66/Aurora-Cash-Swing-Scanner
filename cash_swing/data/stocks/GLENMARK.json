@@ -1,14 +1,8 @@
 {
   "symbol": "GLENMARK",
   "company": "Glenmark Pharmaceuticals Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 60.83,
-      "plus_di14": 36.85,
-      "minus_di14": 4.06
-    },
     {
       "date": "2026-12-18",
       "adx14": 62.22,
@@ -32,6 +26,12 @@
       "adx14": 66.25,
       "plus_di14": 34.45,
       "minus_di14": 3.24
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 66.77,
+      "plus_di14": 32.4,
+      "minus_di14": 4.96
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2372.32,
       "risk_per_share": 79.89,
       "target_2r": 2532.1,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 40.34,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 38.8,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-14",
       "exit_date": "2026-12-15",
       "exit_price": 2980.0,
       "status": "CLOSED",
-      "sessions_held": 35
+      "sessions_held": 36
     },
     {
       "symbol": "GLENMARK",
@@ -102,16 +102,16 @@
       "weighted_entry": 2371.64,
       "risk_per_share": 82.86,
       "target_2r": 2537.36,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 40.38,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 38.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-30",
       "exit_date": "2026-10-01",
       "exit_price": 2339.0,
       "status": "CLOSED",
-      "sessions_held": 57
+      "sessions_held": 58
     },
     {
       "symbol": "GLENMARK",
@@ -141,16 +141,16 @@
       "weighted_entry": 2340.2,
       "risk_per_share": 74.59,
       "target_2r": 2489.37,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 42.27,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 40.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-19",
       "exit_date": "2026-08-20",
       "exit_price": 2261.75,
       "status": "CLOSED",
-      "sessions_held": 95
+      "sessions_held": 96
     },
     {
       "symbol": "GLENMARK",
@@ -180,16 +180,16 @@
       "weighted_entry": 2281.7,
       "risk_per_share": 69.24,
       "target_2r": 2420.19,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 45.91,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 44.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-17",
       "exit_date": "2026-07-20",
       "exit_price": 2232.78,
       "status": "CLOSED",
-      "sessions_held": 117
+      "sessions_held": 118
     },
     {
       "symbol": "GLENMARK",
@@ -219,16 +219,16 @@
       "weighted_entry": 2254.28,
       "risk_per_share": 106.07,
       "target_2r": 2466.43,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 47.69,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 46.07,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 2338.57,
       "status": "CLOSED",
-      "sessions_held": 176
+      "sessions_held": 177
     },
     {
       "symbol": "GLENMARK",
@@ -258,16 +258,16 @@
       "weighted_entry": 2215.77,
       "risk_per_share": 79.73,
       "target_2r": 2375.23,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 50.25,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 48.61,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-04",
       "exit_date": "2026-03-05",
       "exit_price": 2040.17,
       "status": "CLOSED",
-      "sessions_held": 211
+      "sessions_held": 212
     },
     {
       "symbol": "GLENMARK",
@@ -297,16 +297,16 @@
       "weighted_entry": 1952.04,
       "risk_per_share": 70.18,
       "target_2r": 2092.4,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 70.55,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 68.69,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-08",
       "exit_date": "2025-12-09",
       "exit_price": 1910.1,
       "status": "CLOSED",
-      "sessions_held": 265
+      "sessions_held": 266
     },
     {
       "symbol": "GLENMARK",
@@ -336,16 +336,16 @@
       "weighted_entry": 1986.97,
       "risk_per_share": 56.17,
       "target_2r": 2099.31,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 67.56,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 65.72,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-17",
       "exit_date": "2025-09-18",
       "exit_price": 2045.25,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "GLENMARK",
@@ -375,16 +375,16 @@
       "weighted_entry": 1494.32,
       "risk_per_share": 48.44,
       "target_2r": 1591.2,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 122.8,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 120.35,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-31",
       "exit_date": "2025-08-01",
       "exit_price": 2125.67,
       "status": "CLOSED",
-      "sessions_held": 388
+      "sessions_held": 389
     },
     {
       "symbol": "GLENMARK",
@@ -414,16 +414,16 @@
       "weighted_entry": 1490.68,
       "risk_per_share": 58.99,
       "target_2r": 1608.67,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 123.34,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 120.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-23",
       "exit_date": "2025-05-26",
       "exit_price": 1365.29,
       "status": "CLOSED",
-      "sessions_held": 400
+      "sessions_held": 401
     },
     {
       "symbol": "GLENMARK",
@@ -453,16 +453,16 @@
       "weighted_entry": 1503.6,
       "risk_per_share": 56.93,
       "target_2r": 1617.47,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 121.42,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 118.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-26",
       "exit_date": "2025-03-27",
       "exit_price": 1452.34,
       "status": "CLOSED",
-      "sessions_held": 439
+      "sessions_held": 440
     },
     {
       "symbol": "GLENMARK",
@@ -492,16 +492,16 @@
       "weighted_entry": 1634.55,
       "risk_per_share": 56.49,
       "target_2r": 1747.53,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 103.68,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 101.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-09",
       "exit_date": "2025-01-10",
       "exit_price": 1579.85,
       "status": "CLOSED",
-      "sessions_held": 492
+      "sessions_held": 493
     },
     {
       "symbol": "GLENMARK",
@@ -531,16 +531,16 @@
       "weighted_entry": 1678.31,
       "risk_per_share": 66.81,
       "target_2r": 1811.92,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 98.37,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 96.2,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-07",
       "exit_price": 1696.06,
       "status": "CLOSED",
-      "sessions_held": 526
+      "sessions_held": 527
     },
     {
       "symbol": "GLENMARK",
@@ -570,16 +570,16 @@
       "weighted_entry": 1671.7,
       "risk_per_share": 67.08,
       "target_2r": 1805.86,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 99.16,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 96.97,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-17",
       "exit_date": "2024-10-18",
       "exit_price": 1719.12,
       "status": "CLOSED",
-      "sessions_held": 547
+      "sessions_held": 548
     },
     {
       "symbol": "GLENMARK",
@@ -609,16 +609,16 @@
       "weighted_entry": 1475.52,
       "risk_per_share": 43.63,
       "target_2r": 1562.78,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 125.63,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 123.16,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-04",
       "exit_price": 1070.93,
       "status": "CLOSED",
-      "sessions_held": 639
+      "sessions_held": 640
     },
     {
       "symbol": "GLENMARK",
@@ -648,16 +648,16 @@
       "weighted_entry": 1365.1,
       "risk_per_share": 43.24,
       "target_2r": 1451.58,
-      "latest_close": 3329.3,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 143.89,
+      "latest_close": 3292.8,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 141.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-13",
       "exit_date": "2024-03-14",
       "exit_price": 886.22,
       "status": "CLOSED",
-      "sessions_held": 700
+      "sessions_held": 701
     }
   ]
 }

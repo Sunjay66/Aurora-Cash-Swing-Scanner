@@ -1,14 +1,8 @@
 {
   "symbol": "BSE",
   "company": "BSE Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 43.2,
-      "plus_di14": 21.71,
-      "minus_di14": 15.02
-    },
     {
       "date": "2026-12-18",
       "adx14": 43.43,
@@ -32,6 +26,12 @@
       "adx14": 44.81,
       "plus_di14": 31.74,
       "minus_di14": 10.29
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 44.75,
+      "plus_di14": 29.84,
+      "minus_di14": 11.65
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 3568.96,
       "risk_per_share": 140.26,
       "target_2r": 3849.48,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 20.82,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 19.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-10-21",
       "exit_date": "2026-10-22",
       "exit_price": 3247.0,
       "status": "CLOSED",
-      "sessions_held": 50
+      "sessions_held": 51
     },
     {
       "symbol": "BSE",
@@ -102,16 +102,16 @@
       "weighted_entry": 3781.61,
       "risk_per_share": 199.39,
       "target_2r": 4180.38,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 14.03,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 12.41,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-17",
       "exit_date": "2026-06-18",
       "exit_price": 3989.49,
       "status": "CLOSED",
-      "sessions_held": 132
+      "sessions_held": 133
     },
     {
       "symbol": "BSE",
@@ -141,16 +141,16 @@
       "weighted_entry": 3420.6,
       "risk_per_share": 142.2,
       "target_2r": 3705.0,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 26.06,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 24.28,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-29",
       "exit_date": "2026-06-01",
       "exit_price": 4169.02,
       "status": "CLOSED",
-      "sessions_held": 179
+      "sessions_held": 180
     },
     {
       "symbol": "BSE",
@@ -180,16 +180,16 @@
       "weighted_entry": 3420.78,
       "risk_per_share": 115.46,
       "target_2r": 3651.71,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 26.06,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 24.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-20",
       "exit_date": "2026-03-23",
       "exit_price": 2762.72,
       "status": "CLOSED",
-      "sessions_held": 192
+      "sessions_held": 193
     },
     {
       "symbol": "BSE",
@@ -219,16 +219,16 @@
       "weighted_entry": 3385.12,
       "risk_per_share": 107.16,
       "target_2r": 3599.44,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 27.38,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 25.58,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-02",
       "exit_price": 2558.56,
       "status": "CLOSED",
-      "sessions_held": 223
+      "sessions_held": 224
     },
     {
       "symbol": "BSE",
@@ -258,16 +258,16 @@
       "weighted_entry": 3411.26,
       "risk_per_share": 92.28,
       "target_2r": 3595.83,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 26.41,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 24.62,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-19",
       "exit_price": 2720.31,
       "status": "CLOSED",
-      "sessions_held": 233
+      "sessions_held": 234
     },
     {
       "symbol": "BSE",
@@ -297,16 +297,16 @@
       "weighted_entry": 2453.13,
       "risk_per_share": 86.61,
       "target_2r": 2626.35,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 75.78,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 73.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-28",
       "exit_date": "2025-10-29",
       "exit_price": 2418.53,
       "status": "CLOSED",
-      "sessions_held": 297
+      "sessions_held": 298
     },
     {
       "symbol": "BSE",
@@ -336,16 +336,16 @@
       "weighted_entry": 1801.42,
       "risk_per_share": 117.0,
       "target_2r": 2035.42,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 139.37,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 135.98,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-07",
       "exit_price": 1657.08,
       "status": "CLOSED",
-      "sessions_held": 428
+      "sessions_held": 429
     },
     {
       "symbol": "BSE",
@@ -375,16 +375,16 @@
       "weighted_entry": 1833.81,
       "risk_per_share": 121.96,
       "target_2r": 2077.73,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 135.14,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 131.81,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-25",
       "exit_price": 1846.6,
       "status": "CLOSED",
-      "sessions_held": 452
+      "sessions_held": 453
     },
     {
       "symbol": "BSE",
@@ -414,16 +414,16 @@
       "weighted_entry": 1827.18,
       "risk_per_share": 101.58,
       "target_2r": 2030.34,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 136.0,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 132.65,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-06",
       "exit_price": 1839.83,
       "status": "CLOSED",
-      "sessions_held": 463
+      "sessions_held": 464
     },
     {
       "symbol": "BSE",
@@ -453,16 +453,16 @@
       "weighted_entry": 1824.55,
       "risk_per_share": 97.25,
       "target_2r": 2019.06,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 136.34,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 132.99,
       "target_2r_touched": true,
       "hard_stop_date": "2025-01-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-27",
       "exit_price": 1834.88,
       "status": "CLOSED",
-      "sessions_held": 479
+      "sessions_held": 480
     },
     {
       "symbol": "BSE",
@@ -492,16 +492,16 @@
       "weighted_entry": 884.52,
       "risk_per_share": 58.64,
       "target_2r": 1001.8,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 387.51,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 380.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-03",
       "exit_date": "2024-09-04",
       "exit_price": 896.47,
       "status": "CLOSED",
-      "sessions_held": 588
+      "sessions_held": 589
     },
     {
       "symbol": "BSE",
@@ -531,16 +531,16 @@
       "weighted_entry": 883.26,
       "risk_per_share": 43.02,
       "target_2r": 969.3,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 388.2,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 381.29,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-05",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-05",
       "exit_price": 809.97,
       "status": "CLOSED",
-      "sessions_held": 594
+      "sessions_held": 595
     },
     {
       "symbol": "BSE",
@@ -570,25 +570,25 @@
       "weighted_entry": 895.51,
       "risk_per_share": 43.34,
       "target_2r": 982.19,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 381.52,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 374.7,
       "target_2r_touched": false,
       "hard_stop_date": "2024-06-20",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-06-20",
       "exit_price": 871.36,
       "status": "CLOSED",
-      "sessions_held": 625
+      "sessions_held": 626
     },
     {
       "symbol": "BSE",
       "company": "BSE Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 22.28; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.17, showing improving trend strength. +DI (30.19) is above -DI (18.29), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 2.83x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 22.28; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is rising versus the previous session by 0.17, showing improving trend strength. +DI (30.19) is above -DI (18.28), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 2.83x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 22.28,
       "plus_di14_signal": 30.19,
-      "minus_di14_signal": 18.29,
+      "minus_di14_signal": 18.28,
       "adx_rising": false,
       "relative_volume": 2.83,
       "breakout_5d": true,
@@ -609,16 +609,16 @@
       "weighted_entry": 877.23,
       "risk_per_share": 50.01,
       "target_2r": 977.25,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 391.56,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 384.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-19",
       "exit_date": "2024-04-22",
       "exit_price": 921.61,
       "status": "CLOSED",
-      "sessions_held": 677
+      "sessions_held": 678
     },
     {
       "symbol": "BSE",
@@ -648,16 +648,16 @@
       "weighted_entry": 863.77,
       "risk_per_share": 36.21,
       "target_2r": 936.19,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 399.22,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 392.14,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-04",
       "exit_date": "2024-03-05",
       "exit_price": 766.08,
       "status": "CLOSED",
-      "sessions_held": 693
+      "sessions_held": 694
     },
     {
       "symbol": "BSE",
@@ -687,16 +687,16 @@
       "weighted_entry": 839.35,
       "risk_per_share": 38.99,
       "target_2r": 917.32,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 413.75,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 406.47,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-06",
       "exit_price": 788.3,
       "status": "CLOSED",
-      "sessions_held": 714
+      "sessions_held": 715
     },
     {
       "symbol": "BSE",
@@ -726,16 +726,16 @@
       "weighted_entry": 821.83,
       "risk_per_share": 24.23,
       "target_2r": 870.3,
-      "latest_close": 4312.1,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 424.69,
+      "latest_close": 4251.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 417.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-01-19",
       "exit_date": "2024-01-23",
       "exit_price": 739.61,
       "status": "CLOSED",
-      "sessions_held": 722
+      "sessions_held": 723
     }
   ]
 }

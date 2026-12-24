@@ -1,14 +1,8 @@
 {
   "symbol": "BOSCHLTD",
   "company": "Bosch Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 45.95,
-      "plus_di14": 38.11,
-      "minus_di14": 10.73
-    },
     {
       "date": "2026-12-18",
       "adx14": 47.0,
@@ -32,6 +26,12 @@
       "adx14": 45.6,
       "plus_di14": 44.72,
       "minus_di14": 12.21
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 46.42,
+      "plus_di14": 35.27,
+      "minus_di14": 9.63
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 2375.0,
       "risk_per_share": 65.89,
       "target_2r": 2506.79,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 37.68,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 22.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-13",
       "exit_date": "2026-11-16",
       "exit_price": 2475.0,
       "status": "CLOSED",
-      "sessions_held": 37
+      "sessions_held": 38
     },
     {
       "symbol": "BOSCHLTD",
@@ -102,16 +102,16 @@
       "weighted_entry": 1848.83,
       "risk_per_share": 73.91,
       "target_2r": 1996.66,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 76.87,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 56.86,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-08",
       "exit_date": "2026-06-09",
       "exit_price": 1830.7,
       "status": "CLOSED",
-      "sessions_held": 140
+      "sessions_held": 141
     },
     {
       "symbol": "BOSCHLTD",
@@ -141,16 +141,16 @@
       "weighted_entry": 1853.62,
       "risk_per_share": 81.21,
       "target_2r": 2016.04,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 76.41,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 56.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 1827.97,
       "status": "CLOSED",
-      "sessions_held": 176
+      "sessions_held": 177
     },
     {
       "symbol": "BOSCHLTD",
@@ -180,16 +180,16 @@
       "weighted_entry": 1938.31,
       "risk_per_share": 48.28,
       "target_2r": 2034.86,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 68.7,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 49.61,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-09",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-09",
       "exit_price": 1889.47,
       "status": "CLOSED",
-      "sessions_held": 239
+      "sessions_held": 240
     },
     {
       "symbol": "BOSCHLTD",
@@ -219,16 +219,16 @@
       "weighted_entry": 1432.32,
       "risk_per_share": 40.47,
       "target_2r": 1513.27,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 128.3,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 102.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-28",
       "exit_date": "2025-05-29",
       "exit_price": 1550.61,
       "status": "CLOSED",
-      "sessions_held": 415
+      "sessions_held": 416
     },
     {
       "symbol": "BOSCHLTD",
@@ -258,16 +258,16 @@
       "weighted_entry": 1436.41,
       "risk_per_share": 38.41,
       "target_2r": 1513.23,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 127.65,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 101.89,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 1358.32,
       "status": "CLOSED",
-      "sessions_held": 432
+      "sessions_held": 433
     },
     {
       "symbol": "BOSCHLTD",
@@ -297,16 +297,16 @@
       "weighted_entry": 1767.32,
       "risk_per_share": 42.85,
       "target_2r": 1853.03,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 85.03,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 64.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 1752.92,
       "status": "CLOSED",
-      "sessions_held": 507
+      "sessions_held": 508
     },
     {
       "symbol": "BOSCHLTD",
@@ -336,16 +336,16 @@
       "weighted_entry": 1638.23,
       "risk_per_share": 50.19,
       "target_2r": 1738.6,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 99.61,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 77.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-04",
       "exit_date": "2024-10-07",
       "exit_price": 1800.28,
       "status": "CLOSED",
-      "sessions_held": 567
+      "sessions_held": 568
     },
     {
       "symbol": "BOSCHLTD",
@@ -375,16 +375,16 @@
       "weighted_entry": 1645.7,
       "risk_per_share": 43.0,
       "target_2r": 1731.7,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 98.7,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 76.22,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-06",
       "exit_price": 1609.59,
       "status": "CLOSED",
-      "sessions_held": 569
+      "sessions_held": 570
     },
     {
       "symbol": "BOSCHLTD",
@@ -414,16 +414,16 @@
       "weighted_entry": 1602.07,
       "risk_per_share": 61.12,
       "target_2r": 1724.31,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 104.11,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 81.02,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 1669.86,
       "status": "CLOSED",
-      "sessions_held": 631
+      "sessions_held": 632
     },
     {
       "symbol": "BOSCHLTD",
@@ -453,16 +453,16 @@
       "weighted_entry": 1598.69,
       "risk_per_share": 42.7,
       "target_2r": 1684.1,
-      "latest_close": 3270.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 104.54,
+      "latest_close": 2900.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 81.4,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-07",
       "exit_price": 1432.62,
       "status": "CLOSED",
-      "sessions_held": 654
+      "sessions_held": 655
     }
   ]
 }

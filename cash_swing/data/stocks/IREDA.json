@@ -1,14 +1,8 @@
 {
   "symbol": "IREDA",
   "company": "Indian Renewable Energy Development Agency Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 25.92,
-      "plus_di14": 23.11,
-      "minus_di14": 21.32
-    },
     {
       "date": "2026-12-18",
       "adx14": 24.47,
@@ -32,6 +26,12 @@
       "adx14": 22.34,
       "plus_di14": 27.7,
       "minus_di14": 21.88
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 21.58,
+      "plus_di14": 26.36,
+      "minus_di14": 20.83
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 114.87,
       "risk_per_share": 4.66,
       "target_2r": 124.2,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 1.62,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 0.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-02",
       "exit_date": "2026-12-03",
       "exit_price": 123.88,
       "status": "CLOSED",
-      "sessions_held": 31
+      "sessions_held": 32
     },
     {
       "symbol": "IREDA",
@@ -102,16 +102,16 @@
       "weighted_entry": 129.1,
       "risk_per_share": 3.97,
       "target_2r": 137.04,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -9.58,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -10.88,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-23",
       "exit_price": 126.16,
       "status": "CLOSED",
-      "sessions_held": 126
+      "sessions_held": 127
     },
     {
       "symbol": "IREDA",
@@ -141,16 +141,16 @@
       "weighted_entry": 129.48,
       "risk_per_share": 4.77,
       "target_2r": 139.02,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -9.84,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -11.15,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-01",
       "exit_price": 126.93,
       "status": "CLOSED",
-      "sessions_held": 142
+      "sessions_held": 143
     },
     {
       "symbol": "IREDA",
@@ -180,16 +180,16 @@
       "weighted_entry": 135.01,
       "risk_per_share": 6.03,
       "target_2r": 147.08,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -13.53,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -14.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-08",
       "exit_date": "2026-05-11",
       "exit_price": 132.96,
       "status": "CLOSED",
-      "sessions_held": 175
+      "sessions_held": 176
     },
     {
       "symbol": "IREDA",
@@ -219,16 +219,16 @@
       "weighted_entry": 139.2,
       "risk_per_share": 4.22,
       "target_2r": 147.64,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -16.13,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -17.35,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 139.33,
       "status": "CLOSED",
-      "sessions_held": 240
+      "sessions_held": 241
     },
     {
       "symbol": "IREDA",
@@ -258,16 +258,16 @@
       "weighted_entry": 152.68,
       "risk_per_share": 5.39,
       "target_2r": 163.47,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -23.54,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -24.65,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-17",
       "exit_price": 149.14,
       "status": "CLOSED",
-      "sessions_held": 294
+      "sessions_held": 295
     },
     {
       "symbol": "IREDA",
@@ -297,16 +297,16 @@
       "weighted_entry": 151.81,
       "risk_per_share": 4.02,
       "target_2r": 159.85,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -23.1,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -24.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 150.69,
       "status": "CLOSED",
-      "sessions_held": 314
+      "sessions_held": 315
     },
     {
       "symbol": "IREDA",
@@ -336,16 +336,16 @@
       "weighted_entry": 170.01,
       "risk_per_share": 7.6,
       "target_2r": 185.2,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -31.33,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -32.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-03",
       "exit_date": "2025-06-04",
       "exit_price": 170.64,
       "status": "CLOSED",
-      "sessions_held": 400
+      "sessions_held": 401
     },
     {
       "symbol": "IREDA",
@@ -375,16 +375,16 @@
       "weighted_entry": 172.54,
       "risk_per_share": 10.56,
       "target_2r": 193.65,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -32.34,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -33.32,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 164.54,
       "status": "CLOSED",
-      "sessions_held": 419
+      "sessions_held": 420
     },
     {
       "symbol": "IREDA",
@@ -414,16 +414,16 @@
       "weighted_entry": 168.75,
       "risk_per_share": 8.77,
       "target_2r": 186.29,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -30.82,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -31.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
       "exit_price": 139.13,
       "status": "CLOSED",
-      "sessions_held": 430
+      "sessions_held": 431
     },
     {
       "symbol": "IREDA",
@@ -453,16 +453,16 @@
       "weighted_entry": 224.82,
       "risk_per_share": 10.21,
       "target_2r": 245.23,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -48.07,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -48.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 213.14,
       "status": "CLOSED",
-      "sessions_held": 490
+      "sessions_held": 491
     },
     {
       "symbol": "IREDA",
@@ -492,16 +492,16 @@
       "weighted_entry": 222.37,
       "risk_per_share": 9.46,
       "target_2r": 241.29,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -47.5,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -48.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-16",
       "exit_date": "2024-12-17",
       "exit_price": 212.74,
       "status": "CLOSED",
-      "sessions_held": 509
+      "sessions_held": 510
     },
     {
       "symbol": "IREDA",
@@ -531,16 +531,16 @@
       "weighted_entry": 236.25,
       "risk_per_share": 14.1,
       "target_2r": 264.46,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -50.59,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -51.3,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-30",
       "exit_price": 244.79,
       "status": "CLOSED",
-      "sessions_held": 578
+      "sessions_held": 579
     },
     {
       "symbol": "IREDA",
@@ -570,16 +570,16 @@
       "weighted_entry": 218.97,
       "risk_per_share": 12.72,
       "target_2r": 244.42,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -46.69,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -47.46,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-18",
       "exit_date": "2024-07-19",
       "exit_price": 250.49,
       "status": "CLOSED",
-      "sessions_held": 621
+      "sessions_held": 622
     },
     {
       "symbol": "IREDA",
@@ -609,16 +609,16 @@
       "weighted_entry": 208.75,
       "risk_per_share": 8.95,
       "target_2r": 226.64,
-      "latest_close": 116.74,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -44.08,
+      "latest_close": 115.05,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -44.89,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-04",
       "exit_price": 152.96,
       "status": "CLOSED",
-      "sessions_held": 673
+      "sessions_held": 674
     }
   ]
 }

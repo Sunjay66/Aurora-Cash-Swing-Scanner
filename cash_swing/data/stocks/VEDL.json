@@ -1,14 +1,8 @@
 {
   "symbol": "VEDL",
   "company": "Vedanta Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 17.24,
-      "plus_di14": 17.69,
-      "minus_di14": 34.14
-    },
     {
       "date": "2026-12-18",
       "adx14": 17.98,
@@ -32,6 +26,12 @@
       "adx14": 20.76,
       "plus_di14": 16.22,
       "minus_di14": 31.04
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 21.56,
+      "plus_di14": 15.72,
+      "minus_di14": 30.44
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 260.0,
       "risk_per_share": 10.09,
       "target_2r": 280.18,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -14.31,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -14.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 251.7,
       "status": "CLOSED",
-      "sessions_held": 32
+      "sessions_held": 33
     },
     {
       "symbol": "VEDL",
@@ -102,16 +102,16 @@
       "weighted_entry": 270.62,
       "risk_per_share": 9.59,
       "target_2r": 289.81,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -17.67,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -17.96,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-31",
       "exit_date": "2026-09-01",
       "exit_price": 274.54,
       "status": "CLOSED",
-      "sessions_held": 82
+      "sessions_held": 83
     },
     {
       "symbol": "VEDL",
@@ -141,16 +141,16 @@
       "weighted_entry": 274.54,
       "risk_per_share": 7.94,
       "target_2r": 290.41,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -18.85,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -19.14,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-13",
       "exit_price": 266.6,
       "status": "CLOSED",
-      "sessions_held": 93
+      "sessions_held": 94
     },
     {
       "symbol": "VEDL",
@@ -180,16 +180,16 @@
       "weighted_entry": 719.68,
       "risk_per_share": 32.3,
       "target_2r": 784.28,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -69.04,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -69.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 720.61,
       "status": "CLOSED",
-      "sessions_held": 177
+      "sessions_held": 178
     },
     {
       "symbol": "VEDL",
@@ -219,16 +219,16 @@
       "weighted_entry": 418.25,
       "risk_per_share": 11.75,
       "target_2r": 441.74,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -46.73,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -46.92,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-28",
       "exit_date": "2025-08-29",
       "exit_price": 409.38,
       "status": "CLOSED",
-      "sessions_held": 331
+      "sessions_held": 332
     },
     {
       "symbol": "VEDL",
@@ -258,16 +258,16 @@
       "weighted_entry": 420.43,
       "risk_per_share": 11.62,
       "target_2r": 443.67,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -47.01,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -47.2,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-25",
       "exit_date": "2025-07-28",
       "exit_price": 412.51,
       "status": "CLOSED",
-      "sessions_held": 350
+      "sessions_held": 351
     },
     {
       "symbol": "VEDL",
@@ -297,16 +297,16 @@
       "weighted_entry": 401.28,
       "risk_per_share": 14.05,
       "target_2r": 429.38,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -44.48,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -44.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-30",
       "exit_date": "2025-06-02",
       "exit_price": 397.21,
       "status": "CLOSED",
-      "sessions_held": 402
+      "sessions_held": 403
     },
     {
       "symbol": "VEDL",
@@ -336,16 +336,16 @@
       "weighted_entry": 425.45,
       "risk_per_share": 17.9,
       "target_2r": 461.26,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -47.63,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -47.82,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 415.7,
       "status": "CLOSED",
-      "sessions_held": 442
+      "sessions_held": 443
     },
     {
       "symbol": "VEDL",
@@ -375,16 +375,16 @@
       "weighted_entry": 442.48,
       "risk_per_share": 11.79,
       "target_2r": 466.06,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -49.65,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -49.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-18",
       "exit_date": "2024-12-19",
       "exit_price": 433.64,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "VEDL",
@@ -414,16 +414,16 @@
       "weighted_entry": 434.76,
       "risk_per_share": 15.82,
       "target_2r": 466.39,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -48.75,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -48.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-04",
       "exit_date": "2024-09-05",
       "exit_price": 398.67,
       "status": "CLOSED",
-      "sessions_held": 580
+      "sessions_held": 581
     },
     {
       "symbol": "VEDL",
@@ -453,16 +453,16 @@
       "weighted_entry": 361.54,
       "risk_per_share": 9.03,
       "target_2r": 379.6,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -38.38,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -38.6,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 327.22,
       "status": "CLOSED",
-      "sessions_held": 676
+      "sessions_held": 677
     },
     {
       "symbol": "VEDL",
@@ -492,16 +492,16 @@
       "weighted_entry": 363.58,
       "risk_per_share": 8.7,
       "target_2r": 380.99,
-      "latest_close": 222.8,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -38.72,
+      "latest_close": 222.0,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -38.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-11",
       "exit_date": "2024-03-12",
       "exit_price": 229.8,
       "status": "CLOSED",
-      "sessions_held": 692
+      "sessions_held": 693
     }
   ]
 }

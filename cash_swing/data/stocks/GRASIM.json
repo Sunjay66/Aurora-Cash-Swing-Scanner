@@ -1,14 +1,8 @@
 {
   "symbol": "GRASIM",
   "company": "Grasim Industries Ltd.",
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-17",
-      "adx14": 20.98,
-      "plus_di14": 21.37,
-      "minus_di14": 17.76
-    },
     {
       "date": "2026-12-18",
       "adx14": 20.14,
@@ -32,9 +26,54 @@
       "adx14": 17.18,
       "plus_di14": 17.38,
       "minus_di14": 17.94
+    },
+    {
+      "date": "2026-12-24",
+      "adx14": 16.01,
+      "plus_di14": 17.35,
+      "minus_di14": 17.04
     }
   ],
   "setups": [
+    {
+      "symbol": "GRASIM",
+      "company": "Grasim Industries Ltd.",
+      "entry_assessment": "AVOID / DEFER",
+      "assessment_reason": "ADX(14) is 16.01, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.16, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.21x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 16.01,
+      "plus_di14_signal": 17.35,
+      "minus_di14_signal": 17.04,
+      "adx_rising": false,
+      "relative_volume": 1.21,
+      "breakout_5d": false,
+      "di_crossover_up": true,
+      "di_crossover_down": false,
+      "assessment_updated_date": "2026-12-24",
+      "assessment_basis": "latest_completed_session",
+      "signal_date": "2026-12-24",
+      "entry_date": "NEXT SESSION (PENDING)",
+      "entry_price": 3123.4,
+      "atr14": 68.66,
+      "initial_stop": 3037.57,
+      "stage2_signal_date": null,
+      "stage2_entry_date": null,
+      "stage2_entry_price": null,
+      "quantity_stage1": 16,
+      "quantity_stage2": 0,
+      "weighted_entry": 3123.4,
+      "risk_per_share": 85.83,
+      "target_2r": 3295.06,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 0.0,
+      "target_2r_touched": false,
+      "hard_stop_date": null,
+      "ema9_exit_signal_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "status": "OPEN",
+      "sessions_held": 0
+    },
     {
       "symbol": "GRASIM",
       "company": "Grasim Industries Ltd.",
@@ -63,16 +102,16 @@
       "weighted_entry": 3141.17,
       "risk_per_share": 83.23,
       "target_2r": 3307.64,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -1.22,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -0.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-12",
       "exit_date": "2026-11-13",
       "exit_price": 3125.0,
       "status": "CLOSED",
-      "sessions_held": 34
+      "sessions_held": 35
     },
     {
       "symbol": "GRASIM",
@@ -102,16 +141,16 @@
       "weighted_entry": 3173.37,
       "risk_per_share": 70.94,
       "target_2r": 3315.25,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -2.22,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -1.57,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-04",
       "exit_price": 3138.06,
       "status": "CLOSED",
-      "sessions_held": 97
+      "sessions_held": 98
     },
     {
       "symbol": "GRASIM",
@@ -141,16 +180,16 @@
       "weighted_entry": 3159.89,
       "risk_per_share": 75.59,
       "target_2r": 3311.06,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": -1.8,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": -1.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-23",
       "exit_date": "2026-07-24",
       "exit_price": 3090.37,
       "status": "CLOSED",
-      "sessions_held": 106
+      "sessions_held": 107
     },
     {
       "symbol": "GRASIM",
@@ -180,16 +219,16 @@
       "weighted_entry": 2768.26,
       "risk_per_share": 105.47,
       "target_2r": 2979.19,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 12.09,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 12.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 2752.13,
       "status": "CLOSED",
-      "sessions_held": 174
+      "sessions_held": 175
     },
     {
       "symbol": "GRASIM",
@@ -219,16 +258,16 @@
       "weighted_entry": 2801.52,
       "risk_per_share": 71.0,
       "target_2r": 2943.52,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.76,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 11.49,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-02",
       "exit_price": 2731.49,
       "status": "CLOSED",
-      "sessions_held": 222
+      "sessions_held": 223
     },
     {
       "symbol": "GRASIM",
@@ -258,16 +297,16 @@
       "weighted_entry": 2823.44,
       "risk_per_share": 50.66,
       "target_2r": 2924.76,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 9.9,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 10.62,
       "target_2r_touched": false,
       "hard_stop_date": "2025-12-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-12-17",
       "exit_price": 2776.55,
       "status": "CLOSED",
-      "sessions_held": 253
+      "sessions_held": 254
     },
     {
       "symbol": "GRASIM",
@@ -297,16 +336,16 @@
       "weighted_entry": 2829.56,
       "risk_per_share": 61.01,
       "target_2r": 2951.58,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 9.66,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 10.38,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 2887.01,
       "status": "CLOSED",
-      "sessions_held": 292
+      "sessions_held": 293
     },
     {
       "symbol": "GRASIM",
@@ -336,16 +375,16 @@
       "weighted_entry": 2813.34,
       "risk_per_share": 69.35,
       "target_2r": 2952.05,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.3,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 11.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-25",
       "exit_date": "2025-08-26",
       "exit_price": 2794.89,
       "status": "CLOSED",
-      "sessions_held": 334
+      "sessions_held": 335
     },
     {
       "symbol": "GRASIM",
@@ -375,16 +414,16 @@
       "weighted_entry": 2812.09,
       "risk_per_share": 61.6,
       "target_2r": 2935.3,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 10.34,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 11.07,
       "target_2r_touched": false,
       "hard_stop_date": "2025-08-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-08-07",
       "exit_price": 2719.59,
       "status": "CLOSED",
-      "sessions_held": 341
+      "sessions_held": 342
     },
     {
       "symbol": "GRASIM",
@@ -414,16 +453,16 @@
       "weighted_entry": 2774.42,
       "risk_per_share": 69.78,
       "target_2r": 2913.97,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 11.84,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 12.58,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-04",
       "exit_date": "2025-07-07",
       "exit_price": 2791.12,
       "status": "CLOSED",
-      "sessions_held": 379
+      "sessions_held": 380
     },
     {
       "symbol": "GRASIM",
@@ -453,16 +492,16 @@
       "weighted_entry": 2562.54,
       "risk_per_share": 60.24,
       "target_2r": 2683.02,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 21.09,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 21.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 2532.87,
       "status": "CLOSED",
-      "sessions_held": 434
+      "sessions_held": 435
     },
     {
       "symbol": "GRASIM",
@@ -492,16 +531,16 @@
       "weighted_entry": 2565.58,
       "risk_per_share": 72.69,
       "target_2r": 2710.96,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 20.95,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 21.74,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-01",
       "exit_date": "2025-02-03",
       "exit_price": 2401.75,
       "status": "CLOSED",
-      "sessions_held": 468
+      "sessions_held": 469
     },
     {
       "symbol": "GRASIM",
@@ -531,16 +570,16 @@
       "weighted_entry": 2665.22,
       "risk_per_share": 78.89,
       "target_2r": 2823.0,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 16.43,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 17.19,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-10",
       "exit_date": "2024-12-11",
       "exit_price": 2648.09,
       "status": "CLOSED",
-      "sessions_held": 510
+      "sessions_held": 511
     },
     {
       "symbol": "GRASIM",
@@ -570,16 +609,16 @@
       "weighted_entry": 2687.2,
       "risk_per_share": 80.51,
       "target_2r": 2848.22,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 15.47,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 16.23,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-04",
       "exit_date": "2024-10-07",
       "exit_price": 2741.46,
       "status": "CLOSED",
-      "sessions_held": 553
+      "sessions_held": 554
     },
     {
       "symbol": "GRASIM",
@@ -609,16 +648,16 @@
       "weighted_entry": 2679.46,
       "risk_per_share": 94.42,
       "target_2r": 2868.3,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 15.81,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 16.57,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-29",
       "exit_price": 2639.09,
       "status": "CLOSED",
-      "sessions_held": 578
+      "sessions_held": 579
     },
     {
       "symbol": "GRASIM",
@@ -648,16 +687,16 @@
       "weighted_entry": 2594.29,
       "risk_per_share": 103.56,
       "target_2r": 2801.4,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 19.61,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 20.4,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 2673.57,
       "status": "CLOSED",
-      "sessions_held": 628
+      "sessions_held": 629
     },
     {
       "symbol": "GRASIM",
@@ -687,16 +726,16 @@
       "weighted_entry": 2496.33,
       "risk_per_share": 51.12,
       "target_2r": 2598.58,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 24.3,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 25.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-05",
       "exit_date": "2024-02-06",
       "exit_price": 2060.09,
       "status": "CLOSED",
-      "sessions_held": 717
+      "sessions_held": 718
     },
     {
       "symbol": "GRASIM",
@@ -726,16 +765,16 @@
       "weighted_entry": 2495.4,
       "risk_per_share": 52.15,
       "target_2r": 2599.69,
-      "latest_close": 3103.0,
-      "latest_date": "2026-12-23",
-      "unrealised_return_pct": 24.35,
+      "latest_close": 3123.4,
+      "latest_date": "2026-12-24",
+      "unrealised_return_pct": 25.17,
       "target_2r_touched": false,
       "hard_stop_date": "2024-01-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-01-17",
       "exit_price": 2037.39,
       "status": "CLOSED",
-      "sessions_held": 726
+      "sessions_held": 727
     }
   ]
 }
