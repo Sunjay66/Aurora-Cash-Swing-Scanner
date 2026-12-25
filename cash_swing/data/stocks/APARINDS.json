@@ -616,7 +616,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-11",
       "exit_date": "2024-07-12",
-      "exit_price": 8503.21,
+      "exit_price": 8503.2,
       "status": "CLOSED",
       "sessions_held": 631
     },
@@ -639,7 +639,7 @@
       "entry_date": "2024-03-26",
       "entry_price": 6301.59,
       "atr14": 264.93,
-      "initial_stop": 5970.43,
+      "initial_stop": 5970.42,
       "stage2_signal_date": "2024-11-27",
       "stage2_entry_date": "2024-11-28",
       "stage2_entry_price": 9766.47,

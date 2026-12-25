@@ -276,7 +276,7 @@
       "assessment_reason": "ADX(14) is 11.69, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.71, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.08x the preceding 20-session average, below the 1.2x confirmation threshold. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
       "adx14_signal": 11.69,
       "plus_di14_signal": 22.92,
-      "minus_di14_signal": 21.83,
+      "minus_di14_signal": 21.82,
       "adx_rising": false,
       "relative_volume": 1.08,
       "breakout_5d": false,
@@ -382,7 +382,7 @@
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-04",
       "exit_date": "2025-04-07",
-      "exit_price": 332.96,
+      "exit_price": 332.97,
       "status": "CLOSED",
       "sessions_held": 436
     },
