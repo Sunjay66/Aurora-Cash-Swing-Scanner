@@ -1,14 +1,8 @@
 {
   "symbol": "COCHINSHIP",
   "company": "Cochin Shipyard Ltd.",
-  "market_date": "2026-12-24",
+  "market_date": "2026-12-28",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-18",
-      "adx14": 15.86,
-      "plus_di14": 18.27,
-      "minus_di14": 25.5
-    },
     {
       "date": "2026-12-21",
       "adx14": 14.81,
@@ -32,6 +26,12 @@
       "adx14": 14.97,
       "plus_di14": 18.96,
       "minus_di14": 27.34
+    },
+    {
+      "date": "2026-12-28",
+      "adx14": 15.47,
+      "plus_di14": 18.3,
+      "minus_di14": 28.6
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1491.28,
       "risk_per_share": 38.92,
       "target_2r": 1569.12,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -28.58,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -28.5,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-17",
       "exit_price": 1444.68,
       "status": "CLOSED",
-      "sessions_held": 95
+      "sessions_held": 96
     },
     {
       "symbol": "COCHINSHIP",
@@ -102,16 +102,16 @@
       "weighted_entry": 1494.96,
       "risk_per_share": 61.11,
       "target_2r": 1617.19,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -28.76,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -28.68,
       "target_2r_touched": false,
       "hard_stop_date": "2026-07-07",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-07-07",
       "exit_price": 1438.27,
       "status": "CLOSED",
-      "sessions_held": 121
+      "sessions_held": 122
     },
     {
       "symbol": "COCHINSHIP",
@@ -141,16 +141,16 @@
       "weighted_entry": 1545.26,
       "risk_per_share": 93.9,
       "target_2r": 1733.07,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -31.08,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -31.0,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 1708.71,
       "status": "CLOSED",
-      "sessions_held": 175
+      "sessions_held": 176
     },
     {
       "symbol": "COCHINSHIP",
@@ -180,16 +180,16 @@
       "weighted_entry": 1579.35,
       "risk_per_share": 66.87,
       "target_2r": 1713.09,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -32.57,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -32.49,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-02",
       "exit_price": 1483.71,
       "status": "CLOSED",
-      "sessions_held": 221
+      "sessions_held": 222
     },
     {
       "symbol": "COCHINSHIP",
@@ -219,16 +219,16 @@
       "weighted_entry": 1639.36,
       "risk_per_share": 47.74,
       "target_2r": 1734.84,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -35.04,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -34.96,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-29",
       "exit_date": "2025-10-30",
       "exit_price": 1789.55,
       "status": "CLOSED",
-      "sessions_held": 287
+      "sessions_held": 288
     },
     {
       "symbol": "COCHINSHIP",
@@ -258,16 +258,16 @@
       "weighted_entry": 1857.27,
       "risk_per_share": 76.72,
       "target_2r": 2010.7,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -42.66,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -42.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-29",
       "exit_date": "2025-09-30",
       "exit_price": 1765.65,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "COCHINSHIP",
@@ -297,16 +297,16 @@
       "weighted_entry": 1441.78,
       "risk_per_share": 74.72,
       "target_2r": 1591.22,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -26.13,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -26.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-28",
       "exit_date": "2025-04-01",
       "exit_price": 1394.04,
       "status": "CLOSED",
-      "sessions_held": 436
+      "sessions_held": 437
     },
     {
       "symbol": "COCHINSHIP",
@@ -327,7 +327,7 @@
       "entry_date": "2025-01-03",
       "entry_price": 1580.4,
       "atr14": 67.95,
-      "initial_stop": 1495.47,
+      "initial_stop": 1495.46,
       "stage2_signal_date": "2025-04-16",
       "stage2_entry_date": "2025-04-17",
       "stage2_entry_price": 1435.83,
@@ -336,16 +336,16 @@
       "weighted_entry": 1471.67,
       "risk_per_share": 84.94,
       "target_2r": 1641.54,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -27.63,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -27.55,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 1485.58,
       "status": "CLOSED",
-      "sessions_held": 489
+      "sessions_held": 490
     },
     {
       "symbol": "COCHINSHIP",
@@ -375,25 +375,25 @@
       "weighted_entry": 1479.06,
       "risk_per_share": 78.71,
       "target_2r": 1636.48,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -27.99,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -27.91,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-13",
       "exit_date": "2024-12-16",
       "exit_price": 1605.1,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "COCHINSHIP",
       "company": "Cochin Shipyard Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 17.00, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.23, showing weakening trend strength. +DI (21.99) has crossed below -DI (22.46), indicating a bearish directional shift. Relative volume is 1.71x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 17.0,
-      "plus_di14_signal": 21.99,
-      "minus_di14_signal": 22.46,
+      "assessment_reason": "ADX(14) is 17.45, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 1.26, showing weakening trend strength. +DI (22.16) has crossed below -DI (22.65), indicating a bearish directional shift. Relative volume is 1.71x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 17.45,
+      "plus_di14_signal": 22.16,
+      "minus_di14_signal": 22.65,
       "adx_rising": false,
       "relative_volume": 1.71,
       "breakout_5d": false,
@@ -414,16 +414,16 @@
       "weighted_entry": 1282.65,
       "risk_per_share": 62.77,
       "target_2r": 1408.18,
-      "latest_close": 1065.0,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -16.97,
+      "latest_close": 1066.2,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -16.87,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-27",
       "exit_date": "2024-03-28",
       "exit_price": 868.84,
       "status": "CLOSED",
-      "sessions_held": 683
+      "sessions_held": 684
     }
   ]
 }

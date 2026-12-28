@@ -1,14 +1,8 @@
 {
   "symbol": "IRFC",
   "company": "Indian Railway Finance Corporation Ltd.",
-  "market_date": "2026-12-24",
+  "market_date": "2026-12-28",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-18",
-      "adx14": 13.34,
-      "plus_di14": 16.44,
-      "minus_di14": 20.32
-    },
     {
       "date": "2026-12-21",
       "adx14": 13.5,
@@ -32,6 +26,12 @@
       "adx14": 12.63,
       "plus_di14": 21.04,
       "minus_di14": 19.9
+    },
+    {
+      "date": "2026-12-28",
+      "adx14": 11.76,
+      "plus_di14": 20.13,
+      "minus_di14": 19.91
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 82.38,
       "risk_per_share": 3.02,
       "target_2r": 88.41,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -6.48,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -6.79,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 80.75,
       "status": "CLOSED",
-      "sessions_held": 33
+      "sessions_held": 34
     },
     {
       "symbol": "IRFC",
@@ -102,16 +102,16 @@
       "weighted_entry": 86.56,
       "risk_per_share": 2.71,
       "target_2r": 91.98,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -11.0,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -11.29,
       "target_2r_touched": true,
       "hard_stop_date": "2026-06-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-24",
       "exit_price": 92.6,
       "status": "CLOSED",
-      "sessions_held": 128
+      "sessions_held": 129
     },
     {
       "symbol": "IRFC",
@@ -141,16 +141,16 @@
       "weighted_entry": 87.74,
       "risk_per_share": 4.95,
       "target_2r": 97.65,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -12.2,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -12.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 100.93,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 174
     },
     {
       "symbol": "IRFC",
@@ -180,16 +180,16 @@
       "weighted_entry": 122.18,
       "risk_per_share": 3.69,
       "target_2r": 129.55,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -36.94,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -37.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-08",
       "exit_date": "2026-01-09",
       "exit_price": 121.09,
       "status": "CLOSED",
-      "sessions_held": 246
+      "sessions_held": 247
     },
     {
       "symbol": "IRFC",
@@ -219,16 +219,16 @@
       "weighted_entry": 123.48,
       "risk_per_share": 3.27,
       "target_2r": 130.02,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -37.61,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -37.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 123.04,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "IRFC",
@@ -258,16 +258,16 @@
       "weighted_entry": 126.1,
       "risk_per_share": 4.51,
       "target_2r": 135.11,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -38.91,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -39.1,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-03",
       "exit_date": "2025-07-04",
       "exit_price": 135.07,
       "status": "CLOSED",
-      "sessions_held": 369
+      "sessions_held": 370
     },
     {
       "symbol": "IRFC",
@@ -297,16 +297,16 @@
       "weighted_entry": 134.37,
       "risk_per_share": 5.56,
       "target_2r": 145.5,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -42.67,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -42.85,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 131.46,
       "status": "CLOSED",
-      "sessions_held": 400
+      "sessions_held": 401
     },
     {
       "symbol": "IRFC",
@@ -336,16 +336,16 @@
       "weighted_entry": 134.35,
       "risk_per_share": 5.33,
       "target_2r": 145.01,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -42.66,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -42.84,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 121.0,
       "status": "CLOSED",
-      "sessions_held": 434
+      "sessions_held": 435
     },
     {
       "symbol": "IRFC",
@@ -375,16 +375,16 @@
       "weighted_entry": 139.33,
       "risk_per_share": 6.96,
       "target_2r": 153.25,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -44.71,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -44.89,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-01",
       "exit_price": 138.94,
       "status": "CLOSED",
-      "sessions_held": 468
+      "sessions_held": 469
     },
     {
       "symbol": "IRFC",
@@ -414,16 +414,16 @@
       "weighted_entry": 151.94,
       "risk_per_share": 6.41,
       "target_2r": 164.77,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -49.3,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -49.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-02",
       "exit_date": "2024-12-03",
       "exit_price": 142.16,
       "status": "CLOSED",
-      "sessions_held": 513
+      "sessions_held": 514
     },
     {
       "symbol": "IRFC",
@@ -453,23 +453,23 @@
       "weighted_entry": 151.81,
       "risk_per_share": 8.04,
       "target_2r": 167.89,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -49.25,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -49.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-08",
       "exit_date": "2024-11-11",
       "exit_price": 140.92,
       "status": "CLOSED",
-      "sessions_held": 529
+      "sessions_held": 530
     },
     {
       "symbol": "IRFC",
       "company": "Indian Railway Finance Corporation Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.74, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.85, showing weakening trend strength. +DI (21.83) is below -DI (24.45); bullish directional confirmation is absent. Relative volume is only 0.82x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 16.74,
+      "assessment_reason": "ADX(14) is 16.89, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.86, showing weakening trend strength. +DI (21.83) is below -DI (24.45); bullish directional confirmation is absent. Relative volume is only 0.82x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 16.89,
       "plus_di14_signal": 21.83,
       "minus_di14_signal": 24.45,
       "adx_rising": false,
@@ -492,23 +492,23 @@
       "weighted_entry": 150.53,
       "risk_per_share": 5.46,
       "target_2r": 161.45,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -48.82,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -48.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-07",
       "exit_date": "2024-05-08",
       "exit_price": 141.79,
       "status": "CLOSED",
-      "sessions_held": 662
+      "sessions_held": 663
     },
     {
       "symbol": "IRFC",
       "company": "Indian Railway Finance Corporation Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 24.55; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.71, showing weakening trend strength. +DI (17.51) is below -DI (18.33); bullish directional confirmation is absent. Relative volume is only 0.94x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 24.55,
+      "assessment_reason": "ADX(14) is 24.95; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 1.74, showing weakening trend strength. +DI (17.51) is below -DI (18.33); bullish directional confirmation is absent. Relative volume is only 0.94x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 24.95,
       "plus_di14_signal": 17.51,
       "minus_di14_signal": 18.33,
       "adx_rising": false,
@@ -531,16 +531,16 @@
       "weighted_entry": 149.77,
       "risk_per_share": 10.51,
       "target_2r": 170.78,
-      "latest_close": 77.04,
-      "latest_date": "2026-12-24",
-      "unrealised_return_pct": -48.56,
+      "latest_close": 76.79,
+      "latest_date": "2026-12-28",
+      "unrealised_return_pct": -48.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-12",
       "exit_date": "2024-04-15",
       "exit_price": 131.42,
       "status": "CLOSED",
-      "sessions_held": 675
+      "sessions_held": 676
     }
   ]
 }
