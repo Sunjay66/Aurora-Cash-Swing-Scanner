@@ -1,14 +1,8 @@
 {
   "symbol": "DLF",
   "company": "DLF Ltd.",
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-21",
-      "adx14": 35.01,
-      "plus_di14": 17.04,
-      "minus_di14": 12.38
-    },
     {
       "date": "2026-12-22",
       "adx14": 32.83,
@@ -32,6 +26,12 @@
       "adx14": 27.78,
       "plus_di14": 15.07,
       "minus_di14": 12.79
+    },
+    {
+      "date": "2026-12-29",
+      "adx14": 26.3,
+      "plus_di14": 14.5,
+      "minus_di14": 12.57
     }
   ],
   "setups": [
@@ -64,7 +64,7 @@
       "risk_per_share": 21.69,
       "target_2r": 713.38,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 16.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -72,7 +72,7 @@
       "exit_date": "2026-10-22",
       "exit_price": 657.0,
       "status": "CLOSED",
-      "sessions_held": 48
+      "sessions_held": 49
     },
     {
       "symbol": "DLF",
@@ -103,7 +103,7 @@
       "risk_per_share": 20.56,
       "target_2r": 721.12,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 14.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -111,7 +111,7 @@
       "exit_date": "2026-09-29",
       "exit_price": 660.5,
       "status": "CLOSED",
-      "sessions_held": 61
+      "sessions_held": 62
     },
     {
       "symbol": "DLF",
@@ -142,7 +142,7 @@
       "risk_per_share": 22.34,
       "target_2r": 659.12,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 26.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -150,7 +150,7 @@
       "exit_date": "2026-06-24",
       "exit_price": 604.21,
       "status": "CLOSED",
-      "sessions_held": 133
+      "sessions_held": 134
     },
     {
       "symbol": "DLF",
@@ -181,7 +181,7 @@
       "risk_per_share": 21.43,
       "target_2r": 650.64,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 28.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -189,7 +189,7 @@
       "exit_date": "2026-06-02",
       "exit_price": 569.15,
       "status": "CLOSED",
-      "sessions_held": 147
+      "sessions_held": 148
     },
     {
       "symbol": "DLF",
@@ -220,7 +220,7 @@
       "risk_per_share": 27.19,
       "target_2r": 662.13,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 28.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -228,7 +228,7 @@
       "exit_date": "2026-04-27",
       "exit_price": 585.55,
       "status": "CLOSED",
-      "sessions_held": 174
+      "sessions_held": 175
     },
     {
       "symbol": "DLF",
@@ -259,7 +259,7 @@
       "risk_per_share": 27.9,
       "target_2r": 683.13,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 24.34,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -267,7 +267,7 @@
       "exit_date": "2026-02-13",
       "exit_price": 633.64,
       "status": "CLOSED",
-      "sessions_held": 216
+      "sessions_held": 217
     },
     {
       "symbol": "DLF",
@@ -298,7 +298,7 @@
       "risk_per_share": 16.6,
       "target_2r": 783.72,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 3.93,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -306,7 +306,7 @@
       "exit_date": "2025-11-03",
       "exit_price": 745.64,
       "status": "CLOSED",
-      "sessions_held": 294
+      "sessions_held": 295
     },
     {
       "symbol": "DLF",
@@ -337,7 +337,7 @@
       "risk_per_share": 19.23,
       "target_2r": 793.9,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 3.25,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-23",
@@ -345,7 +345,7 @@
       "exit_date": "2025-09-23",
       "exit_price": 760.68,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "DLF",
@@ -376,7 +376,7 @@
       "risk_per_share": 20.6,
       "target_2r": 808.48,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 1.66,
       "target_2r_touched": true,
       "hard_stop_date": "2025-07-23",
@@ -384,7 +384,7 @@
       "exit_date": "2025-07-23",
       "exit_price": 812.28,
       "status": "CLOSED",
-      "sessions_held": 357
+      "sessions_held": 358
     },
     {
       "symbol": "DLF",
@@ -415,7 +415,7 @@
       "risk_per_share": 29.55,
       "target_2r": 786.64,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 7.21,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -423,7 +423,7 @@
       "exit_date": "2025-06-19",
       "exit_price": 828.46,
       "status": "CLOSED",
-      "sessions_held": 403
+      "sessions_held": 404
     },
     {
       "symbol": "DLF",
@@ -454,7 +454,7 @@
       "risk_per_share": 30.75,
       "target_2r": 791.11,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 6.91,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
@@ -462,7 +462,7 @@
       "exit_date": "2025-04-25",
       "exit_price": 644.77,
       "status": "CLOSED",
-      "sessions_held": 416
+      "sessions_held": 417
     },
     {
       "symbol": "DLF",
@@ -493,7 +493,7 @@
       "risk_per_share": 26.58,
       "target_2r": 788.78,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": 6.03,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-26",
@@ -501,7 +501,7 @@
       "exit_date": "2025-03-26",
       "exit_price": 669.58,
       "status": "CLOSED",
-      "sessions_held": 435
+      "sessions_held": 436
     },
     {
       "symbol": "DLF",
@@ -532,7 +532,7 @@
       "risk_per_share": 29.64,
       "target_2r": 892.99,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -6.44,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -540,7 +540,7 @@
       "exit_date": "2024-12-20",
       "exit_price": 846.21,
       "status": "CLOSED",
-      "sessions_held": 514
+      "sessions_held": 515
     },
     {
       "symbol": "DLF",
@@ -571,7 +571,7 @@
       "risk_per_share": 34.22,
       "target_2r": 917.47,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -8.13,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -579,7 +579,7 @@
       "exit_date": "2024-10-22",
       "exit_price": 841.21,
       "status": "CLOSED",
-      "sessions_held": 541
+      "sessions_held": 542
     },
     {
       "symbol": "DLF",
@@ -610,7 +610,7 @@
       "risk_per_share": 32.31,
       "target_2r": 916.71,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -8.46,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-17",
@@ -618,7 +618,7 @@
       "exit_date": "2024-10-17",
       "exit_price": 838.31,
       "status": "CLOSED",
-      "sessions_held": 543
+      "sessions_held": 544
     },
     {
       "symbol": "DLF",
@@ -649,7 +649,7 @@
       "risk_per_share": 22.37,
       "target_2r": 890.62,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -7.79,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-19",
@@ -657,7 +657,7 @@
       "exit_date": "2024-09-19",
       "exit_price": 822.76,
       "status": "CLOSED",
-      "sessions_held": 564
+      "sessions_held": 565
     },
     {
       "symbol": "DLF",
@@ -688,7 +688,7 @@
       "risk_per_share": 35.96,
       "target_2r": 920.96,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -8.13,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -696,7 +696,7 @@
       "exit_date": "2024-08-26",
       "exit_price": 840.96,
       "status": "CLOSED",
-      "sessions_held": 585
+      "sessions_held": 586
     },
     {
       "symbol": "DLF",
@@ -727,7 +727,7 @@
       "risk_per_share": 33.79,
       "target_2r": 935.12,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -10.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -735,7 +735,7 @@
       "exit_date": "2024-08-05",
       "exit_price": 816.45,
       "status": "CLOSED",
-      "sessions_held": 598
+      "sessions_held": 599
     },
     {
       "symbol": "DLF",
@@ -766,7 +766,7 @@
       "risk_per_share": 47.01,
       "target_2r": 925.64,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -6.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -774,16 +774,16 @@
       "exit_date": "2024-06-24",
       "exit_price": 828.14,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 630
     },
     {
       "symbol": "DLF",
       "company": "DLF Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 15.46, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.71, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.02x the preceding 20-session average, below the 1.2x confirmation threshold. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 15.46,
-      "plus_di14_signal": 28.45,
-      "minus_di14_signal": 25.1,
+      "assessment_reason": "ADX(14) is 15.39, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.70, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is 1.02x the preceding 20-session average, below the 1.2x confirmation threshold. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 15.39,
+      "plus_di14_signal": 28.47,
+      "minus_di14_signal": 25.12,
       "adx_rising": false,
       "relative_volume": 1.02,
       "breakout_5d": true,
@@ -805,7 +805,7 @@
       "risk_per_share": 27.55,
       "target_2r": 897.87,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -7.45,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-29",
@@ -813,16 +813,16 @@
       "exit_date": "2024-04-29",
       "exit_price": 862.5,
       "status": "CLOSED",
-      "sessions_held": 660
+      "sessions_held": 661
     },
     {
       "symbol": "DLF",
       "company": "DLF Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 26.51, above 25, indicating an established trend. ADX is falling versus the previous session by 1.25, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is only 0.83x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 26.51,
-      "plus_di14_signal": 26.96,
-      "minus_di14_signal": 21.95,
+      "assessment_reason": "ADX(14) is 26.25, above 25, indicating an established trend. ADX is falling versus the previous session by 1.23, showing weakening trend strength. +DI has crossed above -DI today, indicating a fresh bullish directional shift. Relative volume is only 0.83x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 26.25,
+      "plus_di14_signal": 27.04,
+      "minus_di14_signal": 22.02,
       "adx_rising": false,
       "relative_volume": 0.83,
       "breakout_5d": true,
@@ -844,7 +844,7 @@
       "risk_per_share": 34.29,
       "target_2r": 909.27,
       "latest_close": 780.0,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "unrealised_return_pct": -7.22,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -852,7 +852,7 @@
       "exit_date": "2024-04-05",
       "exit_price": 867.53,
       "status": "CLOSED",
-      "sessions_held": 678
+      "sessions_held": 679
     }
   ]
 }

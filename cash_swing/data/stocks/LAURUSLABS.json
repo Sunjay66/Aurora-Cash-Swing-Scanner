@@ -1,14 +1,8 @@
 {
   "symbol": "LAURUSLABS",
   "company": "Laurus Labs Ltd.",
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-21",
-      "adx14": 27.76,
-      "plus_di14": 26.32,
-      "minus_di14": 20.31
-    },
     {
       "date": "2026-12-22",
       "adx14": 27.82,
@@ -32,6 +26,12 @@
       "adx14": 28.27,
       "plus_di14": 30.87,
       "minus_di14": 20.06
+    },
+    {
+      "date": "2026-12-29",
+      "adx14": 27.76,
+      "plus_di14": 29.8,
+      "minus_di14": 19.36
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1066.73,
       "risk_per_share": 51.22,
       "target_2r": 1169.16,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 166.23,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 169.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 1094.94,
       "status": "CLOSED",
-      "sessions_held": 181
+      "sessions_held": 182
     },
     {
       "symbol": "LAURUSLABS",
@@ -102,16 +102,16 @@
       "weighted_entry": 1069.58,
       "risk_per_share": 41.86,
       "target_2r": 1153.31,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 165.52,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 168.49,
       "target_2r_touched": false,
       "hard_stop_date": "2026-02-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-02-24",
       "exit_price": 1001.45,
       "status": "CLOSED",
-      "sessions_held": 209
+      "sessions_held": 210
     },
     {
       "symbol": "LAURUSLABS",
@@ -141,16 +141,16 @@
       "weighted_entry": 1028.16,
       "risk_per_share": 27.52,
       "target_2r": 1083.21,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 176.22,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 179.3,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-19",
       "exit_date": "2025-11-20",
       "exit_price": 988.59,
       "status": "CLOSED",
-      "sessions_held": 293
+      "sessions_held": 294
     },
     {
       "symbol": "LAURUSLABS",
@@ -180,16 +180,16 @@
       "weighted_entry": 904.14,
       "risk_per_share": 16.24,
       "target_2r": 936.62,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 214.11,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 217.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-19",
       "exit_date": "2025-06-20",
       "exit_price": 642.21,
       "status": "CLOSED",
-      "sessions_held": 390
+      "sessions_held": 391
     },
     {
       "symbol": "LAURUSLABS",
@@ -219,16 +219,16 @@
       "weighted_entry": 923.13,
       "risk_per_share": 34.65,
       "target_2r": 992.42,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 207.65,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 211.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-25",
       "exit_date": "2025-04-28",
       "exit_price": 623.4,
       "status": "CLOSED",
-      "sessions_held": 421
+      "sessions_held": 422
     },
     {
       "symbol": "LAURUSLABS",
@@ -258,16 +258,16 @@
       "weighted_entry": 580.0,
       "risk_per_share": 27.63,
       "target_2r": 635.26,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 389.66,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 395.12,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 601.82,
       "status": "CLOSED",
-      "sessions_held": 441
+      "sessions_held": 442
     },
     {
       "symbol": "LAURUSLABS",
@@ -297,16 +297,16 @@
       "weighted_entry": 581.39,
       "risk_per_share": 41.08,
       "target_2r": 663.55,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 388.48,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 393.94,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-11",
       "exit_date": "2025-02-12",
       "exit_price": 605.21,
       "status": "CLOSED",
-      "sessions_held": 467
+      "sessions_held": 468
     },
     {
       "symbol": "LAURUSLABS",
@@ -336,16 +336,16 @@
       "weighted_entry": 586.14,
       "risk_per_share": 26.89,
       "target_2r": 639.93,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 384.53,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 389.93,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-27",
       "exit_price": 580.91,
       "status": "CLOSED",
-      "sessions_held": 474
+      "sessions_held": 475
     },
     {
       "symbol": "LAURUSLABS",
@@ -375,16 +375,16 @@
       "weighted_entry": 553.63,
       "risk_per_share": 24.22,
       "target_2r": 602.08,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 412.97,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 418.7,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-11-12",
       "exit_date": "2024-11-13",
       "exit_price": 487.98,
       "status": "CLOSED",
-      "sessions_held": 535
+      "sessions_held": 536
     },
     {
       "symbol": "LAURUSLABS",
@@ -414,16 +414,16 @@
       "weighted_entry": 550.7,
       "risk_per_share": 17.64,
       "target_2r": 585.98,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 415.71,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 421.46,
       "target_2r_touched": false,
       "hard_stop_date": "2024-10-17",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-10-17",
       "exit_price": 462.23,
       "status": "CLOSED",
-      "sessions_held": 544
+      "sessions_held": 545
     },
     {
       "symbol": "LAURUSLABS",
@@ -453,16 +453,16 @@
       "weighted_entry": 445.82,
       "risk_per_share": 15.71,
       "target_2r": 477.24,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 537.03,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 544.14,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-18",
       "exit_date": "2024-09-19",
       "exit_price": 483.85,
       "status": "CLOSED",
-      "sessions_held": 580
+      "sessions_held": 581
     },
     {
       "symbol": "LAURUSLABS",
@@ -492,16 +492,16 @@
       "weighted_entry": 448.64,
       "risk_per_share": 19.61,
       "target_2r": 487.86,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 533.02,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 540.09,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-01",
       "exit_date": "2024-08-02",
       "exit_price": 443.03,
       "status": "CLOSED",
-      "sessions_held": 597
+      "sessions_held": 598
     },
     {
       "symbol": "LAURUSLABS",
@@ -531,16 +531,16 @@
       "weighted_entry": 448.2,
       "risk_per_share": 12.27,
       "target_2r": 472.74,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 533.64,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 540.71,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-18",
       "exit_date": "2024-07-19",
       "exit_price": 456.27,
       "status": "CLOSED",
-      "sessions_held": 614
+      "sessions_held": 615
     },
     {
       "symbol": "LAURUSLABS",
@@ -570,25 +570,25 @@
       "weighted_entry": 443.66,
       "risk_per_share": 20.16,
       "target_2r": 483.99,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 540.13,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 547.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-14",
       "exit_date": "2024-06-18",
       "exit_price": 433.18,
       "status": "CLOSED",
-      "sessions_held": 629
+      "sessions_held": 630
     },
     {
       "symbol": "LAURUSLABS",
       "company": "Laurus Labs Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 17.79, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.29, showing weakening trend strength. +DI (27.03) is above -DI (20.40), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.83x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
-      "adx14_signal": 17.79,
-      "plus_di14_signal": 27.03,
-      "minus_di14_signal": 20.4,
+      "assessment_reason": "ADX(14) is 18.03, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.31, showing weakening trend strength. +DI (27.11) is above -DI (20.46), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.83x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "adx14_signal": 18.03,
+      "plus_di14_signal": 27.11,
+      "minus_di14_signal": 20.46,
       "adx_rising": false,
       "relative_volume": 0.83,
       "breakout_5d": true,
@@ -609,25 +609,25 @@
       "weighted_entry": 428.31,
       "risk_per_share": 16.22,
       "target_2r": 460.74,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 563.07,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 570.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-15",
       "exit_date": "2024-04-16",
       "exit_price": 427.3,
       "status": "CLOSED",
-      "sessions_held": 676
+      "sessions_held": 677
     },
     {
       "symbol": "LAURUSLABS",
       "company": "Laurus Labs Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 22.13; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.81, showing weakening trend strength. +DI (21.05) is above -DI (16.69), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 3.03x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 22.13,
-      "plus_di14_signal": 21.05,
-      "minus_di14_signal": 16.69,
+      "assessment_reason": "ADX(14) is 23.26; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.90, showing weakening trend strength. +DI (21.37) is above -DI (16.94), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is 3.03x the preceding 20-session average, showing supportive participation. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 23.26,
+      "plus_di14_signal": 21.37,
+      "minus_di14_signal": 16.94,
       "adx_rising": false,
       "relative_volume": 3.03,
       "breakout_5d": false,
@@ -648,16 +648,16 @@
       "weighted_entry": 426.35,
       "risk_per_share": 13.01,
       "target_2r": 452.36,
-      "latest_close": 2840.0,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 566.12,
+      "latest_close": 2871.7,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": 573.56,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-03-11",
       "exit_date": "2024-03-12",
       "exit_price": 410.54,
       "status": "CLOSED",
-      "sessions_held": 697
+      "sessions_held": 698
     }
   ]
 }

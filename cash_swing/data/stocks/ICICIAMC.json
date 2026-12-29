@@ -1,14 +1,8 @@
 {
   "symbol": "ICICIAMC",
   "company": "ICICI Prudential Asset Management Company Ltd.",
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-21",
-      "adx14": 11.6,
-      "plus_di14": 23.38,
-      "minus_di14": 17.8
-    },
     {
       "date": "2026-12-22",
       "adx14": 12.22,
@@ -32,6 +26,12 @@
       "adx14": 13.5,
       "plus_di14": 22.43,
       "minus_di14": 16.25
+    },
+    {
+      "date": "2026-12-29",
+      "adx14": 13.6,
+      "plus_di14": 21.53,
+      "minus_di14": 15.96
     }
   ],
   "setups": [
@@ -39,16 +39,16 @@
       "symbol": "ICICIAMC",
       "company": "ICICI Prudential Asset Management Company Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 13.50, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.19, showing improving trend strength. +DI (22.43) is above -DI (16.25), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.82x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
-      "adx14_signal": 13.5,
-      "plus_di14_signal": 22.43,
-      "minus_di14_signal": 16.25,
+      "assessment_reason": "ADX(14) is 13.60, below 20, indicating a weak trend with limited directional strength. ADX is rising versus the previous session by 0.10, showing improving trend strength. +DI (21.53) is above -DI (15.96), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.75x the preceding 20-session average; participation is weak. The close has not moved above the previous five-session high; a price breakout is not yet confirmed.",
+      "adx14_signal": 13.6,
+      "plus_di14_signal": 21.53,
+      "minus_di14_signal": 15.96,
       "adx_rising": true,
-      "relative_volume": 0.82,
+      "relative_volume": 0.75,
       "breakout_5d": false,
       "di_crossover_up": false,
       "di_crossover_down": false,
-      "assessment_updated_date": "2026-12-28",
+      "assessment_updated_date": "2026-12-29",
       "assessment_basis": "latest_completed_session",
       "signal_date": "2026-12-22",
       "entry_date": "2026-12-23",
@@ -63,16 +63,16 @@
       "weighted_entry": 2952.2,
       "risk_per_share": 64.35,
       "target_2r": 3080.9,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": 0.05,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -0.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": null,
       "exit_date": null,
       "exit_price": null,
       "status": "OPEN",
-      "sessions_held": 3
+      "sessions_held": 4
     },
     {
       "symbol": "ICICIAMC",
@@ -102,16 +102,16 @@
       "weighted_entry": 2989.0,
       "risk_per_share": 100.33,
       "target_2r": 3189.66,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -1.18,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -1.59,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-18",
       "exit_date": "2026-11-19",
       "exit_price": 2975.0,
       "status": "CLOSED",
-      "sessions_held": 32
+      "sessions_held": 33
     },
     {
       "symbol": "ICICIAMC",
@@ -141,16 +141,16 @@
       "weighted_entry": 3209.99,
       "risk_per_share": 100.67,
       "target_2r": 3411.33,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -7.98,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -8.36,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-30",
       "exit_price": 3097.39,
       "status": "CLOSED",
-      "sessions_held": 66
+      "sessions_held": 67
     },
     {
       "symbol": "ICICIAMC",
@@ -180,16 +180,16 @@
       "weighted_entry": 3217.26,
       "risk_per_share": 85.05,
       "target_2r": 3387.37,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -8.19,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -8.57,
       "target_2r_touched": false,
       "hard_stop_date": "2026-08-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-08-27",
       "exit_price": 3066.2,
       "status": "CLOSED",
-      "sessions_held": 87
+      "sessions_held": 88
     },
     {
       "symbol": "ICICIAMC",
@@ -219,16 +219,16 @@
       "weighted_entry": 3255.66,
       "risk_per_share": 143.41,
       "target_2r": 3542.48,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -9.27,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -9.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-25",
       "exit_date": "2026-06-29",
       "exit_price": 3293.91,
       "status": "CLOSED",
-      "sessions_held": 130
+      "sessions_held": 131
     },
     {
       "symbol": "ICICIAMC",
@@ -258,16 +258,16 @@
       "weighted_entry": 3236.51,
       "risk_per_share": 117.62,
       "target_2r": 3471.75,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -8.74,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -9.11,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 3275.35,
       "status": "CLOSED",
-      "sessions_held": 147
+      "sessions_held": 148
     },
     {
       "symbol": "ICICIAMC",
@@ -297,16 +297,16 @@
       "weighted_entry": 3189.14,
       "risk_per_share": 171.64,
       "target_2r": 3532.42,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -7.38,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -7.76,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-24",
       "exit_date": "2026-04-27",
       "exit_price": 3281.17,
       "status": "CLOSED",
-      "sessions_held": 178
+      "sessions_held": 179
     },
     {
       "symbol": "ICICIAMC",
@@ -336,16 +336,16 @@
       "weighted_entry": 3160.63,
       "risk_per_share": 126.51,
       "target_2r": 3413.64,
-      "latest_close": 2953.8,
-      "latest_date": "2026-12-28",
-      "unrealised_return_pct": -6.54,
+      "latest_close": 2941.6,
+      "latest_date": "2026-12-29",
+      "unrealised_return_pct": -6.93,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-03-11",
       "exit_date": "2026-03-12",
       "exit_price": 2943.29,
       "status": "CLOSED",
-      "sessions_held": 196
+      "sessions_held": 197
     }
   ]
 }
