@@ -1,14 +1,8 @@
 {
   "symbol": "SUZLON",
   "company": "Suzlon Energy Ltd.",
-  "market_date": "2026-12-29",
+  "market_date": "2026-12-30",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-22",
-      "adx14": 40.52,
-      "plus_di14": 9.06,
-      "minus_di14": 39.69
-    },
     {
       "date": "2026-12-23",
       "adx14": 42.11,
@@ -32,6 +26,12 @@
       "adx14": 41.19,
       "plus_di14": 16.48,
       "minus_di14": 28.17
+    },
+    {
+      "date": "2026-12-30",
+      "adx14": 41.02,
+      "plus_di14": 14.35,
+      "minus_di14": 32.53
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 50.45,
       "risk_per_share": 2.06,
       "target_2r": 54.56,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -36.57,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -39.58,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-06",
       "exit_date": "2026-05-07",
       "exit_price": 54.59,
       "status": "CLOSED",
-      "sessions_held": 178
+      "sessions_held": 179
     },
     {
       "symbol": "SUZLON",
@@ -102,16 +102,16 @@
       "weighted_entry": 52.93,
       "risk_per_share": 1.44,
       "target_2r": 55.8,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -39.54,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -42.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-07",
       "exit_date": "2026-01-08",
       "exit_price": 52.9,
       "status": "CLOSED",
-      "sessions_held": 240
+      "sessions_held": 241
     },
     {
       "symbol": "SUZLON",
@@ -141,16 +141,16 @@
       "weighted_entry": 54.13,
       "risk_per_share": 1.69,
       "target_2r": 57.51,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -40.88,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -43.69,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-07",
       "exit_date": "2025-11-10",
       "exit_price": 57.9,
       "status": "CLOSED",
-      "sessions_held": 287
+      "sessions_held": 288
     },
     {
       "symbol": "SUZLON",
@@ -180,16 +180,16 @@
       "weighted_entry": 54.44,
       "risk_per_share": 1.41,
       "target_2r": 57.26,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -41.22,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -44.01,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-23",
       "exit_date": "2025-09-24",
       "exit_price": 58.78,
       "status": "CLOSED",
-      "sessions_held": 312
+      "sessions_held": 313
     },
     {
       "symbol": "SUZLON",
@@ -219,16 +219,16 @@
       "weighted_entry": 55.87,
       "risk_per_share": 2.59,
       "target_2r": 61.06,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -42.73,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -45.45,
       "target_2r_touched": true,
       "hard_stop_date": "2025-07-02",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-02",
       "exit_price": 65.06,
       "status": "CLOSED",
-      "sessions_held": 371
+      "sessions_held": 372
     },
     {
       "symbol": "SUZLON",
@@ -258,16 +258,16 @@
       "weighted_entry": 54.71,
       "risk_per_share": 3.09,
       "target_2r": 60.88,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -41.51,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -44.29,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-12",
       "exit_date": "2025-06-13",
       "exit_price": 64.19,
       "status": "CLOSED",
-      "sessions_held": 403
+      "sessions_held": 404
     },
     {
       "symbol": "SUZLON",
@@ -297,16 +297,16 @@
       "weighted_entry": 60.24,
       "risk_per_share": 3.71,
       "target_2r": 67.66,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -46.88,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -49.4,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 57.24,
       "status": "CLOSED",
-      "sessions_held": 419
+      "sessions_held": 420
     },
     {
       "symbol": "SUZLON",
@@ -336,16 +336,16 @@
       "weighted_entry": 58.69,
       "risk_per_share": 3.23,
       "target_2r": 65.15,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -45.47,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -48.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-01",
       "exit_date": "2025-04-02",
       "exit_price": 55.84,
       "status": "CLOSED",
-      "sessions_held": 441
+      "sessions_held": 442
     },
     {
       "symbol": "SUZLON",
@@ -375,16 +375,16 @@
       "weighted_entry": 62.0,
       "risk_per_share": 3.41,
       "target_2r": 68.82,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -48.39,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -50.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-11",
       "exit_date": "2024-12-12",
       "exit_price": 65.61,
       "status": "CLOSED",
-      "sessions_held": 510
+      "sessions_held": 511
     },
     {
       "symbol": "SUZLON",
@@ -414,24 +414,24 @@
       "weighted_entry": 44.06,
       "risk_per_share": 1.66,
       "target_2r": 47.38,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -27.38,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -30.83,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-28",
       "exit_date": "2024-05-29",
       "exit_price": 43.9,
       "status": "CLOSED",
-      "sessions_held": 648
+      "sessions_held": 649
     },
     {
       "symbol": "SUZLON",
       "company": "Suzlon Energy Ltd.",
       "entry_assessment": "AVOID / DEFER",
-      "assessment_reason": "ADX(14) is 16.38, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.74, showing weakening trend strength. +DI (20.50) is below -DI (23.48); bullish directional confirmation is absent. Relative volume is 1.96x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 16.38, below 20, indicating a weak trend with limited directional strength. ADX is falling versus the previous session by 0.74, showing weakening trend strength. +DI (20.51) is below -DI (23.48); bullish directional confirmation is absent. Relative volume is 1.96x the preceding 20-session average, showing supportive participation. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 16.38,
-      "plus_di14_signal": 20.5,
+      "plus_di14_signal": 20.51,
       "minus_di14_signal": 23.48,
       "adx_rising": false,
       "relative_volume": 1.96,
@@ -453,25 +453,25 @@
       "weighted_entry": 43.85,
       "risk_per_share": 2.22,
       "target_2r": 48.3,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -27.02,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -30.49,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-03",
       "exit_date": "2024-05-06",
       "exit_price": 42.0,
       "status": "CLOSED",
-      "sessions_held": 664
+      "sessions_held": 665
     },
     {
       "symbol": "SUZLON",
       "company": "Suzlon Energy Ltd.",
       "entry_assessment": "WAIT FOR CONFIRMATION",
-      "assessment_reason": "ADX(14) is 23.92; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.72, showing weakening trend strength. +DI (25.29) is above -DI (18.87), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.61x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
+      "assessment_reason": "ADX(14) is 23.92; it has not crossed above 25, so the trend has not entered the stronger-trend zone. ADX is falling versus the previous session by 0.72, showing weakening trend strength. +DI (25.30) is above -DI (18.88), indicating bullish directional bias, although this is not a fresh crossover today. Relative volume is only 0.61x the preceding 20-session average; participation is weak. The close is above the previous five-session high, confirming a short-term price breakout.",
       "adx14_signal": 23.92,
-      "plus_di14_signal": 25.29,
-      "minus_di14_signal": 18.87,
+      "plus_di14_signal": 25.3,
+      "minus_di14_signal": 18.88,
       "adx_rising": false,
       "relative_volume": 0.61,
       "breakout_5d": true,
@@ -492,16 +492,16 @@
       "weighted_entry": 44.5,
       "risk_per_share": 2.64,
       "target_2r": 49.79,
-      "latest_close": 32.0,
-      "latest_date": "2026-12-29",
-      "unrealised_return_pct": -28.09,
+      "latest_close": 30.48,
+      "latest_date": "2026-12-30",
+      "unrealised_return_pct": -31.51,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-08",
       "exit_price": 41.86,
       "status": "CLOSED",
-      "sessions_held": 676
+      "sessions_held": 677
     }
   ]
 }
