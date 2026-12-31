@@ -1,14 +1,8 @@
 {
   "symbol": "RADICO",
   "company": "Radico Khaitan Ltd",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 21.76,
-      "plus_di14": 14.32,
-      "minus_di14": 26.47
-    },
     {
       "date": "2026-12-24",
       "adx14": 22.0,
@@ -32,6 +26,12 @@
       "adx14": 21.86,
       "plus_di14": 19.26,
       "minus_di14": 22.53
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 20.83,
+      "plus_di14": 18.51,
+      "minus_di14": 21.51
     }
   ],
   "setups": [
@@ -64,7 +64,7 @@
       "risk_per_share": 191.22,
       "target_2r": 4903.95,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": -3.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -72,7 +72,7 @@
       "exit_date": "2026-12-02",
       "exit_price": 4598.0,
       "status": "CLOSED",
-      "sessions_held": 35
+      "sessions_held": 36
     },
     {
       "symbol": "RADICO",
@@ -103,7 +103,7 @@
       "risk_per_share": 160.97,
       "target_2r": 4866.37,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": -4.28,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-15",
@@ -111,7 +111,7 @@
       "exit_date": "2026-10-15",
       "exit_price": 4398.03,
       "status": "CLOSED",
-      "sessions_held": 53
+      "sessions_held": 54
     },
     {
       "symbol": "RADICO",
@@ -142,7 +142,7 @@
       "risk_per_share": 140.25,
       "target_2r": 4831.92,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": -4.43,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -150,7 +150,7 @@
       "exit_date": "2026-09-25",
       "exit_price": 4494.9,
       "status": "CLOSED",
-      "sessions_held": 65
+      "sessions_held": 66
     },
     {
       "symbol": "RADICO",
@@ -181,7 +181,7 @@
       "risk_per_share": 131.76,
       "target_2r": 3440.01,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 36.94,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -189,7 +189,7 @@
       "exit_date": "2026-05-29",
       "exit_price": 3434.38,
       "status": "CLOSED",
-      "sessions_held": 178
+      "sessions_held": 179
     },
     {
       "symbol": "RADICO",
@@ -220,7 +220,7 @@
       "risk_per_share": 122.03,
       "target_2r": 3452.51,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 35.58,
       "target_2r_touched": false,
       "hard_stop_date": "2026-03-17",
@@ -228,7 +228,7 @@
       "exit_date": "2026-03-17",
       "exit_price": 2721.66,
       "status": "CLOSED",
-      "sessions_held": 196
+      "sessions_held": 197
     },
     {
       "symbol": "RADICO",
@@ -259,7 +259,7 @@
       "risk_per_share": 118.06,
       "target_2r": 3562.78,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 30.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -267,7 +267,7 @@
       "exit_date": "2026-01-02",
       "exit_price": 3246.7,
       "status": "CLOSED",
-      "sessions_held": 249
+      "sessions_held": 250
     },
     {
       "symbol": "RADICO",
@@ -298,7 +298,7 @@
       "risk_per_share": 94.51,
       "target_2r": 3412.48,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 34.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -306,7 +306,7 @@
       "exit_date": "2025-09-24",
       "exit_price": 2973.3,
       "status": "CLOSED",
-      "sessions_held": 318
+      "sessions_held": 319
     },
     {
       "symbol": "RADICO",
@@ -337,7 +337,7 @@
       "risk_per_share": 87.59,
       "target_2r": 3302.29,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 39.11,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -345,7 +345,7 @@
       "exit_date": "2025-07-28",
       "exit_price": 2704.9,
       "status": "CLOSED",
-      "sessions_held": 365
+      "sessions_held": 366
     },
     {
       "symbol": "RADICO",
@@ -376,7 +376,7 @@
       "risk_per_share": 81.26,
       "target_2r": 3268.86,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 40.04,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -384,7 +384,7 @@
       "exit_date": "2025-06-12",
       "exit_price": 2560.4,
       "status": "CLOSED",
-      "sessions_held": 391
+      "sessions_held": 392
     },
     {
       "symbol": "RADICO",
@@ -415,7 +415,7 @@
       "risk_per_share": 128.6,
       "target_2r": 2537.42,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 90.77,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -423,7 +423,7 @@
       "exit_date": "2025-04-07",
       "exit_price": 2191.95,
       "status": "CLOSED",
-      "sessions_held": 444
+      "sessions_held": 445
     },
     {
       "symbol": "RADICO",
@@ -454,7 +454,7 @@
       "risk_per_share": 61.12,
       "target_2r": 1969.53,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 135.48,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -462,7 +462,7 @@
       "exit_date": "2024-09-26",
       "exit_price": 2110.95,
       "status": "CLOSED",
-      "sessions_held": 582
+      "sessions_held": 583
     },
     {
       "symbol": "RADICO",
@@ -493,7 +493,7 @@
       "risk_per_share": 63.01,
       "target_2r": 1961.65,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 136.97,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -501,7 +501,7 @@
       "exit_date": "2024-08-02",
       "exit_price": 1703.74,
       "status": "CLOSED",
-      "sessions_held": 600
+      "sessions_held": 601
     },
     {
       "symbol": "RADICO",
@@ -532,7 +532,7 @@
       "risk_per_share": 73.53,
       "target_2r": 1863.76,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 153.39,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -540,7 +540,7 @@
       "exit_date": "2024-07-01",
       "exit_price": 1776.46,
       "status": "CLOSED",
-      "sessions_held": 632
+      "sessions_held": 633
     },
     {
       "symbol": "RADICO",
@@ -571,7 +571,7 @@
       "risk_per_share": 77.6,
       "target_2r": 1825.93,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 160.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
@@ -579,7 +579,7 @@
       "exit_date": "2024-04-09",
       "exit_price": 1666.51,
       "status": "CLOSED",
-      "sessions_held": 682
+      "sessions_held": 683
     },
     {
       "symbol": "RADICO",
@@ -610,7 +610,7 @@
       "risk_per_share": 53.5,
       "target_2r": 1808.4,
       "latest_close": 4350.0,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "unrealised_return_pct": 155.67,
       "target_2r_touched": true,
       "hard_stop_date": null,
@@ -618,7 +618,7 @@
       "exit_date": "2024-02-14",
       "exit_price": 1690.63,
       "status": "CLOSED",
-      "sessions_held": 716
+      "sessions_held": 717
     }
   ]
 }

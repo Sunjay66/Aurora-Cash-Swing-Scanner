@@ -1,14 +1,8 @@
 {
   "symbol": "ULTRACEMCO",
   "company": "UltraTech Cement Ltd.",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 22.15,
-      "plus_di14": 15.91,
-      "minus_di14": 21.87
-    },
     {
       "date": "2026-12-24",
       "adx14": 21.75,
@@ -32,6 +26,12 @@
       "adx14": 20.29,
       "plus_di14": 17.56,
       "minus_di14": 19.19
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 20.09,
+      "plus_di14": 14.93,
+      "minus_di14": 21.27
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 11770.5,
       "risk_per_share": 352.95,
       "target_2r": 12476.39,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 1.91,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -1.53,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 12606.0,
       "status": "CLOSED",
-      "sessions_held": 44
+      "sessions_held": 45
     },
     {
       "symbol": "ULTRACEMCO",
@@ -102,16 +102,16 @@
       "weighted_entry": 11499.77,
       "risk_per_share": 258.65,
       "target_2r": 12017.07,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 4.31,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 0.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-29",
       "exit_date": "2026-06-30",
       "exit_price": 11090.62,
       "status": "CLOSED",
-      "sessions_held": 130
+      "sessions_held": 131
     },
     {
       "symbol": "ULTRACEMCO",
@@ -141,16 +141,16 @@
       "weighted_entry": 11786.91,
       "risk_per_share": 492.54,
       "target_2r": 12771.98,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 1.77,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -1.67,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-28",
       "exit_date": "2026-04-29",
       "exit_price": 11632.56,
       "status": "CLOSED",
-      "sessions_held": 176
+      "sessions_held": 177
     },
     {
       "symbol": "ULTRACEMCO",
@@ -180,16 +180,16 @@
       "weighted_entry": 11748.2,
       "risk_per_share": 197.49,
       "target_2r": 12143.17,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 2.1,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -1.35,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-09",
       "exit_date": "2026-01-12",
       "exit_price": 11632.56,
       "status": "CLOSED",
-      "sessions_held": 248
+      "sessions_held": 249
     },
     {
       "symbol": "ULTRACEMCO",
@@ -219,16 +219,16 @@
       "weighted_entry": 11898.14,
       "risk_per_share": 231.61,
       "target_2r": 12361.36,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 0.81,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -2.59,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-23",
       "exit_price": 11910.55,
       "status": "CLOSED",
-      "sessions_held": 293
+      "sessions_held": 294
     },
     {
       "symbol": "ULTRACEMCO",
@@ -258,16 +258,16 @@
       "weighted_entry": 11981.44,
       "risk_per_share": 238.7,
       "target_2r": 12458.84,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 0.11,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -3.27,
       "target_2r_touched": true,
       "hard_stop_date": "2025-09-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-19",
       "exit_price": 12236.66,
       "status": "CLOSED",
-      "sessions_held": 316
+      "sessions_held": 317
     },
     {
       "symbol": "ULTRACEMCO",
@@ -297,16 +297,16 @@
       "weighted_entry": 11371.4,
       "risk_per_share": 251.19,
       "target_2r": 11873.79,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 5.48,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.92,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-22",
       "exit_date": "2025-07-23",
       "exit_price": 12133.84,
       "status": "CLOSED",
-      "sessions_held": 375
+      "sessions_held": 376
     },
     {
       "symbol": "ULTRACEMCO",
@@ -336,16 +336,16 @@
       "weighted_entry": 10907.8,
       "risk_per_share": 245.75,
       "target_2r": 11399.3,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 9.97,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.25,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-04-07",
       "exit_date": "2025-04-08",
       "exit_price": 11021.5,
       "status": "CLOSED",
-      "sessions_held": 436
+      "sessions_held": 437
     },
     {
       "symbol": "ULTRACEMCO",
@@ -375,16 +375,16 @@
       "weighted_entry": 11224.15,
       "risk_per_share": 393.06,
       "target_2r": 12010.27,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 6.87,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 3.26,
       "target_2r_touched": false,
       "hard_stop_date": "2025-02-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-02-01",
       "exit_price": 10849.59,
       "status": "CLOSED",
-      "sessions_held": 473
+      "sessions_held": 474
     },
     {
       "symbol": "ULTRACEMCO",
@@ -414,16 +414,16 @@
       "weighted_entry": 11283.06,
       "risk_per_share": 314.51,
       "target_2r": 11912.07,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 6.31,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 2.72,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-06",
       "exit_price": 11178.52,
       "status": "CLOSED",
-      "sessions_held": 491
+      "sessions_held": 492
     },
     {
       "symbol": "ULTRACEMCO",
@@ -453,16 +453,16 @@
       "weighted_entry": 11371.67,
       "risk_per_share": 316.35,
       "target_2r": 12004.37,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 5.48,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.92,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-26",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-26",
       "exit_price": 10841.19,
       "status": "CLOSED",
-      "sessions_held": 519
+      "sessions_held": 520
     },
     {
       "symbol": "ULTRACEMCO",
@@ -492,16 +492,16 @@
       "weighted_entry": 11411.31,
       "risk_per_share": 222.64,
       "target_2r": 11856.59,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 5.11,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.57,
       "target_2r_touched": false,
       "hard_stop_date": "2024-09-06",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-09-06",
       "exit_price": 11103.37,
       "status": "CLOSED",
-      "sessions_held": 574
+      "sessions_held": 575
     },
     {
       "symbol": "ULTRACEMCO",
@@ -531,16 +531,16 @@
       "weighted_entry": 9840.53,
       "risk_per_share": 236.24,
       "target_2r": 10313.01,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 21.89,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 17.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-30",
       "exit_date": "2024-05-31",
       "exit_price": 9615.0,
       "status": "CLOSED",
-      "sessions_held": 648
+      "sessions_held": 649
     },
     {
       "symbol": "ULTRACEMCO",
@@ -570,16 +570,16 @@
       "weighted_entry": 9921.43,
       "risk_per_share": 211.88,
       "target_2r": 10345.19,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 20.9,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.82,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-30",
       "exit_price": 9624.13,
       "status": "CLOSED",
-      "sessions_held": 661
+      "sessions_held": 662
     },
     {
       "symbol": "ULTRACEMCO",
@@ -609,16 +609,16 @@
       "weighted_entry": 9931.04,
       "risk_per_share": 210.81,
       "target_2r": 10352.67,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 20.78,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.7,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-03",
       "exit_price": 9663.63,
       "status": "CLOSED",
-      "sessions_held": 678
+      "sessions_held": 679
     },
     {
       "symbol": "ULTRACEMCO",
@@ -648,16 +648,16 @@
       "weighted_entry": 9952.82,
       "risk_per_share": 313.53,
       "target_2r": 10579.89,
-      "latest_close": 11995.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 20.52,
+      "latest_close": 11590.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.45,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-08",
       "exit_price": 9648.04,
       "status": "CLOSED",
-      "sessions_held": 714
+      "sessions_held": 715
     }
   ]
 }

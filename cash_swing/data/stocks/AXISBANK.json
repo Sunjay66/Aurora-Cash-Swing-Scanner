@@ -1,14 +1,8 @@
 {
   "symbol": "AXISBANK",
   "company": "Axis Bank Ltd.",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 41.15,
-      "plus_di14": 24.99,
-      "minus_di14": 20.67
-    },
     {
       "date": "2026-12-24",
       "adx14": 38.89,
@@ -32,6 +26,12 @@
       "adx14": 32.27,
       "plus_di14": 23.72,
       "minus_di14": 19.88
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 30.54,
+      "plus_di14": 22.67,
+      "minus_di14": 19.27
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1319.41,
       "risk_per_share": 34.87,
       "target_2r": 1389.14,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 5.77,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.24,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-27",
       "exit_date": "2026-11-30",
       "exit_price": 1390.0,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 37
     },
     {
       "symbol": "AXISBANK",
@@ -102,16 +102,16 @@
       "weighted_entry": 1313.24,
       "risk_per_share": 34.05,
       "target_2r": 1381.35,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 6.26,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.74,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-19",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-19",
       "exit_price": 1231.35,
       "status": "CLOSED",
-      "sessions_held": 54
+      "sessions_held": 55
     },
     {
       "symbol": "AXISBANK",
@@ -141,16 +141,16 @@
       "weighted_entry": 1311.07,
       "risk_per_share": 22.92,
       "target_2r": 1356.91,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 6.44,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-01",
       "exit_date": "2026-09-02",
       "exit_price": 1254.6,
       "status": "CLOSED",
-      "sessions_held": 82
+      "sessions_held": 83
     },
     {
       "symbol": "AXISBANK",
@@ -180,16 +180,16 @@
       "weighted_entry": 1354.62,
       "risk_per_share": 34.48,
       "target_2r": 1423.58,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 3.02,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 3.48,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-29",
       "exit_date": "2026-06-30",
       "exit_price": 1356.65,
       "status": "CLOSED",
-      "sessions_held": 138
+      "sessions_held": 139
     },
     {
       "symbol": "AXISBANK",
@@ -219,16 +219,16 @@
       "weighted_entry": 1351.34,
       "risk_per_share": 31.85,
       "target_2r": 1415.04,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 3.27,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 3.73,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-01",
       "exit_date": "2026-06-02",
       "exit_price": 1262.03,
       "status": "CLOSED",
-      "sessions_held": 147
+      "sessions_held": 148
     },
     {
       "symbol": "AXISBANK",
@@ -258,16 +258,16 @@
       "weighted_entry": 1345.87,
       "risk_per_share": 54.14,
       "target_2r": 1454.14,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 3.69,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 4.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-27",
       "exit_date": "2026-04-28",
       "exit_price": 1310.99,
       "status": "CLOSED",
-      "sessions_held": 179
+      "sessions_held": 180
     },
     {
       "symbol": "AXISBANK",
@@ -297,16 +297,16 @@
       "weighted_entry": 1331.35,
       "risk_per_share": 23.55,
       "target_2r": 1378.45,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 4.82,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 5.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-01-09",
       "exit_date": "2026-01-12",
       "exit_price": 1273.72,
       "status": "CLOSED",
-      "sessions_held": 243
+      "sessions_held": 244
     },
     {
       "symbol": "AXISBANK",
@@ -336,16 +336,16 @@
       "weighted_entry": 1141.04,
       "risk_per_share": 20.3,
       "target_2r": 1181.63,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 22.3,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 22.84,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-29",
       "exit_date": "2025-09-30",
       "exit_price": 1129.13,
       "status": "CLOSED",
-      "sessions_held": 319
+      "sessions_held": 320
     },
     {
       "symbol": "AXISBANK",
@@ -375,16 +375,16 @@
       "weighted_entry": 1169.95,
       "risk_per_share": 29.04,
       "target_2r": 1228.04,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 19.28,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 19.81,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-06-13",
       "exit_date": "2025-06-16",
       "exit_price": 1204.14,
       "status": "CLOSED",
-      "sessions_held": 386
+      "sessions_held": 387
     },
     {
       "symbol": "AXISBANK",
@@ -414,16 +414,16 @@
       "weighted_entry": 1083.52,
       "risk_per_share": 22.76,
       "target_2r": 1129.03,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 28.79,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 29.37,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-03",
       "exit_date": "2025-03-04",
       "exit_price": 999.47,
       "status": "CLOSED",
-      "sessions_held": 454
+      "sessions_held": 455
     },
     {
       "symbol": "AXISBANK",
@@ -453,16 +453,16 @@
       "weighted_entry": 1129.69,
       "risk_per_share": 27.6,
       "target_2r": 1184.89,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 23.53,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 24.08,
       "target_2r_touched": false,
       "hard_stop_date": "2024-12-10",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-10",
       "exit_price": 1154.72,
       "status": "CLOSED",
-      "sessions_held": 510
+      "sessions_held": 511
     },
     {
       "symbol": "AXISBANK",
@@ -492,16 +492,16 @@
       "weighted_entry": 1218.4,
       "risk_per_share": 21.21,
       "target_2r": 1260.82,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 14.54,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 15.04,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-30",
       "exit_date": "2024-10-01",
       "exit_price": 1226.11,
       "status": "CLOSED",
-      "sessions_held": 570
+      "sessions_held": 571
     },
     {
       "symbol": "AXISBANK",
@@ -531,16 +531,16 @@
       "weighted_entry": 1217.24,
       "risk_per_share": 19.77,
       "target_2r": 1256.79,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 14.64,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 15.15,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-04",
       "exit_date": "2024-09-05",
       "exit_price": 1180.08,
       "status": "CLOSED",
-      "sessions_held": 575
+      "sessions_held": 576
     },
     {
       "symbol": "AXISBANK",
@@ -570,16 +570,16 @@
       "weighted_entry": 1149.72,
       "risk_per_share": 31.14,
       "target_2r": 1212.01,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 21.38,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 21.92,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-05-09",
       "exit_date": "2024-05-10",
       "exit_price": 1121.01,
       "status": "CLOSED",
-      "sessions_held": 663
+      "sessions_held": 664
     },
     {
       "symbol": "AXISBANK",
@@ -609,16 +609,16 @@
       "weighted_entry": 1137.98,
       "risk_per_share": 23.43,
       "target_2r": 1184.84,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 22.63,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 23.17,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-15",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-15",
       "exit_price": 1060.17,
       "status": "CLOSED",
-      "sessions_held": 673
+      "sessions_held": 674
     },
     {
       "symbol": "AXISBANK",
@@ -648,16 +648,16 @@
       "weighted_entry": 1116.5,
       "risk_per_share": 31.92,
       "target_2r": 1180.34,
-      "latest_close": 1395.5,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 24.99,
+      "latest_close": 1401.7,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 25.54,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-27",
       "exit_date": "2024-02-28",
       "exit_price": 1074.82,
       "status": "CLOSED",
-      "sessions_held": 703
+      "sessions_held": 704
     }
   ]
 }

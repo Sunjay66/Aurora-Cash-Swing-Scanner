@@ -1,14 +1,8 @@
 {
   "symbol": "SUNPHARMA",
   "company": "Sun Pharmaceutical Industries Ltd.",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 47.94,
-      "plus_di14": 39.08,
-      "minus_di14": 9.03
-    },
     {
       "date": "2026-12-24",
       "adx14": 48.39,
@@ -32,6 +26,12 @@
       "adx14": 50.09,
       "plus_di14": 37.03,
       "minus_di14": 9.07
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 49.79,
+      "plus_di14": 31.67,
+      "minus_di14": 11.74
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1868.24,
       "risk_per_share": 52.32,
       "target_2r": 1972.88,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 18.09,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 14.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-23",
       "exit_date": "2026-11-25",
       "exit_price": 1884.7,
       "status": "CLOSED",
-      "sessions_held": 36
+      "sessions_held": 37
     },
     {
       "symbol": "SUNPHARMA",
@@ -102,16 +102,16 @@
       "weighted_entry": 1902.79,
       "risk_per_share": 40.98,
       "target_2r": 1984.75,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 15.95,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 12.26,
       "target_2r_touched": false,
       "hard_stop_date": "2026-09-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-09-01",
       "exit_price": 1922.12,
       "status": "CLOSED",
-      "sessions_held": 81
+      "sessions_held": 82
     },
     {
       "symbol": "SUNPHARMA",
@@ -141,16 +141,16 @@
       "weighted_entry": 1872.61,
       "risk_per_share": 31.76,
       "target_2r": 1936.13,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 17.81,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 14.07,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-24",
       "exit_date": "2026-07-27",
       "exit_price": 1948.5,
       "status": "CLOSED",
-      "sessions_held": 131
+      "sessions_held": 132
     },
     {
       "symbol": "SUNPHARMA",
@@ -180,16 +180,16 @@
       "weighted_entry": 1809.12,
       "risk_per_share": 60.61,
       "target_2r": 1930.34,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 21.95,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 18.07,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-22",
       "exit_date": "2026-05-25",
       "exit_price": 1835.19,
       "status": "CLOSED",
-      "sessions_held": 166
+      "sessions_held": 167
     },
     {
       "symbol": "SUNPHARMA",
@@ -219,16 +219,16 @@
       "weighted_entry": 1721.84,
       "risk_per_share": 48.5,
       "target_2r": 1818.85,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 28.13,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 24.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 1707.52,
       "status": "CLOSED",
-      "sessions_held": 218
+      "sessions_held": 219
     },
     {
       "symbol": "SUNPHARMA",
@@ -258,16 +258,16 @@
       "weighted_entry": 1632.02,
       "risk_per_share": 37.1,
       "target_2r": 1706.21,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 35.18,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 30.88,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-31",
       "exit_date": "2025-11-03",
       "exit_price": 1672.92,
       "status": "CLOSED",
-      "sessions_held": 305
+      "sessions_held": 306
     },
     {
       "symbol": "SUNPHARMA",
@@ -297,16 +297,16 @@
       "weighted_entry": 1636.59,
       "risk_per_share": 29.36,
       "target_2r": 1695.3,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 34.81,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 30.52,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 1613.17,
       "status": "CLOSED",
-      "sessions_held": 315
+      "sessions_held": 316
     },
     {
       "symbol": "SUNPHARMA",
@@ -336,16 +336,16 @@
       "weighted_entry": 1697.39,
       "risk_per_share": 30.72,
       "target_2r": 1758.84,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 29.98,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 25.84,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-22",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-22",
       "exit_price": 1658.84,
       "status": "CLOSED",
-      "sessions_held": 361
+      "sessions_held": 362
     },
     {
       "symbol": "SUNPHARMA",
@@ -375,16 +375,16 @@
       "weighted_entry": 1760.82,
       "risk_per_share": 72.58,
       "target_2r": 1905.97,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 25.29,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 21.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-07",
       "exit_date": "2025-05-08",
       "exit_price": 1759.39,
       "status": "CLOSED",
-      "sessions_held": 421
+      "sessions_held": 422
     },
     {
       "symbol": "SUNPHARMA",
@@ -414,16 +414,16 @@
       "weighted_entry": 1757.56,
       "risk_per_share": 45.63,
       "target_2r": 1848.81,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 25.53,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 21.53,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-03-27",
       "exit_date": "2025-03-28",
       "exit_price": 1710.15,
       "status": "CLOSED",
-      "sessions_held": 440
+      "sessions_held": 441
     },
     {
       "symbol": "SUNPHARMA",
@@ -453,16 +453,16 @@
       "weighted_entry": 1818.94,
       "risk_per_share": 47.97,
       "target_2r": 1914.89,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 21.29,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 17.43,
       "target_2r_touched": false,
       "hard_stop_date": "2024-12-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-12-13",
       "exit_price": 1743.09,
       "status": "CLOSED",
-      "sessions_held": 508
+      "sessions_held": 509
     },
     {
       "symbol": "SUNPHARMA",
@@ -492,16 +492,16 @@
       "weighted_entry": 1499.82,
       "risk_per_share": 31.5,
       "target_2r": 1562.83,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 47.1,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 42.42,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 1526.72,
       "status": "CLOSED",
-      "sessions_held": 622
+      "sessions_held": 623
     },
     {
       "symbol": "SUNPHARMA",
@@ -531,16 +531,16 @@
       "weighted_entry": 1497.09,
       "risk_per_share": 45.9,
       "target_2r": 1588.89,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 47.37,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 42.68,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-19",
       "exit_date": "2024-06-20",
       "exit_price": 1456.22,
       "status": "CLOSED",
-      "sessions_held": 630
+      "sessions_held": 631
     },
     {
       "symbol": "SUNPHARMA",
@@ -570,16 +570,16 @@
       "weighted_entry": 1496.15,
       "risk_per_share": 39.64,
       "target_2r": 1575.43,
-      "latest_close": 2206.2,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 47.46,
+      "latest_close": 2136.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 42.77,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-23",
       "exit_price": 1438.16,
       "status": "CLOSED",
-      "sessions_held": 646
+      "sessions_held": 647
     }
   ]
 }

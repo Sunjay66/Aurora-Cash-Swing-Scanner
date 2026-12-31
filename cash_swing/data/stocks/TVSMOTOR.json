@@ -1,14 +1,8 @@
 {
   "symbol": "TVSMOTOR",
   "company": "TVS Motor Company Ltd.",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 18.83,
-      "plus_di14": 14.45,
-      "minus_di14": 22.84
-    },
     {
       "date": "2026-12-24",
       "adx14": 18.97,
@@ -32,6 +26,12 @@
       "adx14": 16.91,
       "plus_di14": 18.28,
       "minus_di14": 18.98
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 16.31,
+      "plus_di14": 16.77,
+      "minus_di14": 19.88
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 4353.0,
       "risk_per_share": 168.63,
       "target_2r": 4690.27,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": -0.09,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -0.57,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-16",
       "exit_date": "2026-12-17",
       "exit_price": 4340.0,
       "status": "CLOSED",
-      "sessions_held": 10
+      "sessions_held": 11
     },
     {
       "symbol": "TVSMOTOR",
@@ -102,16 +102,16 @@
       "weighted_entry": 4280.72,
       "risk_per_share": 153.68,
       "target_2r": 4588.07,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 1.6,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-10-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-10-29",
       "exit_price": 4129.32,
       "status": "CLOSED",
-      "sessions_held": 42
+      "sessions_held": 43
     },
     {
       "symbol": "TVSMOTOR",
@@ -141,16 +141,16 @@
       "weighted_entry": 3651.97,
       "risk_per_share": 96.54,
       "target_2r": 3845.06,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 19.09,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 18.51,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-29",
       "exit_date": "2026-06-30",
       "exit_price": 3490.1,
       "status": "CLOSED",
-      "sessions_held": 132
+      "sessions_held": 133
     },
     {
       "symbol": "TVSMOTOR",
@@ -180,16 +180,16 @@
       "weighted_entry": 3708.36,
       "risk_per_share": 135.1,
       "target_2r": 3978.55,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 17.28,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.71,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-12",
       "exit_date": "2026-05-13",
       "exit_price": 3565.0,
       "status": "CLOSED",
-      "sessions_held": 160
+      "sessions_held": 161
     },
     {
       "symbol": "TVSMOTOR",
@@ -219,16 +219,16 @@
       "weighted_entry": 3776.0,
       "risk_per_share": 144.61,
       "target_2r": 4065.22,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 15.17,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 14.62,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-22",
       "exit_date": "2026-04-23",
       "exit_price": 3636.0,
       "status": "CLOSED",
-      "sessions_held": 179
+      "sessions_held": 180
     },
     {
       "symbol": "TVSMOTOR",
@@ -258,16 +258,16 @@
       "weighted_entry": 3764.35,
       "risk_per_share": 134.53,
       "target_2r": 4033.41,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 15.53,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 14.98,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-20",
       "exit_date": "2026-02-23",
       "exit_price": 3821.64,
       "status": "CLOSED",
-      "sessions_held": 221
+      "sessions_held": 222
     },
     {
       "symbol": "TVSMOTOR",
@@ -297,16 +297,16 @@
       "weighted_entry": 3716.71,
       "risk_per_share": 76.46,
       "target_2r": 3869.63,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 17.01,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-16",
       "exit_date": "2025-12-17",
       "exit_price": 3605.2,
       "status": "CLOSED",
-      "sessions_held": 267
+      "sessions_held": 268
     },
     {
       "symbol": "TVSMOTOR",
@@ -336,16 +336,16 @@
       "weighted_entry": 3525.92,
       "risk_per_share": 78.07,
       "target_2r": 3682.05,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 23.34,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 22.75,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-24",
       "exit_date": "2025-09-25",
       "exit_price": 3440.97,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "TVSMOTOR",
@@ -375,16 +375,16 @@
       "weighted_entry": 3505.65,
       "risk_per_share": 69.5,
       "target_2r": 3644.64,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 24.06,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 23.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-18",
       "exit_date": "2025-07-21",
       "exit_price": 2840.47,
       "status": "CLOSED",
-      "sessions_held": 360
+      "sessions_held": 361
     },
     {
       "symbol": "TVSMOTOR",
@@ -414,16 +414,16 @@
       "weighted_entry": 3482.35,
       "risk_per_share": 71.57,
       "target_2r": 3625.5,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 24.89,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 24.29,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-04",
       "exit_date": "2025-07-07",
       "exit_price": 2866.08,
       "status": "CLOSED",
-      "sessions_held": 381
+      "sessions_held": 382
     },
     {
       "symbol": "TVSMOTOR",
@@ -453,16 +453,16 @@
       "weighted_entry": 2459.65,
       "risk_per_share": 79.0,
       "target_2r": 2617.64,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 76.81,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 75.96,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-27",
       "exit_price": 2366.28,
       "status": "CLOSED",
-      "sessions_held": 436
+      "sessions_held": 437
     },
     {
       "symbol": "TVSMOTOR",
@@ -492,16 +492,16 @@
       "weighted_entry": 2556.01,
       "risk_per_share": 99.57,
       "target_2r": 2755.15,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 70.15,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 69.33,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-11",
       "exit_date": "2025-02-12",
       "exit_price": 2481.0,
       "status": "CLOSED",
-      "sessions_held": 472
+      "sessions_held": 473
     },
     {
       "symbol": "TVSMOTOR",
@@ -531,16 +531,16 @@
       "weighted_entry": 2576.47,
       "risk_per_share": 73.65,
       "target_2r": 2723.77,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 68.8,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 67.99,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-09",
       "exit_date": "2024-12-10",
       "exit_price": 2478.82,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "TVSMOTOR",
@@ -570,16 +570,16 @@
       "weighted_entry": 2649.35,
       "risk_per_share": 100.93,
       "target_2r": 2851.21,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 64.15,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 63.36,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-16",
       "exit_date": "2024-10-17",
       "exit_price": 2723.15,
       "status": "CLOSED",
-      "sessions_held": 547
+      "sessions_held": 548
     },
     {
       "symbol": "TVSMOTOR",
@@ -609,16 +609,16 @@
       "weighted_entry": 2147.22,
       "risk_per_share": 78.4,
       "target_2r": 2304.03,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 102.54,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 101.57,
       "target_2r_touched": false,
       "hard_stop_date": "2024-05-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-05-13",
       "exit_price": 1969.47,
       "status": "CLOSED",
-      "sessions_held": 653
+      "sessions_held": 654
     },
     {
       "symbol": "TVSMOTOR",
@@ -648,16 +648,16 @@
       "weighted_entry": 2170.0,
       "risk_per_share": 86.73,
       "target_2r": 2343.46,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 100.41,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 99.45,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-03",
       "exit_date": "2024-04-04",
       "exit_price": 2102.75,
       "status": "CLOSED",
-      "sessions_held": 678
+      "sessions_held": 679
     },
     {
       "symbol": "TVSMOTOR",
@@ -687,16 +687,16 @@
       "weighted_entry": 2040.8,
       "risk_per_share": 66.89,
       "target_2r": 2174.58,
-      "latest_close": 4349.0,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 113.1,
+      "latest_close": 4328.1,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 112.08,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 2067.93,
       "status": "CLOSED",
-      "sessions_held": 715
+      "sessions_held": 716
     }
   ]
 }

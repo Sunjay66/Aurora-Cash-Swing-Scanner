@@ -1,14 +1,8 @@
 {
   "symbol": "JINDALSTEL",
   "company": "Jindal Steel Ltd.",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-23",
-      "adx14": 20.39,
-      "plus_di14": 12.6,
-      "minus_di14": 23.19
-    },
     {
       "date": "2026-12-24",
       "adx14": 21.33,
@@ -32,6 +26,12 @@
       "adx14": 23.63,
       "plus_di14": 10.86,
       "minus_di14": 24.95
+    },
+    {
+      "date": "2026-12-31",
+      "adx14": 24.75,
+      "plus_di14": 10.17,
+      "minus_di14": 23.37
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1151.15,
       "risk_per_share": 32.42,
       "target_2r": 1215.99,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": -6.56,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -5.05,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-17",
       "exit_date": "2026-11-18",
       "exit_price": 1129.0,
       "status": "CLOSED",
-      "sessions_held": 38
+      "sessions_held": 39
     },
     {
       "symbol": "JINDALSTEL",
@@ -102,16 +102,16 @@
       "weighted_entry": 1165.76,
       "risk_per_share": 40.32,
       "target_2r": 1246.4,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": -7.73,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -6.24,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-09-28",
       "exit_date": "2026-09-29",
       "exit_price": 1137.5,
       "status": "CLOSED",
-      "sessions_held": 65
+      "sessions_held": 66
     },
     {
       "symbol": "JINDALSTEL",
@@ -141,16 +141,16 @@
       "weighted_entry": 1138.85,
       "risk_per_share": 31.25,
       "target_2r": 1201.34,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": -5.55,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -4.03,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-11",
       "exit_date": "2026-08-12",
       "exit_price": 1094.04,
       "status": "CLOSED",
-      "sessions_held": 103
+      "sessions_held": 104
     },
     {
       "symbol": "JINDALSTEL",
@@ -180,16 +180,16 @@
       "weighted_entry": 1167.09,
       "risk_per_share": 58.18,
       "target_2r": 1283.46,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": -7.84,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": -6.35,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-29",
       "exit_date": "2026-04-30",
       "exit_price": 1221.81,
       "status": "CLOSED",
-      "sessions_held": 179
+      "sessions_held": 180
     },
     {
       "symbol": "JINDALSTEL",
@@ -219,16 +219,16 @@
       "weighted_entry": 1075.36,
       "risk_per_share": 28.98,
       "target_2r": 1133.33,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 0.02,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.64,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-08",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-08",
       "exit_price": 1037.91,
       "status": "CLOSED",
-      "sessions_held": 244
+      "sessions_held": 245
     },
     {
       "symbol": "JINDALSTEL",
@@ -258,16 +258,16 @@
       "weighted_entry": 1073.86,
       "risk_per_share": 29.86,
       "target_2r": 1133.57,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 0.16,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 1.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-06",
       "exit_date": "2025-11-07",
       "exit_price": 1033.15,
       "status": "CLOSED",
-      "sessions_held": 289
+      "sessions_held": 290
     },
     {
       "symbol": "JINDALSTEL",
@@ -297,16 +297,16 @@
       "weighted_entry": 1064.82,
       "risk_per_share": 32.04,
       "target_2r": 1128.89,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 1.01,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 2.65,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-17",
       "exit_date": "2025-09-18",
       "exit_price": 1038.09,
       "status": "CLOSED",
-      "sessions_held": 326
+      "sessions_held": 327
     },
     {
       "symbol": "JINDALSTEL",
@@ -336,16 +336,16 @@
       "weighted_entry": 1043.39,
       "risk_per_share": 29.81,
       "target_2r": 1103.01,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 3.09,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 4.76,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-09",
       "exit_date": "2025-07-10",
       "exit_price": 937.46,
       "status": "CLOSED",
-      "sessions_held": 370
+      "sessions_held": 371
     },
     {
       "symbol": "JINDALSTEL",
@@ -375,16 +375,16 @@
       "weighted_entry": 1029.55,
       "risk_per_share": 39.54,
       "target_2r": 1108.63,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 4.47,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.16,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-27",
       "exit_date": "2025-05-28",
       "exit_price": 940.05,
       "status": "CLOSED",
-      "sessions_held": 405
+      "sessions_held": 406
     },
     {
       "symbol": "JINDALSTEL",
@@ -414,16 +414,16 @@
       "weighted_entry": 910.03,
       "risk_per_share": 43.28,
       "target_2r": 996.59,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 18.19,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 20.11,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 874.25,
       "status": "CLOSED",
-      "sessions_held": 419
+      "sessions_held": 420
     },
     {
       "symbol": "JINDALSTEL",
@@ -453,16 +453,16 @@
       "weighted_entry": 911.7,
       "risk_per_share": 35.27,
       "target_2r": 982.25,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 17.98,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 19.89,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-02-28",
       "exit_date": "2025-03-03",
       "exit_price": 848.79,
       "status": "CLOSED",
-      "sessions_held": 455
+      "sessions_held": 456
     },
     {
       "symbol": "JINDALSTEL",
@@ -492,16 +492,16 @@
       "weighted_entry": 934.62,
       "risk_per_share": 34.23,
       "target_2r": 1003.08,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 15.08,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 16.95,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-01-06",
       "exit_date": "2025-01-07",
       "exit_price": 931.58,
       "status": "CLOSED",
-      "sessions_held": 491
+      "sessions_held": 492
     },
     {
       "symbol": "JINDALSTEL",
@@ -531,16 +531,16 @@
       "weighted_entry": 974.39,
       "risk_per_share": 29.49,
       "target_2r": 1033.38,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 10.39,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 12.17,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 956.39,
       "status": "CLOSED",
-      "sessions_held": 512
+      "sessions_held": 513
     },
     {
       "symbol": "JINDALSTEL",
@@ -570,16 +570,16 @@
       "weighted_entry": 1023.64,
       "risk_per_share": 26.7,
       "target_2r": 1077.05,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 5.08,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.78,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-19",
       "exit_date": "2024-09-20",
       "exit_price": 1011.83,
       "status": "CLOSED",
-      "sessions_held": 569
+      "sessions_held": 570
     },
     {
       "symbol": "JINDALSTEL",
@@ -609,16 +609,16 @@
       "weighted_entry": 1025.05,
       "risk_per_share": 28.09,
       "target_2r": 1081.22,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 4.93,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 6.63,
       "target_2r_touched": false,
       "hard_stop_date": "2024-08-29",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-08-29",
       "exit_price": 953.7,
       "status": "CLOSED",
-      "sessions_held": 581
+      "sessions_held": 582
     },
     {
       "symbol": "JINDALSTEL",
@@ -648,16 +648,16 @@
       "weighted_entry": 763.2,
       "risk_per_share": 27.57,
       "target_2r": 818.34,
-      "latest_close": 1075.6,
-      "latest_date": "2026-12-30",
-      "unrealised_return_pct": 40.93,
+      "latest_close": 1093.0,
+      "latest_date": "2026-12-31",
+      "unrealised_return_pct": 43.21,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-01",
       "exit_price": 734.7,
       "status": "CLOSED",
-      "sessions_held": 719
+      "sessions_held": 720
     }
   ]
 }
