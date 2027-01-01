@@ -1,14 +1,8 @@
 {
   "symbol": "MARUTI",
   "company": "Maruti Suzuki India Ltd.",
-  "market_date": "2026-12-31",
+  "market_date": "2027-01-01",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-24",
-      "adx14": 22.86,
-      "plus_di14": 18.16,
-      "minus_di14": 24.22
-    },
     {
       "date": "2026-12-28",
       "adx14": 22.5,
@@ -32,6 +26,12 @@
       "adx14": 24.52,
       "plus_di14": 13.07,
       "minus_di14": 27.94
+    },
+    {
+      "date": "2027-01-01",
+      "adx14": 24.4,
+      "plus_di14": 16.16,
+      "minus_di14": 25.67
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 12537.87,
       "risk_per_share": 334.46,
       "target_2r": 13206.8,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 2.71,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 3.69,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-16",
       "exit_date": "2026-11-17",
       "exit_price": 12600.0,
       "status": "CLOSED",
-      "sessions_held": 38
+      "sessions_held": 39
     },
     {
       "symbol": "MARUTI",
@@ -102,16 +102,16 @@
       "weighted_entry": 12882.37,
       "risk_per_share": 323.62,
       "target_2r": 13529.62,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.03,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 0.91,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-08-12",
       "exit_date": "2026-08-13",
       "exit_price": 13884.0,
       "status": "CLOSED",
-      "sessions_held": 105
+      "sessions_held": 106
     },
     {
       "symbol": "MARUTI",
@@ -141,16 +141,16 @@
       "weighted_entry": 13944.04,
       "risk_per_share": 386.92,
       "target_2r": 14717.87,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -7.65,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -6.77,
       "target_2r_touched": false,
       "hard_stop_date": "2026-06-18",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-06-18",
       "exit_price": 13336.26,
       "status": "CLOSED",
-      "sessions_held": 136
+      "sessions_held": 137
     },
     {
       "symbol": "MARUTI",
@@ -180,16 +180,16 @@
       "weighted_entry": 13875.27,
       "risk_per_share": 460.29,
       "target_2r": 14795.84,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -7.19,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -6.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-11",
       "exit_date": "2026-05-12",
       "exit_price": 13308.34,
       "status": "CLOSED",
-      "sessions_held": 165
+      "sessions_held": 166
     },
     {
       "symbol": "MARUTI",
@@ -219,16 +219,16 @@
       "weighted_entry": 13815.86,
       "risk_per_share": 515.27,
       "target_2r": 14846.41,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -6.79,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -5.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-04-23",
       "exit_date": "2026-04-24",
       "exit_price": 13068.75,
       "status": "CLOSED",
-      "sessions_held": 176
+      "sessions_held": 177
     },
     {
       "symbol": "MARUTI",
@@ -258,16 +258,16 @@
       "weighted_entry": 14470.67,
       "risk_per_share": 283.67,
       "target_2r": 15038.01,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -11.01,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -10.16,
       "target_2r_touched": false,
       "hard_stop_date": "2025-11-27",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-11-27",
       "exit_price": 15721.59,
       "status": "CLOSED",
-      "sessions_held": 270
+      "sessions_held": 271
     },
     {
       "symbol": "MARUTI",
@@ -297,16 +297,16 @@
       "weighted_entry": 13563.07,
       "risk_per_share": 275.99,
       "target_2r": 14115.05,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -5.05,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -4.15,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-01",
       "exit_date": "2025-10-03",
       "exit_price": 15790.42,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "MARUTI",
@@ -336,16 +336,16 @@
       "weighted_entry": 13544.59,
       "risk_per_share": 252.73,
       "target_2r": 14050.06,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -4.92,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -4.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-07-14",
       "exit_date": "2025-07-15",
       "exit_price": 12224.59,
       "status": "CLOSED",
-      "sessions_held": 364
+      "sessions_held": 365
     },
     {
       "symbol": "MARUTI",
@@ -375,16 +375,16 @@
       "weighted_entry": 13550.18,
       "risk_per_share": 246.79,
       "target_2r": 14043.76,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -4.96,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -4.06,
       "target_2r_touched": false,
       "hard_stop_date": "2025-06-12",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-12",
       "exit_price": 12153.12,
       "status": "CLOSED",
-      "sessions_held": 387
+      "sessions_held": 388
     },
     {
       "symbol": "MARUTI",
@@ -414,16 +414,16 @@
       "weighted_entry": 12060.53,
       "risk_per_share": 308.32,
       "target_2r": 12677.17,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 6.78,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 7.79,
       "target_2r_touched": false,
       "hard_stop_date": "2025-04-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-04-25",
       "exit_price": 11386.38,
       "status": "CLOSED",
-      "sessions_held": 419
+      "sessions_held": 420
     },
     {
       "symbol": "MARUTI",
@@ -453,16 +453,16 @@
       "weighted_entry": 11703.1,
       "risk_per_share": 303.48,
       "target_2r": 12310.06,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 10.04,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 11.08,
       "target_2r_touched": false,
       "hard_stop_date": "2025-01-13",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-01-13",
       "exit_price": 11232.89,
       "status": "CLOSED",
-      "sessions_held": 493
+      "sessions_held": 494
     },
     {
       "symbol": "MARUTI",
@@ -492,16 +492,16 @@
       "weighted_entry": 11559.38,
       "risk_per_share": 234.78,
       "target_2r": 12028.93,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 11.41,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 12.46,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 10857.27,
       "status": "CLOSED",
-      "sessions_held": 505
+      "sessions_held": 506
     },
     {
       "symbol": "MARUTI",
@@ -531,16 +531,16 @@
       "weighted_entry": 12334.85,
       "risk_per_share": 215.45,
       "target_2r": 12765.75,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 4.4,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 5.39,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-10-03",
       "exit_date": "2024-10-04",
       "exit_price": 12429.2,
       "status": "CLOSED",
-      "sessions_held": 563
+      "sessions_held": 564
     },
     {
       "symbol": "MARUTI",
@@ -570,16 +570,16 @@
       "weighted_entry": 12273.14,
       "risk_per_share": 221.7,
       "target_2r": 12716.55,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 4.93,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 5.92,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-04",
       "exit_date": "2024-09-05",
       "exit_price": 12083.55,
       "status": "CLOSED",
-      "sessions_held": 578
+      "sessions_held": 579
     },
     {
       "symbol": "MARUTI",
@@ -598,7 +598,7 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2024-07-10",
       "entry_date": "2024-07-11",
-      "entry_price": 12419.72,
+      "entry_price": 12419.73,
       "atr14": 268.23,
       "initial_stop": 12084.44,
       "stage2_signal_date": "2024-07-11",
@@ -609,16 +609,16 @@
       "weighted_entry": 12288.74,
       "risk_per_share": 335.28,
       "target_2r": 12959.3,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 4.8,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 5.79,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-19",
       "exit_date": "2024-07-22",
       "exit_price": 12128.64,
       "status": "CLOSED",
-      "sessions_held": 613
+      "sessions_held": 614
     },
     {
       "symbol": "MARUTI",
@@ -648,16 +648,16 @@
       "weighted_entry": 12275.03,
       "risk_per_share": 412.87,
       "target_2r": 13100.77,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 4.91,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 5.91,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-18",
       "exit_date": "2024-06-19",
       "exit_price": 12235.37,
       "status": "CLOSED",
-      "sessions_held": 634
+      "sessions_held": 635
     },
     {
       "symbol": "MARUTI",
@@ -676,7 +676,7 @@
       "assessment_basis": "original_signal_date",
       "signal_date": "2024-02-01",
       "entry_date": "2024-02-02",
-      "entry_price": 10283.15,
+      "entry_price": 10283.14,
       "atr14": 202.62,
       "initial_stop": 10029.87,
       "stage2_signal_date": "2024-02-06",
@@ -687,16 +687,16 @@
       "weighted_entry": 10480.87,
       "risk_per_share": 253.27,
       "target_2r": 10987.41,
-      "latest_close": 12878.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 22.87,
+      "latest_close": 13000.0,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 24.04,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 10823.6,
       "status": "CLOSED",
-      "sessions_held": 719
+      "sessions_held": 720
     }
   ]
 }

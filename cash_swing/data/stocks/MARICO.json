@@ -1,14 +1,8 @@
 {
   "symbol": "MARICO",
   "company": "Marico Ltd.",
-  "market_date": "2026-12-31",
+  "market_date": "2027-01-01",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-24",
-      "adx14": 44.57,
-      "plus_di14": 20.93,
-      "minus_di14": 7.88
-    },
     {
       "date": "2026-12-28",
       "adx14": 44.39,
@@ -32,6 +26,12 @@
       "adx14": 38.49,
       "plus_di14": 15.38,
       "minus_di14": 13.58
+    },
+    {
+      "date": "2027-01-01",
+      "adx14": 36.72,
+      "plus_di14": 16.87,
+      "minus_di14": 12.81
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 883.95,
       "risk_per_share": 27.59,
       "target_2r": 939.13,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 6.01,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 7.42,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-11-30",
       "exit_date": "2026-12-01",
       "exit_price": 916.0,
       "status": "CLOSED",
-      "sessions_held": 39
+      "sessions_held": 40
     },
     {
       "symbol": "MARICO",
@@ -102,16 +102,16 @@
       "weighted_entry": 870.31,
       "risk_per_share": 21.18,
       "target_2r": 912.68,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 7.67,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 9.1,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-15",
       "exit_date": "2026-07-16",
       "exit_price": 840.61,
       "status": "CLOSED",
-      "sessions_held": 130
+      "sessions_held": 131
     },
     {
       "symbol": "MARICO",
@@ -141,16 +141,16 @@
       "weighted_entry": 868.87,
       "risk_per_share": 21.5,
       "target_2r": 911.87,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 7.85,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 9.28,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-06-11",
       "exit_date": "2026-06-12",
       "exit_price": 811.44,
       "status": "CLOSED",
-      "sessions_held": 139
+      "sessions_held": 140
     },
     {
       "symbol": "MARICO",
@@ -180,16 +180,16 @@
       "weighted_entry": 775.32,
       "risk_per_share": 23.29,
       "target_2r": 821.9,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 20.86,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 22.47,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-05-22",
       "exit_date": "2026-05-25",
       "exit_price": 828.21,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 174
     },
     {
       "symbol": "MARICO",
@@ -219,16 +219,16 @@
       "weighted_entry": 775.72,
       "risk_per_share": 19.97,
       "target_2r": 815.66,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 20.8,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 22.4,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-27",
       "exit_date": "2026-03-02",
       "exit_price": 766.59,
       "status": "CLOSED",
-      "sessions_held": 218
+      "sessions_held": 219
     },
     {
       "symbol": "MARICO",
@@ -258,16 +258,16 @@
       "weighted_entry": 769.03,
       "risk_per_share": 16.42,
       "target_2r": 801.87,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 21.85,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 23.47,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-12-24",
       "exit_date": "2025-12-26",
       "exit_price": 731.7,
       "status": "CLOSED",
-      "sessions_held": 257
+      "sessions_held": 258
     },
     {
       "symbol": "MARICO",
@@ -297,16 +297,16 @@
       "weighted_entry": 764.04,
       "risk_per_share": 12.99,
       "target_2r": 790.01,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 22.64,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 24.27,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-20",
       "exit_date": "2025-11-21",
       "exit_price": 730.01,
       "status": "CLOSED",
-      "sessions_held": 279
+      "sessions_held": 280
     },
     {
       "symbol": "MARICO",
@@ -336,16 +336,16 @@
       "weighted_entry": 730.11,
       "risk_per_share": 13.88,
       "target_2r": 757.87,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 28.34,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 30.05,
       "target_2r_touched": false,
       "hard_stop_date": "2025-10-24",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-10-24",
       "exit_price": 711.31,
       "status": "CLOSED",
-      "sessions_held": 297
+      "sessions_held": 298
     },
     {
       "symbol": "MARICO",
@@ -375,16 +375,16 @@
       "weighted_entry": 729.23,
       "risk_per_share": 19.44,
       "target_2r": 768.11,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 28.5,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 30.21,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-25",
       "exit_date": "2025-08-26",
       "exit_price": 716.72,
       "status": "CLOSED",
-      "sessions_held": 339
+      "sessions_held": 340
     },
     {
       "symbol": "MARICO",
@@ -414,16 +414,16 @@
       "weighted_entry": 727.95,
       "risk_per_share": 19.82,
       "target_2r": 767.59,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 28.72,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 30.43,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-08-08",
       "exit_date": "2025-08-11",
       "exit_price": 702.59,
       "status": "CLOSED",
-      "sessions_held": 346
+      "sessions_held": 347
     },
     {
       "symbol": "MARICO",
@@ -453,16 +453,16 @@
       "weighted_entry": 728.16,
       "risk_per_share": 14.47,
       "target_2r": 757.1,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 28.69,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 30.4,
       "target_2r_touched": false,
       "hard_stop_date": "2025-07-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-07-01",
       "exit_price": 703.07,
       "status": "CLOSED",
-      "sessions_held": 374
+      "sessions_held": 375
     },
     {
       "symbol": "MARICO",
@@ -492,16 +492,16 @@
       "weighted_entry": 643.31,
       "risk_per_share": 14.34,
       "target_2r": 671.98,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 45.66,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 47.6,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-05-02",
       "exit_date": "2025-05-05",
       "exit_price": 699.6,
       "status": "CLOSED",
-      "sessions_held": 437
+      "sessions_held": 438
     },
     {
       "symbol": "MARICO",
@@ -531,16 +531,16 @@
       "weighted_entry": 623.61,
       "risk_per_share": 21.85,
       "target_2r": 667.32,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 50.26,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 52.26,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-17",
       "exit_date": "2024-12-18",
       "exit_price": 618.4,
       "status": "CLOSED",
-      "sessions_held": 507
+      "sessions_held": 508
     },
     {
       "symbol": "MARICO",
@@ -570,16 +570,16 @@
       "weighted_entry": 625.36,
       "risk_per_share": 20.9,
       "target_2r": 667.16,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 49.84,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 51.83,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-12-04",
       "exit_date": "2024-12-05",
       "exit_price": 618.69,
       "status": "CLOSED",
-      "sessions_held": 516
+      "sessions_held": 517
     },
     {
       "symbol": "MARICO",
@@ -609,16 +609,16 @@
       "weighted_entry": 634.95,
       "risk_per_share": 19.44,
       "target_2r": 673.83,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 47.58,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 49.54,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-09-25",
       "exit_date": "2024-09-26",
       "exit_price": 677.47,
       "status": "CLOSED",
-      "sessions_held": 571
+      "sessions_held": 572
     },
     {
       "symbol": "MARICO",
@@ -648,16 +648,16 @@
       "weighted_entry": 632.95,
       "risk_per_share": 23.52,
       "target_2r": 679.99,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 48.05,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 50.01,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-08-28",
       "exit_date": "2024-08-29",
       "exit_price": 648.94,
       "status": "CLOSED",
-      "sessions_held": 587
+      "sessions_held": 588
     },
     {
       "symbol": "MARICO",
@@ -687,16 +687,16 @@
       "weighted_entry": 626.05,
       "risk_per_share": 18.19,
       "target_2r": 662.43,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 49.68,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 51.66,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-07-24",
       "exit_date": "2024-07-25",
       "exit_price": 644.13,
       "status": "CLOSED",
-      "sessions_held": 615
+      "sessions_held": 616
     },
     {
       "symbol": "MARICO",
@@ -726,16 +726,16 @@
       "weighted_entry": 538.23,
       "risk_per_share": 11.94,
       "target_2r": 562.12,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 74.1,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 76.41,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-04-16",
       "exit_date": "2024-04-18",
       "exit_price": 502.76,
       "status": "CLOSED",
-      "sessions_held": 674
+      "sessions_held": 675
     },
     {
       "symbol": "MARICO",
@@ -765,16 +765,16 @@
       "weighted_entry": 544.99,
       "risk_per_share": 10.48,
       "target_2r": 565.95,
-      "latest_close": 937.05,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 71.94,
+      "latest_close": 949.5,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 74.22,
       "target_2r_touched": false,
       "hard_stop_date": "2024-02-23",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-02-23",
       "exit_price": 517.15,
       "status": "CLOSED",
-      "sessions_held": 705
+      "sessions_held": 706
     }
   ]
 }

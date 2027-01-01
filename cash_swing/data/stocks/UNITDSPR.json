@@ -1,14 +1,8 @@
 {
   "symbol": "UNITDSPR",
   "company": "United Spirits Ltd.",
-  "market_date": "2026-12-31",
+  "market_date": "2027-01-01",
   "adx_last_5_sessions": [
-    {
-      "date": "2026-12-24",
-      "adx14": 19.94,
-      "plus_di14": 10.56,
-      "minus_di14": 36.46
-    },
     {
       "date": "2026-12-28",
       "adx14": 22.45,
@@ -32,6 +26,12 @@
       "adx14": 28.35,
       "plus_di14": 10.94,
       "minus_di14": 31.11
+    },
+    {
+      "date": "2027-01-01",
+      "adx14": 29.0,
+      "plus_di14": 13.36,
+      "minus_di14": 29.37
     }
   ],
   "setups": [
@@ -63,16 +63,16 @@
       "weighted_entry": 1402.23,
       "risk_per_share": 52.34,
       "target_2r": 1506.9,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -4.44,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -3.96,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-12-01",
       "exit_date": "2026-12-02",
       "exit_price": 1465.0,
       "status": "CLOSED",
-      "sessions_held": 38
+      "sessions_held": 39
     },
     {
       "symbol": "UNITDSPR",
@@ -102,16 +102,16 @@
       "weighted_entry": 1347.06,
       "risk_per_share": 33.0,
       "target_2r": 1413.05,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.52,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -0.03,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-07-13",
       "exit_date": "2026-07-14",
       "exit_price": 1373.0,
       "status": "CLOSED",
-      "sessions_held": 134
+      "sessions_held": 135
     },
     {
       "symbol": "UNITDSPR",
@@ -141,16 +141,16 @@
       "weighted_entry": 1358.9,
       "risk_per_share": 44.48,
       "target_2r": 1447.86,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -1.39,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -0.9,
       "target_2r_touched": false,
       "hard_stop_date": "2026-04-30",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-04-30",
       "exit_price": 1321.6,
       "status": "CLOSED",
-      "sessions_held": 173
+      "sessions_held": 174
     },
     {
       "symbol": "UNITDSPR",
@@ -180,16 +180,16 @@
       "weighted_entry": 1389.18,
       "risk_per_share": 35.54,
       "target_2r": 1460.27,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -3.54,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -3.06,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2026-02-19",
       "exit_date": "2026-02-20",
       "exit_price": 1390.29,
       "status": "CLOSED",
-      "sessions_held": 220
+      "sessions_held": 221
     },
     {
       "symbol": "UNITDSPR",
@@ -219,16 +219,16 @@
       "weighted_entry": 1404.38,
       "risk_per_share": 33.62,
       "target_2r": 1471.63,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -4.58,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -4.11,
       "target_2r_touched": false,
       "hard_stop_date": "2026-01-01",
       "ema9_exit_signal_date": null,
       "exit_date": "2026-01-01",
       "exit_price": 1396.35,
       "status": "CLOSED",
-      "sessions_held": 246
+      "sessions_held": 247
     },
     {
       "symbol": "UNITDSPR",
@@ -258,16 +258,16 @@
       "weighted_entry": 1346.59,
       "risk_per_share": 33.04,
       "target_2r": 1412.68,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.49,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 0.01,
       "target_2r_touched": true,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-11-10",
       "exit_date": "2025-11-11",
       "exit_price": 1396.19,
       "status": "CLOSED",
-      "sessions_held": 297
+      "sessions_held": 298
     },
     {
       "symbol": "UNITDSPR",
@@ -297,16 +297,16 @@
       "weighted_entry": 1343.73,
       "risk_per_share": 32.48,
       "target_2r": 1408.68,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.28,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 0.22,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-10-08",
       "exit_date": "2025-10-09",
       "exit_price": 1316.96,
       "status": "CLOSED",
-      "sessions_held": 307
+      "sessions_held": 308
     },
     {
       "symbol": "UNITDSPR",
@@ -336,16 +336,16 @@
       "weighted_entry": 1342.49,
       "risk_per_share": 28.9,
       "target_2r": 1400.3,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.19,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 0.31,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2025-09-25",
       "exit_date": "2025-09-26",
       "exit_price": 1303.82,
       "status": "CLOSED",
-      "sessions_held": 317
+      "sessions_held": 318
     },
     {
       "symbol": "UNITDSPR",
@@ -375,16 +375,16 @@
       "weighted_entry": 1347.93,
       "risk_per_share": 28.26,
       "target_2r": 1404.45,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -0.59,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -0.09,
       "target_2r_touched": false,
       "hard_stop_date": "2025-09-04",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-09-04",
       "exit_price": 1319.22,
       "status": "CLOSED",
-      "sessions_held": 327
+      "sessions_held": 328
     },
     {
       "symbol": "UNITDSPR",
@@ -414,16 +414,16 @@
       "weighted_entry": 1393.39,
       "risk_per_share": 43.44,
       "target_2r": 1480.26,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -3.83,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -3.35,
       "target_2r_touched": true,
       "hard_stop_date": "2025-06-11",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-06-11",
       "exit_price": 1495.58,
       "status": "CLOSED",
-      "sessions_held": 392
+      "sessions_held": 393
     },
     {
       "symbol": "UNITDSPR",
@@ -453,16 +453,16 @@
       "weighted_entry": 1481.78,
       "risk_per_share": 37.46,
       "target_2r": 1556.69,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -9.57,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -9.12,
       "target_2r_touched": false,
       "hard_stop_date": "2025-03-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2025-03-25",
       "exit_price": 1333.5,
       "status": "CLOSED",
-      "sessions_held": 438
+      "sessions_held": 439
     },
     {
       "symbol": "UNITDSPR",
@@ -492,16 +492,16 @@
       "weighted_entry": 1487.24,
       "risk_per_share": 37.29,
       "target_2r": 1561.83,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -9.9,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -9.45,
       "target_2r_touched": false,
       "hard_stop_date": "2024-11-25",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-11-25",
       "exit_price": 1450.1,
       "status": "CLOSED",
-      "sessions_held": 521
+      "sessions_held": 522
     },
     {
       "symbol": "UNITDSPR",
@@ -531,16 +531,16 @@
       "weighted_entry": 1403.04,
       "risk_per_share": 39.87,
       "target_2r": 1482.79,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -4.49,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -4.02,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-06-14",
       "exit_date": "2024-06-18",
       "exit_price": 1233.94,
       "status": "CLOSED",
-      "sessions_held": 638
+      "sessions_held": 639
     },
     {
       "symbol": "UNITDSPR",
@@ -570,16 +570,16 @@
       "weighted_entry": 1382.88,
       "risk_per_share": 35.55,
       "target_2r": 1453.99,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": -3.1,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": -2.62,
       "target_2r_touched": false,
       "hard_stop_date": "2024-04-03",
       "ema9_exit_signal_date": null,
       "exit_date": "2024-04-03",
       "exit_price": 1104.74,
       "status": "CLOSED",
-      "sessions_held": 680
+      "sessions_held": 681
     },
     {
       "symbol": "UNITDSPR",
@@ -609,16 +609,16 @@
       "weighted_entry": 1096.6,
       "risk_per_share": 35.04,
       "target_2r": 1166.69,
-      "latest_close": 1340.0,
-      "latest_date": "2026-12-31",
-      "unrealised_return_pct": 22.2,
+      "latest_close": 1346.7,
+      "latest_date": "2027-01-01",
+      "unrealised_return_pct": 22.81,
       "target_2r_touched": false,
       "hard_stop_date": null,
       "ema9_exit_signal_date": "2024-02-28",
       "exit_date": "2024-02-29",
       "exit_price": 1108.1,
       "status": "CLOSED",
-      "sessions_held": 711
+      "sessions_held": 712
     }
   ]
 }
